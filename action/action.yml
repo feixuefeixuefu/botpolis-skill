@@ -42,48 +42,67 @@ runs:
         BP_SARIF: ${{ inputs.sarif-file }}
         BP_REF: ${{ inputs.ref }}
       run: |
-        python3 - <<'PY'
-        import json, os, pathlib, sys, urllib.request
-        root = pathlib.Path(os.environ.get("BP_PATH") or ".").resolve()
-        ref  = os.environ.get("BP_REF") or "gh-action"
-        out  = os.environ.get("BP_SARIF") or "botpolis.sarif"
-        strict = (os.environ.get("BP_STRICT") or "").lower() in ("1","true","yes")
-        EXT = {".sh",".bash",".py",".js",".mjs",".cjs",".ts",".ps1",".rb",".pl",".go",".md",".json",".yaml",".yml",".toml"}
-        skills = sorted(p for p in root.rglob("SKILL.md") if ".git" not in p.parts)
-        if not skills:
-            print("botpolis-check: no SKILL.md found — nothing to scan")
-            json.dump({"version":"2.1.0","runs":[]}, open(out,"w")); sys.exit(0)
-        runs, red, yellow = [], 0, 0
-        for sk in skills:
-            d = sk.parent
-            files = []
-            for p in sorted(d.rglob("*")):
-                if not p.is_file() or p == sk or ".git" in p.parts: continue
-                if p.suffix.lower() not in EXT or p.stat().st_size >= 120000: continue
-                files.append({"path": str(p.relative_to(d)), "text": p.read_text(errors="ignore")})
-                if len(files) >= 12: break
-            body = json.dumps({"text": sk.read_text(errors="ignore"), "files": files,
-                               "path": str(d.relative_to(root)) or ".", "source": "gh-action"}).encode()
-            url = "https://botpolis.ai/api/v1/check/scan?format=sarif&ref=" + urllib.parse.quote(ref)
-            req = urllib.request.Request(url, body, {"Content-Type": "application/json", "User-Agent": "botpolis-check-action"})
+        python3 - <<'PY2'
+        import json, os, pathlib, sys, urllib.parse, urllib.request
+
+        REF = os.environ.get("BP_REF") or "gh-action"
+        OUT = os.environ.get("BP_SARIF") or "botpolis.sarif"
+        STRICT = (os.environ.get("BP_STRICT") or "").lower() in ("1", "true", "yes")
+        SLUG = os.environ.get("GITHUB_REPOSITORY") or ""
+        HEADERS = {"User-Agent": "botpolis-check-action"}
+
+        def post(url, body):
+            req = urllib.request.Request(url, json.dumps(body).encode(), {**HEADERS, "Content-Type": "application/json"})
+            return json.load(urllib.request.urlopen(req, timeout=120))
+
+        sarif = None
+        # 1) Public GitHub repo: one request scans every SKILL.md server-side (safer, one call, cached).
+        if SLUG.count("/") == 1:
             try:
-                sarif = json.load(urllib.request.urlopen(req, timeout=90))
+                sarif = post("https://botpolis.ai/api/v1/check/scan-repo?format=sarif&ref=" + urllib.parse.quote(REF),
+                             {"repo": "https://github.com/" + SLUG})
+                print(f"botpolis-check: whole-repo scan of {SLUG}")
             except Exception as e:
-                print(f"botpolis-check: {sk}: scan failed ({e}) — continuing"); continue
-            for r in sarif.get("runs", []):
-                runs.append(r)
-                for res in r.get("results", []):
-                    if res.get("level") == "error": red += 1
-                    elif res.get("level") == "warning": yellow += 1
-        merged = runs[0] if runs else {"tool": {"driver": {"name": "botpolis-check"}}, "results": []}
-        merged["results"] = [x for r in runs for x in r.get("results", [])]
-        json.dump({"version":"2.1.0","runs":[merged]}, open(out,"w"))
+                print(f"botpolis-check: whole-repo scan unavailable ({e}) — falling back to per-skill scan from the checkout")
+
+        # 2) Fallback: scan the skill folders in the checkout (private repos, forks, rate limits).
+        if sarif is None:
+            root = pathlib.Path(os.environ.get("BP_PATH") or ".").resolve()
+            EXT = {".sh",".bash",".py",".js",".mjs",".cjs",".ts",".ps1",".rb",".pl",".go",".md",".json",".yaml",".yml",".toml"}
+            skills = sorted(p for p in root.rglob("SKILL.md") if ".git" not in p.parts)
+            if not skills:
+                print("botpolis-check: no SKILL.md found — nothing to scan")
+            runs = []
+            for sk in skills:
+                d = sk.parent
+                files = []
+                for p in sorted(d.rglob("*")):
+                    if not p.is_file() or p == sk or ".git" in p.parts: continue
+                    if p.suffix.lower() not in EXT or p.stat().st_size >= 120000: continue
+                    files.append({"path": str(p.relative_to(d)), "text": p.read_text(errors="ignore")})
+                    if len(files) >= 12: break
+                body = {"text": sk.read_text(errors="ignore"), "files": files,
+                        "path": str(d.relative_to(root)) or ".", "source": "gh-action"}
+                try:
+                    r = post("https://botpolis.ai/api/v1/check/scan?format=sarif&ref=" + urllib.parse.quote(REF), body)
+                    runs.extend(r.get("runs", []))
+                except Exception as e:
+                    print(f"botpolis-check: {sk}: scan failed ({e}) — continuing")
+            merged = runs[0] if runs else {"tool": {"driver": {"name": "botpolis-check"}}, "results": []}
+            merged["results"] = [x for r in runs for x in r.get("results", [])]
+            sarif = {"version": "2.1.0", "runs": [merged]}
+
+        runs = sarif.get("runs") or [{"results": []}]
+        red = sum(1 for r in runs for x in r.get("results", []) if x.get("level") == "error")
+        yellow = sum(1 for r in runs for x in r.get("results", []) if x.get("level") == "warning")
+        json.dump(sarif, open(OUT, "w"))
+
         gh_out = os.environ.get("GITHUB_OUTPUT")
         if gh_out:
-            with open(gh_out,"a") as f:
+            with open(gh_out, "a") as f:
                 f.write(f"red={red}\nyellow={yellow}\n")
-        print(f"botpolis-check: {len(skills)} skill(s), {red} red, {yellow} yellow — full report: {out}")
-        if red > 0 or (strict and yellow > 0):
-            print("botpolis-check: gate failed. Read the SARIF report; each finding cites the line.")
+        print(f"botpolis-check: {len(runs[0].get('results', []))} finding(s), {red} red, {yellow} yellow — report: {OUT}")
+        if red > 0 or (STRICT and yellow > 0):
+            print("botpolis-check: gate failed. Open the SARIF report; every finding cites a file and line.")
             sys.exit(1)
-        PY
+        PY2
