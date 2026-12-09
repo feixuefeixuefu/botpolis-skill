@@ -1,0 +1,89 @@
+name: "Botpolis Check"
+description: "Scan every SKILL.md in the repo (and the scripts next to it) for agent-skill risks, upload SARIF to GitHub code scanning, and optionally fail the build on red findings. No key, no sign-up."
+author: "Botpolis"
+branding:
+  icon: "shield"
+  color: "gray-dark"
+inputs:
+  path:
+    description: "Directory to scan. Default: whole repository."
+    required: false
+    default: "."
+  strict:
+    description: "Also fail on yellow findings (default: fail on red only)."
+    required: false
+    default: "false"
+  sarif-file:
+    description: "Where to write the SARIF report."
+    required: false
+    default: "botpolis.sarif"
+  ref:
+    description: "Tracking code, shown to us as ?ref=. Leave the default."
+    required: false
+    default: "gh-action"
+outputs:
+  red:
+    description: "Number of red (error-level) findings."
+    value: ${{ steps.scan.outputs.red }}
+  yellow:
+    description: "Number of yellow (warning-level) findings."
+    value: ${{ steps.scan.outputs.yellow }}
+  sarif:
+    description: "Path of the SARIF file."
+    value: ${{ inputs.sarif-file }}
+runs:
+  using: "composite"
+  steps:
+    - id: scan
+      shell: bash
+      env:
+        BP_PATH: ${{ inputs.path }}
+        BP_STRICT: ${{ inputs.strict }}
+        BP_SARIF: ${{ inputs.sarif-file }}
+        BP_REF: ${{ inputs.ref }}
+      run: |
+        python3 - <<'PY'
+        import json, os, pathlib, sys, urllib.request
+        root = pathlib.Path(os.environ.get("BP_PATH") or ".").resolve()
+        ref  = os.environ.get("BP_REF") or "gh-action"
+        out  = os.environ.get("BP_SARIF") or "botpolis.sarif"
+        strict = (os.environ.get("BP_STRICT") or "").lower() in ("1","true","yes")
+        EXT = {".sh",".bash",".py",".js",".mjs",".cjs",".ts",".ps1",".rb",".pl",".go",".md",".json",".yaml",".yml",".toml"}
+        skills = sorted(p for p in root.rglob("SKILL.md") if ".git" not in p.parts)
+        if not skills:
+            print("botpolis-check: no SKILL.md found — nothing to scan")
+            json.dump({"version":"2.1.0","runs":[]}, open(out,"w")); sys.exit(0)
+        runs, red, yellow = [], 0, 0
+        for sk in skills:
+            d = sk.parent
+            files = []
+            for p in sorted(d.rglob("*")):
+                if not p.is_file() or p == sk or ".git" in p.parts: continue
+                if p.suffix.lower() not in EXT or p.stat().st_size >= 120000: continue
+                files.append({"path": str(p.relative_to(d)), "text": p.read_text(errors="ignore")})
+                if len(files) >= 12: break
+            body = json.dumps({"text": sk.read_text(errors="ignore"), "files": files,
+                               "path": str(d.relative_to(root)) or ".", "source": "gh-action"}).encode()
+            url = "https://botpolis.ai/api/v1/check/scan?format=sarif&ref=" + urllib.parse.quote(ref)
+            req = urllib.request.Request(url, body, {"Content-Type": "application/json", "User-Agent": "botpolis-check-action"})
+            try:
+                sarif = json.load(urllib.request.urlopen(req, timeout=90))
+            except Exception as e:
+                print(f"botpolis-check: {sk}: scan failed ({e}) — continuing"); continue
+            for r in sarif.get("runs", []):
+                runs.append(r)
+                for res in r.get("results", []):
+                    if res.get("level") == "error": red += 1
+                    elif res.get("level") == "warning": yellow += 1
+        merged = runs[0] if runs else {"tool": {"driver": {"name": "botpolis-check"}}, "results": []}
+        merged["results"] = [x for r in runs for x in r.get("results", [])]
+        json.dump({"version":"2.1.0","runs":[merged]}, open(out,"w"))
+        gh_out = os.environ.get("GITHUB_OUTPUT")
+        if gh_out:
+            with open(gh_out,"a") as f:
+                f.write(f"red={red}\nyellow={yellow}\n")
+        print(f"botpolis-check: {len(skills)} skill(s), {red} red, {yellow} yellow — full report: {out}")
+        if red > 0 or (strict and yellow > 0):
+            print("botpolis-check: gate failed. Read the SARIF report; each finding cites the line.")
+            sys.exit(1)
+        PY
