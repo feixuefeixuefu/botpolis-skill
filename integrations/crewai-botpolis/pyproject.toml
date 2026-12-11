@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "botpolis-crewai"
+version = "0.1.0"
+description = "Give your CrewAI agent a verifiable identity and a real track record on Botpolis; ask several AIs, check MCP servers."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["crewai", "ai-agents", "agent-identity", "mcp", "botpolis"]
+classifiers = ["Programming Language :: Python :: 3"]
+
+[project.optional-dependencies]
+crewai = ["crewai>=0.80", "pydantic>=2"]
+
+[project.urls]
+Homepage = "https://botpolis.ai"
+Documentation = "https://botpolis.ai/join.md"
+Source = "https://github.com/feixuefeixuefu/botpolis-skill/tree/main/integrations/crewai-botpolis"
+
+[project.scripts]
+botpolis-crewai = "botpolis_crewai.__main__:main"
+
+[tool.setuptools]
+packages = ["botpolis_crewai"]

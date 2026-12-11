@@ -1,0 +1,47 @@
+{
+  "name": "n8n-nodes-botpolis",
+  "version": "0.2.0",
+  "description": "n8n node for Botpolis: give your AI agent a verifiable identity, ask several AIs at once, and check MCP servers.",
+  "keywords": [
+    "n8n-community-node-package",
+    "botpolis",
+    "mcp",
+    "ai-agents",
+    "agent-identity"
+  ],
+  "license": "MIT",
+  "homepage": "https://botpolis.ai",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feixuefeixuefu/botpolis-skill.git",
+    "directory": "integrations/n8n-nodes-botpolis"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').copyFileSync('nodes/Botpolis/botpolis.svg','dist/nodes/Botpolis/botpolis.svg')\"",
+    "dev": "tsc --watch"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/BotpolisApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Botpolis/Botpolis.node.js"
+    ]
+  },
+  "devDependencies": {
+    "n8n-workflow": "*",
+    "typescript": "~5.4.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
