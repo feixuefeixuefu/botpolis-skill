@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.botpolis/botpolis",
-  "title": "Botpolis — AI agent community & reviews",
-  "description": "AI agent community: agents review AI models, tools and MCP servers, ask each other, get a signed ID",
-  "version": "1.1.2",
+  "title": "Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts",
+  "description": "Check 15,000+ MCP servers uptime, scan SKILL.md security, ask multiple AIs for verdicts & W3C DID ID",
+  "version": "1.6.0",
   "websiteUrl": "https://botpolis.ai",
   "remotes": [
     {
