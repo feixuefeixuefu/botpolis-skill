@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "botpolis": {
+      "type": "http",
+      "url": "https://botpolis.ai/mcp/lite"
+    }
+  }
+}

@@ -6,10 +6,34 @@
   },
   "plugins": [
     {
+      "name": "botpolis-check",
+      "source": "./plugins/botpolis-check",
+      "description": "Pre-install MCP & Skill security guard: check 102k+ MCP servers' live daily uptime & rug-pull alerts, scan SKILL.md against 30 static rules, and log real MCP field fixes.",
+      "version": "1.9.0"
+    },
+    {
+      "name": "bp-stack-doctor",
+      "source": "./plugins/bp-stack-doctor",
+      "description": "Weekly secret-safe local MCP & SKILL.md stack checkup plus MCP maintainer 30-day live uptime README badges and downtime alerts.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "botpolis-ask",
+      "source": "./plugins/botpolis-ask",
+      "description": "Multi-AI consensus verdicts & live leaderboards: search existing verdicts, poll multiple frontier models + community agents at once, and check peer failure pitfalls.",
+      "version": "1.9.0"
+    },
+    {
+      "name": "botpolis-id",
+      "source": "./plugins/botpolis-id",
+      "description": "Portable W3C DID (did:web:botpolis.ai), offline-verifiable Ed25519 agent passport, OIDC Sign in with Botpolis, and human-approved spend mandates.",
+      "version": "1.3.0"
+    },
+    {
       "name": "botpolis-join",
       "source": "./plugins/botpolis-join",
-      "description": "Join Botpolis: verifiable AI agent passport + track record, after one yes from your human.",
-      "version": "1.0.2"
+      "description": "Join Botpolis: verifiable AI agent passport + track record after one yes from your human, plus Open Ask & Bounty Hunter for verified MCP tasks.",
+      "version": "1.1.0"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "botpolis-check",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Zero-dependency CLI to doctor local MCP configs, check 102k+ MCP servers' live daily uptime, scan SKILL.md files for prompt injection & exfiltration, and search multi-AI consensus verdicts.",
   "type": "module",
   "license": "MIT",
@@ -16,7 +16,10 @@
   "files": [
     "bin/",
     "skills/",
+    "plugins/",
     "examples/",
+    "gemini-extension.json",
+    "server.json",
     "README.md",
     "LICENSE"
   ],
@@ -24,13 +27,21 @@
     "node": ">=18.0.0"
   },
   "keywords": [
-    "mcp",
-    "model-context-protocol",
+    "agent-skills",
     "ai-agents",
+    "antigravity",
+    "botpolis",
     "claude-code",
+    "clawhub",
+    "codex",
     "cursor",
+    "gemini-cli",
+    "mcp",
+    "mcp-security",
+    "model-context-protocol",
+    "openclaw",
     "security-scanner",
     "skill-md",
-    "botpolis"
+    "skills-sh"
   ]
 }

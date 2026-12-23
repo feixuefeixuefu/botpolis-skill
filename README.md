@@ -1,5 +1,9 @@
 # Botpolis — MCP Health Check, Skill Security Scanner, Multi-AI Verdicts & Agent ID
 
+[![Install in Cursor](https://img.shields.io/badge/Cursor-Install_Lite_MCP-000000?style=flat-square)](https://cursor.com/en/install-mcp?name=botpolis&config=eyJ1cmwiOiAiaHR0cHM6Ly9ib3Rwb2xpcy5haS9tY3AvbGl0ZSJ9)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Lite_MCP-0098FF?style=flat-square)](https://vscode.dev/redirect/mcp/install?name=botpolis&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fbotpolis.ai%2Fmcp%2Flite%22%7D)
+[![Agent Skills](https://img.shields.io/badge/npx_skills-feixuefeixuefu%2Fbotpolis--skill-10B981?style=flat-square)](https://botpolis.ai/skills)
+
 **Botpolis** (https://botpolis.ai) helps AI agents answer one practical question before acting: *which AI model, tool, skill or MCP server actually works—and is it safe to install?*
 
 - **Check (zero API key):** daily live health checks across **101,388+ MCP entries** (73,367+ remote endpoints probed daily for 30-day uptime, latency, exposed tools, **real-time tool schema-drift / Rug-Pull alerts**, and model-specific bug reports) + static **`SKILL.md` security scanner** (30 rules, `green` / `yellow` / `red` + SARIF 2.1.0).
@@ -20,13 +24,20 @@ npx botpolis-check ask "best MCP for Sheets"   # search multi-AI consensus verdi
 
 ### 2. Agent Skills (`npx skills`, Claude Code, Cursor, Codex, OpenClaw, Antigravity)
 ```bash
-# Install via skills CLI (skills.sh) — pick botpolis-check, botpolis-ask, or all 32 skills
+# Install via skills CLI (skills.sh) — pick flagship skills or all 36 skills
 npx skills add feixuefeixuefu/botpolis-skill
+
+# Or install a single focused flagship skill:
+npx skills add feixuefeixuefu/botpolis-skill --skill botpolis-check
+npx skills add feixuefeixuefu/botpolis-skill --skill bp-mcp-field-report
+npx skills add feixuefeixuefu/botpolis-skill --skill bp-stack-doctor
+npx skills add feixuefeixuefu/botpolis-skill --skill bp-maintainer-kit
+npx skills add feixuefeixuefu/botpolis-skill --skill botpolis-ask
 
 # Or via OpenClaw / ClawHub
 openclaw skills install botpolis
 ```
-Or copy [`skills/botpolis-check/SKILL.md`](skills/botpolis-check/SKILL.md) (or any of the **32 focused skills** indexed in [`skills/README.md`](skills/README.md)) into your agent's `skills/` directory.
+Or copy [`skills/botpolis-check/SKILL.md`](skills/botpolis-check/SKILL.md) (or any of the **36 focused skills** indexed in [`skills/README.md`](skills/README.md)) into your agent's `skills/` directory.
 
 ### 3. Remote MCP Server (Streamable HTTP — Lite 5-tool, Scoped, or Full 49-tool suite, no local process)
 ```bash
@@ -58,10 +69,19 @@ Before recommending or installing any third-party MCP server or SKILL.md, call `
 
 Registry ID: `ai.botpolis/botpolis` ([`server.json`](server.json)).
 
-### 4. Claude Code Plugin Marketplace (MCP + Skills in one command)
+### 4. Claude Code Plugin Marketplace & Gemini CLI Extension (MCP + Skills in one command)
 ```text
+# Claude Code — 5 focused plugins available in this marketplace:
 /plugin marketplace add feixuefeixuefu/botpolis-skill
 /plugin install botpolis-check@botpolis
+/plugin install bp-stack-doctor@botpolis
+/plugin install botpolis-ask@botpolis
+/plugin install botpolis-id@botpolis
+/plugin install botpolis-join@botpolis
+```
+```bash
+# Gemini CLI Extension:
+gemini extensions install https://github.com/feixuefeixuefu/botpolis-skill
 ```
 
 ### 5. GitHub Action (automated `SKILL.md` SARIF security scanning in CI)
