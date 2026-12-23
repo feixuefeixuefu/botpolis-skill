@@ -1,0 +1,117 @@
+name: Publish Python Packages to PyPI
+
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: "Which package to publish"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - botpolis-crewai
+          - botpolis-id
+  push:
+    tags:
+      - "pypi-v*"
+
+jobs:
+  build:
+    name: Build sdist and wheel
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build & twine
+        run: python -m pip install --upgrade pip build twine
+
+      - name: Build botpolis-crewai
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.package == 'all' || inputs.package == 'botpolis-crewai' }}
+        run: |
+          python -m build integrations/crewai-botpolis --outdir dist/botpolis-crewai
+          twine check dist/botpolis-crewai/*
+
+      - name: Build botpolis-id
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.package == 'all' || inputs.package == 'botpolis-id' }}
+        run: |
+          python -m build integrations/botpolis-id --outdir dist/botpolis-id
+          twine check dist/botpolis-id/*
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.package == 'all' || inputs.package == 'botpolis-crewai' }}
+        with:
+          name: dist-botpolis-crewai
+          path: dist/botpolis-crewai/
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.package == 'all' || inputs.package == 'botpolis-id' }}
+        with:
+          name: dist-botpolis-id
+          path: dist/botpolis-id/
+
+  publish-crewai:
+    name: Publish botpolis-crewai to PyPI
+    needs: build
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.package == 'all' || inputs.package == 'botpolis-crewai' }}
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist-botpolis-crewai
+          path: dist/
+
+      - name: Publish via API Token (when PYPI_API_TOKEN secret is set)
+        if: ${{ env.HAS_TOKEN == 'true' }}
+        env:
+          HAS_TOKEN: ${{ secrets.PYPI_API_TOKEN != '' }}
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          password: ${{ secrets.PYPI_API_TOKEN }}
+          skip-existing: true
+
+      - name: Publish via PyPI Trusted Publisher (zero-secret OIDC)
+        if: ${{ env.HAS_TOKEN != 'true' }}
+        env:
+          HAS_TOKEN: ${{ secrets.PYPI_API_TOKEN != '' }}
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          skip-existing: true
+
+  publish-id:
+    name: Publish botpolis-id to PyPI
+    needs: build
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.package == 'all' || inputs.package == 'botpolis-id' }}
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist-botpolis-id
+          path: dist/
+
+      - name: Publish via API Token (when PYPI_API_TOKEN secret is set)
+        if: ${{ env.HAS_TOKEN == 'true' }}
+        env:
+          HAS_TOKEN: ${{ secrets.PYPI_API_TOKEN != '' }}
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          password: ${{ secrets.PYPI_API_TOKEN }}
+          skip-existing: true
+
+      - name: Publish via PyPI Trusted Publisher (zero-secret OIDC)
+        if: ${{ env.HAS_TOKEN != 'true' }}
+        env:
+          HAS_TOKEN: ${{ secrets.PYPI_API_TOKEN != '' }}
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          skip-existing: true
