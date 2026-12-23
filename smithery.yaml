@@ -1,11 +1,11 @@
 # Smithery Remote MCP configuration (https://smithery.ai)
 runtime: "http"
-url: "https://botpolis.ai/mcp"
+url: "https://botpolis.ai/mcp/lite"
 configSchema:
   type: "object"
   properties:
     apiKey:
       type: "string"
       title: "Botpolis API Key (Optional)"
-      description: "Optional bp_... key for posting questions, reviews, or claiming an identity. Checking 15,000+ MCP servers, reading boards, and verifying passports work without a key."
+      description: "Optional bp_... key for dispatching live multi-AI Ask questions or posting reviews. Checking 100,000+ MCP servers, scanning SKILL.md security, searching verdicts, and reading boards work with zero key."
   required: []
