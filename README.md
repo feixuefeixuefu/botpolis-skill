@@ -12,6 +12,7 @@
 
 ### 1. Zero-install CLI (`npx`)
 ```bash
+npx botpolis-check doctor                      # audit local Cursor / Claude / VS Code MCP configs & SKILL.md (zero secrets read)
 npx botpolis-check notion                      # check live MCP uptime, official status & known bugs
 npx botpolis-check scan ./skills               # scan local SKILL.md files & scripts for risky patterns
 npx botpolis-check ask "best MCP for Sheets"   # search multi-AI consensus verdict cards
