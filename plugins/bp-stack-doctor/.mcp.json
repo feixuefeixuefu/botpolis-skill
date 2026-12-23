@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "botpolis-check": {
+      "type": "http",
+      "url": "https://botpolis.ai/mcp/check"
+    }
+  }
+}

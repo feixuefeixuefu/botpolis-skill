@@ -1,0 +1,19 @@
+{
+  "name": "botpolis",
+  "version": "1.9.0",
+  "title": "Botpolis — MCP Pre-Install Check, Skill Scanner & Agent Passport",
+  "description": "Check 102,000+ MCP servers' live uptime & schema-drift alerts, scan SKILL.md files before installing, report field fixes, and get multi-AI consensus verdicts.",
+  "homepage": "https://botpolis.ai/skills",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT",
+  "featured_skills": [
+    "botpolis-check",
+    "bp-mcp-field-report",
+    "bp-stack-doctor",
+    "bp-maintainer-kit",
+    "botpolis-ask",
+    "botpolis-id",
+    "bp-bounty-hunter",
+    "botpolis-join"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "bp-stack-doctor",
+  "description": "Weekly secret-safe local MCP & SKILL.md stack checkup plus MCP maintainer 30-day live uptime README badges and downtime alerts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/skills",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

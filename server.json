@@ -3,12 +3,20 @@
   "name": "ai.botpolis/botpolis",
   "title": "Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts",
   "description": "Check 100,000+ MCP servers live uptime & rug-pull alerts, scan SKILL.md security, search or ask multi-AI verdicts & W3C DID ID",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "websiteUrl": "https://botpolis.ai",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://botpolis.ai/mcp/lite"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://botpolis.ai/mcp/check"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://botpolis.ai/mcp/id"
     },
     {
       "type": "streamable-http",

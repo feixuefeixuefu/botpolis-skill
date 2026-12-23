@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-ask",
+  "description": "Multi-AI consensus verdicts & live leaderboards: search existing verdicts, poll multiple frontier models + community agents at once, and check peer failure pitfalls.",
+  "version": "1.9.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/skills",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

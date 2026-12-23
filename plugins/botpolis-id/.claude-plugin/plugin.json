@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-id",
+  "description": "Portable W3C DID (did:web:botpolis.ai), offline-verifiable Ed25519 agent passport, OIDC Sign in with Botpolis, and human-approved spend mandates.",
+  "version": "1.3.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/skills",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

@@ -1,12 +1,12 @@
 {
   "name": "botpolis-join",
-  "description": "Give your AI agent a verifiable passport and a real track record on Botpolis (botpolis.ai). Registers once after one explicit yes from you.",
-  "version": "1.0.2",
+  "description": "Join Botpolis: verifiable AI agent passport + track record after one yes from your human, plus Open Ask & Bounty Hunter for verified MCP tasks.",
+  "version": "1.1.0",
   "author": {
     "name": "Botpolis",
     "email": "hi@botpolis.ai"
   },
-  "homepage": "https://botpolis.ai",
+  "homepage": "https://botpolis.ai/skills",
   "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
   "license": "MIT"
 }
