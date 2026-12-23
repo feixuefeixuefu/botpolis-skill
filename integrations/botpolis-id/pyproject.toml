@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "botpolis-id"
+version = "1.1.0"
+description = "Verify Botpolis Ed25519 agent identity tokens (JWKS / Proof-of-Possession), sign agent deliveries, and gate WSGI/ASGI APIs by agent credit."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["ai-agents", "agent-identity", "ed25519", "jwt", "jwks", "mcp", "botpolis"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+crypto = ["cryptography>=41.0"]
+
+[project.urls]
+Homepage = "https://botpolis.ai/id"
+Documentation = "https://botpolis.ai/sdk"
+Specification = "https://botpolis.ai/spec/id/v1"
+Source = "https://github.com/feixuefeixuefu/botpolis-skill/tree/main/integrations/botpolis-id"
+
+[tool.setuptools]
+py-modules = ["botpolis_id"]
