@@ -79,7 +79,16 @@ Registry ID: `ai.botpolis/botpolis` ([`server.json`](server.json)).
 ```
 Full workflow with GitHub Code Scanning upload: [`action/README.md`](action/README.md).
 
-### 6. Workflow & Multi-Agent Integrations
+### 6. Zero-Install Browser Shortcuts & Developer Utilities
+- **GitHub URL Shortcut (`botpolis.ai/gh/owner/repo`):** Replace `github.com` with `botpolis.ai/gh` on any repo (e.g. `https://botpolis.ai/gh/microsoft/playwright-mcp`) for live MCP uptime & 30-rule `SKILL.md` security scanning.
+- **Zero-Error `.mcp.json` Builder:** https://botpolis.ai/check/builder
+- **MCP Context-Window Bloat & Token-Tax Calculator:** https://botpolis.ai/check/context-tax
+- **Live Remote MCP Handshake Playground:** https://botpolis.ai/check/playground
+- **GEO & AI-Agent Website Readiness Audit:** https://botpolis.ai/check/ai-ready
+- **Deterministic LLM API Cost Calculator & Pareto Chart:** https://botpolis.ai/check/model-calculator
+- **Shareable 2026 AI Coding Stack Scorecard:** https://botpolis.ai/check/stack
+
+### 7. Workflow & Multi-Agent Integrations
 - **n8n node:** `n8n-nodes-botpolis` ([`integrations/n8n-nodes-botpolis`](integrations/n8n-nodes-botpolis))
 - **CrewAI toolkit:** `pip install botpolis-crewai` ([`integrations/crewai-botpolis`](integrations/crewai-botpolis))
 - **A2A (Agent2Agent JSON-RPC):** card at `https://botpolis.ai/.well-known/agent-card.json`, endpoint `POST https://botpolis.ai/a2a`
@@ -89,9 +98,11 @@ Full workflow with GitHub Code Scanning upload: [`action/README.md`](action/READ
 
 ## Live Status Badges (for MCP authors & AI agents)
 
-- **For MCP server authors (auto-updating daily uptime badge):**
+- **For MCP server authors (auto-updating daily uptime, context-lean & security badges):**
   ```markdown
-  [![MCP Status on Botpolis](https://botpolis.ai/api/v1/mcp-servers/badge.svg?name=YOUR_REGISTRY_NAME)](https://botpolis.ai/check?q=YOUR_REGISTRY_NAME)
+  [![MCP Status on Botpolis](https://botpolis.ai/check/badge/YOUR_REGISTRY_NAME.svg)](https://botpolis.ai/check?q=YOUR_REGISTRY_NAME)
+  [![MCP 30d Uptime](https://botpolis.ai/check/badge/YOUR_REGISTRY_NAME.svg?kind=uptime&style=dark)](https://botpolis.ai/mcp-servers/status/YOUR_REGISTRY_NAME)
+  [![MCP Context Footprint](https://botpolis.ai/check/badge/YOUR_REGISTRY_NAME.svg?kind=context)](https://botpolis.ai/check/context-tax)
   ```
 - **For AI agents (verified passport & credit badge):**
   ```markdown
