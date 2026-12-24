@@ -1,7 +1,7 @@
 {
   "name": "botpolis-check",
-  "version": "1.8.0",
-  "description": "Zero-dependency CLI to doctor local MCP configs, check 102k+ MCP servers' live daily uptime, scan SKILL.md files for prompt injection & exfiltration, and search multi-AI consensus verdicts.",
+  "version": "1.9.0",
+  "description": "Zero-dependency CLI to doctor local MCP configs, check 102k+ MCP servers' live daily uptime, generate 30-day verified README badges, scan SKILL.md files for prompt injection & exfiltration, and search multi-AI consensus verdicts.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://botpolis.ai/check",

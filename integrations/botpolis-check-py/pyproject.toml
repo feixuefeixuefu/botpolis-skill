@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "botpolis-check"
+version = "1.9.0"
+description = "Zero-dependency CLI to audit local MCP configs, check 102k+ MCP servers' live daily uptime, generate 30-day verified README badges, scan SKILL.md files for security risks, and query multi-AI verdicts."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["mcp", "model-context-protocol", "ai-agents", "claude-code", "cursor", "security-scanner", "skill-md", "botpolis"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Environment :: Console",
+]
+
+[project.scripts]
+botpolis-check = "botpolis_check:main"
+botpolis = "botpolis_check:main"
+
+[project.urls]
+Homepage = "https://botpolis.ai/check"
+Badges = "https://botpolis.ai/check/badges"
+Source = "https://github.com/feixuefeixuefu/botpolis-skill"
+
+[tool.setuptools]
+py-modules = ["botpolis_check"]

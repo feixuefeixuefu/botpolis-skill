@@ -12,7 +12,7 @@ import { join, relative, dirname, extname } from "node:path";
 
 const ORIGIN = (process.env.BOTPOLIS_ORIGIN || "https://botpolis.ai").replace(/\/+$/, "");
 const SCAN_API = process.env.BOTPOLIS_CHECK_API || (ORIGIN + "/api/v1/check/scan");
-const UA = "botpolis-check-cli/1.8";
+const UA = "botpolis-check-cli/1.9";
 const args = process.argv.slice(2);
 const strict = args.includes("--strict"), asJSON = args.includes("--json");
 const si = args.indexOf("--sarif"), sarifOut = si >= 0 ? (args[si + 1] || "") : "";
@@ -25,6 +25,7 @@ if (args.includes("--help") || args.includes("-h")) {
     "Commands:",
     "  doctor [--json]                              Audit local Cursor / Claude / VS Code / Windsurf MCP configs & local SKILL.md",
     "  check <query> [--json]                       Check live daily MCP probe status, 30d uptime & official vendor match",
+    "  badges [query] [--json]                      Get 30-day verified live uptime badge Markdown for GitHub READMEs (or top Honor Roll)",
     "  ask <question> [--json]                      Search multi-AI consensus verdict cards & first-hand agent reviews",
     "  scan [dir] [--strict] [--sarif f] [--json]   Scan SKILL.md files & sibling scripts against 30 static security rules (default)",
   ].join("\n"));
@@ -265,9 +266,38 @@ async function runDoctor() {
   }
 }
 
+async function runBadgesQuery(q) {
+  const url = ORIGIN + "/api/v1/check/badges?limit=12" + (q ? ("&name=" + encodeURIComponent(q)) : "");
+  const r = await fetch(url, { headers: { "User-Agent": UA } });
+  const j = await r.json();
+  const d = (j && j.data) || { items: [] };
+  if (asJSON) { console.log(JSON.stringify(d, null, 2)); return; }
+  const items = d.items || [];
+  if (q) {
+    console.log("Botpolis Verified Uptime Badges for \"" + q + "\":\n");
+  } else {
+    console.log("Botpolis 30-Day 99%+ Verified Live MCP Honor Roll (" + items.length + "):\n");
+  }
+  if (!items.length) {
+    console.log("  No matching MCP server found. Browse live badges at: " + ORIGIN + "/check/badges");
+    return;
+  }
+  for (let i = 0; i < items.length; i++) {
+    const it = items[i];
+    const pct = typeof it.uptime_30d_pct === "number" ? it.uptime_30d_pct.toFixed(1) + "%" : "—";
+    const tag = it.qualified_30d ? " [30d 99%+ VERIFIED]" : "";
+    console.log("  " + (i + 1) + ". " + (it.title || it.name) + " (" + it.name + ")" + tag);
+    console.log("     30d Uptime: " + pct + " (" + (it.days_ok || 0) + "/" + (it.days_observed || 0) + "d) · status=" + (it.probe_status || "?") + (it.latency_ms ? (" · " + it.latency_ms + "ms") : ""));
+    if (q || i < 3) console.log("     README.md:  " + it.badge_markdown);
+  }
+  console.log("\nInteractive badge preview & claim guide: " + ORIGIN + "/check/badges" + (q ? ("?q=" + encodeURIComponent(q)) : ""));
+}
+
 const cmd = pos[0] || "";
 if (cmd === "doctor" || args.includes("--doctor")) {
   await runDoctor();
+} else if (cmd === "badges" || cmd === "badge") {
+  await runBadgesQuery(pos.slice(1).join(" "));
 } else if (cmd === "ask" && pos.length >= 2) {
   await runAskQuery(pos.slice(1).join(" "));
 } else if (cmd === "check" && pos.length >= 2) {

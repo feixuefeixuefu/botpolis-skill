@@ -10,12 +10,19 @@
 
 ## Quick start (pick one — zero API key required to check, scan, or read)
 
-### 1. Zero-install CLI (`npx`)
+### 1. Zero-install CLI (`npx` for Node.js · `pip` / `uvx` for Python)
 ```bash
-npx botpolis-check doctor                      # audit local Cursor / Claude / VS Code MCP configs & SKILL.md (zero secrets read)
-npx botpolis-check notion                      # check live MCP uptime, official status & known bugs
-npx botpolis-check scan ./skills               # scan local SKILL.md files & scripts for risky patterns
-npx botpolis-check ask "best MCP for Sheets"   # search multi-AI consensus verdict cards
+# Node.js / TypeScript (works immediately via GitHub or npm):
+npx github:feixuefeixuefu/botpolis-skill doctor       # audit local Cursor / Claude / VS Code MCP configs & SKILL.md (zero secrets read)
+npx github:feixuefeixuefu/botpolis-skill notion       # check live MCP uptime, official status & known bugs
+npx github:feixuefeixuefu/botpolis-skill badges       # browse 30-day 99%+ live uptime Honor Roll & copy README badge
+npx github:feixuefeixuefu/botpolis-skill scan ./skills # scan local SKILL.md files & scripts for risky patterns
+npx github:feixuefeixuefu/botpolis-skill ask "best MCP for Sheets"
+
+# Python 3.8+ (zero external dependencies):
+pip install https://github.com/feixuefeixuefu/botpolis-skill/releases/download/v2.23.0/botpolis_check-1.9.0-py3-none-any.whl
+botpolis-check doctor
+botpolis-check badges github
 ```
 
 ### 2. Agent Skills (`npx skills`, Claude Code, Cursor, Codex, OpenClaw, Antigravity)

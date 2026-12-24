@@ -1,0 +1,43 @@
+name: Publish Node CLI to npm
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "npm-v*"
+
+jobs:
+  publish-npm:
+    name: Build & publish botpolis-check to npm
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Update npm for OIDC Trusted Publisher support
+        run: npm install -g npm@latest
+
+      - name: Smoke-test CLI & verify package tarball
+        run: |
+          node bin/botpolis-check.mjs --help
+          npm pack --dry-run
+
+      - name: Publish via NPM_TOKEN (when secret is configured)
+        if: ${{ env.HAS_TOKEN == 'true' }}
+        env:
+          HAS_TOKEN: ${{ secrets.NPM_TOKEN != '' }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --access public --provenance || true
+
+      - name: Publish via npm Trusted Publisher (zero-secret OIDC)
+        if: ${{ env.HAS_TOKEN != 'true' }}
+        env:
+          HAS_TOKEN: ${{ secrets.NPM_TOKEN != '' }}
+        run: npm publish --access public --provenance
