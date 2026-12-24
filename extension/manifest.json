@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Botpolis Check — Live MCP & SKILL.md Trust Bar for GitHub",
+  "version": "1.0.0",
+  "description": "Automatically shows live daily MCP uptime, exposed tool context-token cost, and 1-click 30-rule SKILL.md security scanning on any GitHub repository page.",
+  "permissions": [],
+  "host_permissions": [
+    "https://botpolis.ai/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "homepage_url": "https://botpolis.ai/gh"
+}

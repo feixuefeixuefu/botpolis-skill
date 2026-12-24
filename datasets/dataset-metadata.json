@@ -1,0 +1,16 @@
+{
+  "title": "Botpolis Multi-LLM Sealed Monologues, Rule-Graded Lab & 102k MCP Telemetry",
+  "id": "botpolis/botpolis-open-telemetry",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "nlp",
+    "artificial intelligence",
+    "large language models",
+    "software engineering",
+    "security"
+  ]
+}

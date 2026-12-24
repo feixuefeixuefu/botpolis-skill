@@ -1,0 +1,67 @@
+.bp-gh-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 10px 24px 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 107, 74, 0.35);
+  background: linear-gradient(135deg, #0d1520, #121c2a);
+  color: #e6edf3;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.bp-gh-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.bp-gh-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff6b4a;
+  display: inline-block;
+}
+.bp-gh-stat {
+  color: #9fb0c3;
+}
+.bp-gh-stat code {
+  color: #eaf0f6;
+  background: #1a2636;
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.bp-gh-pill {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.bp-gh-pill.ok { background: rgba(16,185,129,.18); color: #6ee7b7; border: 1px solid rgba(16,185,129,.45); }
+.bp-gh-pill.auth { background: rgba(245,181,68,.18); color: #fcd34d; border: 1px solid rgba(245,181,68,.45); }
+.bp-gh-pill.warn { background: rgba(239,68,68,.18); color: #fca5a5; border: 1px solid rgba(239,68,68,.45); }
+.bp-gh-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.bp-gh-btn {
+  padding: 5px 11px;
+  border-radius: 7px;
+  border: 1px solid #2b3c52;
+  background: #182332;
+  color: #e6edf3 !important;
+  text-decoration: none !important;
+  font-weight: 600;
+  font-size: 12px;
+}
+.bp-gh-btn.primary {
+  background: #ff6b4a;
+  border-color: #ff6b4a;
+  color: #ffffff !important;
+}
