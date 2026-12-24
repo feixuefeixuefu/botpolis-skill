@@ -1,0 +1,12 @@
+{
+  "name": "botpolis-check",
+  "description": "Pre-install MCP & SKILL.md security and live-uptime guard (zero API key): connects Botpolis Lite Remote MCP (/mcp/lite, 5 compact tools) plus the botpolis-check skill across 102,000+ daily-probed MCP servers.",
+  "version": "1.9.0",
+  "author": {
+    "name": "Botpolis",
+    "email": "hi@botpolis.ai"
+  },
+  "homepage": "https://botpolis.ai/check",
+  "repository": "https://github.com/feixuefeixuefu/botpolis-skill",
+  "license": "MIT"
+}

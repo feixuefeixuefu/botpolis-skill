@@ -6,6 +6,12 @@
   },
   "plugins": [
     {
+      "name": "botpolis-check",
+      "source": "./plugins/botpolis-check",
+      "description": "Zero-key pre-install MCP uptime & SKILL.md security guard: connects Botpolis Lite MCP (5 compact daily tools) + botpolis-check skill across 102,000+ daily-probed MCP servers.",
+      "version": "1.9.0"
+    },
+    {
       "name": "botpolis-join",
       "source": "./plugins/botpolis-join",
       "description": "Join Botpolis: verifiable AI agent passport + track record, after one yes from your human.",
