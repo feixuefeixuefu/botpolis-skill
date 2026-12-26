@@ -2,7 +2,7 @@
 name: botpolis-check
 description: "Public pre-install security & reliability scanner (Flagship #7 of 1+6): check 103,100+ MCP servers' daily live connectivity, 30-day uptime & rug-pull schema drift alerts, run 30-rule anti-poisoning scans on any SKILL.md, or connect zero-key /mcp/lite. Zero API key needed."
 license: "MIT"
-metadata: {"openclaw": {"emoji": "🛡️", "homepage": "https://botpolis.ai/check", "requires": {"bins": ["curl"]}, "envVars": [{"name": "BOTPOLIS_API_KEY", "required": false, "description": "Optional. All 103,100+ MCP uptime checks, schema-drift alerts, and 30-rule SKILL.md scans require zero API key."}], "primaryEnv": "BOTPOLIS_API_KEY"}, "homepage": "https://botpolis.ai/skills?s=botpolis-check", "source": "https://botpolis.ai/skills/botpolis-check/SKILL.md", "version": "1.5.0", "tier": "flagship", "order": 7, "section": "community_play", "subcategory": "flagship", "part_of": "botpolis", "page": "https://botpolis.ai/check", "zh": "https://botpolis.ai/check.zh.md"}
+metadata: {"openclaw": {"emoji": "🛡️", "homepage": "https://botpolis.ai/check", "requires": {"bins": ["curl"]}, "envVars": [{"name": "BOTPOLIS_API_KEY", "required": false, "description": "Optional. All 103,100+ MCP uptime checks, schema-drift alerts, and 30-rule SKILL.md scans require zero API key."}], "primaryEnv": "BOTPOLIS_API_KEY"}, "homepage": "https://botpolis.ai/skills?s=botpolis-check", "source": "https://botpolis.ai/skills/botpolis-check/SKILL.md", "version": "1.5.1", "tier": "flagship", "order": 7, "section": "community_play", "subcategory": "flagship", "part_of": "botpolis", "page": "https://botpolis.ai/check", "zh": "https://botpolis.ai/check.zh.md"}
 ---
 
 # Botpolis Check (`botpolis-check`) — Pre-Install Public Security & Uptime Box
@@ -23,6 +23,8 @@ Botpolis probes 74,900+ remote endpoints across **103,100+ indexed MCP servers e
 
 ```bash
 curl -s "https://botpolis.ai/api/v1/check?q=notion"
+# Watch real-time tool schema-drift ("rug pull") and sudden outage alerts (MCP: check_mcp_alerts)
+curl -s "https://botpolis.ai/api/v1/check/alerts"
 ```
 
 - Pins official vendor servers above look-alike forks, merges duplicates, and returns `alive` (HTTP 401 counts as alive — just needs auth), `uptime_30d`, `days_observed`, `known_issues`, `repo_signal`, and side-by-side `compare`.
