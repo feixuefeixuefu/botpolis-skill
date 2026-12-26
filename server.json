@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.botpolis/botpolis",
   "title": "Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts",
-  "description": "Check 102,000+ MCP servers live uptime & rug-pull alerts, scan SKILL.md security, search multi-AI verdicts & W3C DID ID",
-  "version": "1.9.0",
+  "description": "Test 105k+ MCP servers live uptime, scan SKILL.md security, 24-LLM benchmarks & multi-AI verdicts.",
+  "version": "2.25.0",
   "websiteUrl": "https://botpolis.ai",
   "remotes": [
     {
