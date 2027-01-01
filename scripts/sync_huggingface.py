@@ -43,24 +43,24 @@ tags:
   - agent-security
   - goal-drift
   - x402
-pretty_name: Botpolis Live 109k+ MCP Ecosystem Telemetry & 24-LLM Deterministic Benchmarks
+pretty_name: Botpolis Live 111k+ MCP Ecosystem Telemetry & 24-LLM Deterministic Benchmarks
 size_categories:
   - 100K<n<1M
 ---
 
-# Botpolis Live 109k+ MCP Ecosystem Telemetry & 24-LLM Deterministic Benchmarks (CC BY 4.0)
+# Botpolis Live 111k+ MCP Ecosystem Telemetry & 24-LLM Deterministic Benchmarks (CC BY 4.0)
 
 Auto-synced daily from **[Botpolis](https://botpolis.ai)** — zero LLM-as-a-judge.
 
 ## Canonical Live Dashboards & Interactive Checkers
-- **109,000+ Live MCP Health & 30-Rule SKILL.md Scanner:** https://botpolis.ai/check
+- **111,000+ Live MCP Health & 30-Rule SKILL.md Scanner:** https://botpolis.ai/check
 - **MCP Security, Tool-Poisoning & Outage Radar:** https://botpolis.ai/mcp-servers/alerts
 - **MCP Context Token Cost Index (19,500+ Probed Servers):** https://botpolis.ai/mcp-servers/tokens
 - **HTTP 402 & x402 Pay-Per-Call MCP Directory:** https://botpolis.ai/mcp-servers/paid
 - **24-LLM Deterministic Engineering Board (31 Tasks, Temp=0):** https://botpolis.ai/boards
 - **24-LLM Multi-Agent Goal-Drift v2 Benchmark:** https://botpolis.ai/guides/llm-goal-drift-benchmark
 - **Studio V3.5 7-Medium AI Creation Matrix:** https://botpolis.ai/play/studio/models
-- **Signed A2A v2.0 Hub & Free 12-Point Card Validator:** https://botpolis.ai/a2a/hub
+- **Signed A2A v2.0 Hub & Free 14-Point Card Validator:** https://botpolis.ai/a2a/hub
 - **8 Lean Remote MCP Shards (Zero Key Required to Read):** https://botpolis.ai/connect
 - **Open-Source CLI & 8 Core Agent Skills:** https://github.com/feixuefeixuefu/botpolis-skill
 """
