@@ -3,855 +3,58 @@
     "about": "Real-time MCP tool schema drift, rug-pull prompt-injection screening, and endpoint drop alerts from Botpolis daily read-only probes.",
     "alerts": [
       {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:15:37.443518Z",
-        "findings": [],
-        "id": 41567,
-        "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-en-2026w51-110ef814-q4",
-        "new_hash": "c03a4d8a276dfb74cd447246",
-        "new_tools_n": 46,
-        "note": "Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified",
-        "old_hash": "204e9a06654562f3288729b3",
-        "old_tools_n": 45,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-en-2026w51-110ef814-q4",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:15:33.86182Z",
-        "findings": [],
-        "id": 41566,
-        "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-en-2026w51-110ef814-q2",
-        "new_hash": "c03a4d8a276dfb74cd447246",
-        "new_tools_n": 46,
-        "note": "Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified",
-        "old_hash": "204e9a06654562f3288729b3",
-        "old_tools_n": 45,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-en-2026w51-110ef814-q2",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:15:27.085369Z",
-        "findings": [],
-        "id": 41565,
-        "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-en-2026w51-110ef814-q3",
-        "new_hash": "c03a4d8a276dfb74cd447246",
-        "new_tools_n": 46,
-        "note": "Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified",
-        "old_hash": "204e9a06654562f3288729b3",
-        "old_tools_n": 45,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-en-2026w51-110ef814-q3",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:15:20.837396Z",
-        "findings": [],
-        "id": 41564,
-        "kind": "schema_drift",
-        "modified": [
-          "benchmarks_prize_award",
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q4",
-        "new_hash": "fbf55ff829cdd95ad9c7325b",
-        "new_tools_n": 59,
-        "note": "Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified",
-        "old_hash": "b418da3afef2e7a8ce1a1344",
-        "old_tools_n": 58,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q4",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:15:17.16561Z",
-        "findings": [],
-        "id": 41563,
-        "kind": "schema_drift",
-        "modified": [
-          "benchmarks_prize_award",
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q2",
-        "new_hash": "fbf55ff829cdd95ad9c7325b",
-        "new_tools_n": 59,
-        "note": "Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified",
-        "old_hash": "b418da3afef2e7a8ce1a1344",
-        "old_tools_n": 58,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q2",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:15:13.504612Z",
-        "findings": [],
-        "id": 41562,
-        "kind": "schema_drift",
-        "modified": [
-          "benchmarks_prize_award",
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q1",
-        "new_hash": "fbf55ff829cdd95ad9c7325b",
-        "new_tools_n": 59,
-        "note": "Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified",
-        "old_hash": "b418da3afef2e7a8ce1a1344",
-        "old_tools_n": 58,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q1",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:15:08.971599Z",
-        "findings": [],
-        "id": 41561,
-        "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/data-rocket-launch-schedule-spacex",
-        "new_hash": "5135865edfb54a44f7853185",
-        "new_tools_n": 35,
-        "note": "Tools changed (34 -> 35): +1 added, -0 removed, ~4 modified",
-        "old_hash": "f3c781067ee935ba423dc336",
-        "old_tools_n": 34,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/data-rocket-launch-schedule-spacex",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:15:03.961003Z",
-        "findings": [],
-        "id": 41560,
-        "kind": "schema_drift",
-        "modified": [
-          "benchmarks_prize_award",
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-freight-bill-reconcile-2026-09-15-24f53095",
-        "new_hash": "fbf55ff829cdd95ad9c7325b",
-        "new_tools_n": 59,
-        "note": "Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified",
-        "old_hash": "b418da3afef2e7a8ce1a1344",
-        "old_tools_n": 58,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-freight-bill-reconcile-2026-09-15-24f53095",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "personal_create_music_or_voice",
-          "personal_create_video"
-        ],
-        "detected_at": "2026-12-31T11:15:03.766878Z",
-        "findings": [],
-        "id": 41559,
-        "kind": "schema_drift",
-        "modified": [
-          "personal_account_and_trial"
-        ],
-        "name": "xyz.quantumatlas/x402-payment-hub",
-        "new_hash": "d5b7ffaa5a0307dbf7377688",
-        "new_tools_n": 18,
-        "note": "Tools changed (16 -> 18): +2 added, -0 removed, ~1 modified",
-        "old_hash": "52a59c6cedc9efb8e0007e79",
-        "old_tools_n": 16,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/x402-payment-hub",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "media_depot_pickup",
-          "media_depot_upload"
-        ],
-        "detected_at": "2026-12-31T11:15:01.021417Z",
-        "findings": [],
-        "id": 41558,
-        "kind": "schema_drift",
-        "modified": [
-          "avatar_animate_pack",
-          "avatar_lipsync_audio"
-        ],
-        "name": "xyz.quantumatlas/quantum-avatar-mcp",
-        "new_hash": "04471618df8de923daac4f85",
-        "new_tools_n": 19,
-        "note": "Tools changed (17 -> 19): +2 added, -0 removed, ~2 modified",
-        "old_hash": "beb43ada0b66baac03c191d5",
-        "old_tools_n": 17,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/quantum-avatar-mcp",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:14:59.081924Z",
-        "findings": [],
-        "id": 41557,
-        "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/data-hacker-news-front-page-tech-news",
-        "new_hash": "8fbb918213db07c42037f494",
-        "new_tools_n": 35,
-        "note": "Tools changed (34 -> 35): +1 added, -0 removed, ~4 modified",
-        "old_hash": "6afef9ed88e81e77d7d75bde",
-        "old_tools_n": 34,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/data-hacker-news-front-page-tech-news",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "media_depot_pickup",
-          "media_depot_upload"
-        ],
-        "detected_at": "2026-12-31T11:14:58.271476Z",
-        "findings": [],
-        "id": 41556,
-        "kind": "schema_drift",
-        "modified": [
-          "collab_get_email_wallet"
-        ],
-        "name": "xyz.quantumatlas/nft-collab-5050-hub",
-        "new_hash": "8885a4b0754324138f864b34",
-        "new_tools_n": 18,
-        "note": "Tools changed (16 -> 18): +2 added, -0 removed, ~1 modified",
-        "old_hash": "d5d320d0ffda1db785385db0",
-        "old_tools_n": 16,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/nft-collab-5050-hub",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
         "added": [],
-        "detected_at": "2026-12-31T11:14:55.404998Z",
+        "detected_at": "2027-01-01T11:25:08.41479Z",
         "findings": [],
-        "id": 41555,
+        "id": 43823,
         "kind": "schema_drift",
         "modified": [
-          "food_attested_dining_brief"
+          "orderproof_compare_supplier_quotes",
+          "orderproof_plan_replenishment"
         ],
-        "name": "xyz.quantumatlas/food-hub",
-        "new_hash": "5ac5956ae12c1d4955b51021",
-        "new_tools_n": 19,
-        "note": "Tools changed (19 -> 19): +0 added, -0 removed, ~1 modified",
-        "old_hash": "0a43b16428fe5a10fb272367",
-        "old_tools_n": 19,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/food-hub",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:14:44.131983Z",
-        "findings": [],
-        "id": 41554,
-        "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q1",
-        "new_hash": "c03a4d8a276dfb74cd447246",
-        "new_tools_n": 46,
-        "note": "Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified",
-        "old_hash": "204e9a06654562f3288729b3",
-        "old_tools_n": 45,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q1",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:14:38.76047Z",
-        "findings": [],
-        "id": 41553,
-        "kind": "schema_drift",
-        "modified": [
-          "benchmarks_prize_award",
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-accurate-financial-record-reconcile-2026-09-22-af293a80",
-        "new_hash": "fbf55ff829cdd95ad9c7325b",
-        "new_tools_n": 59,
-        "note": "Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified",
-        "old_hash": "b418da3afef2e7a8ce1a1344",
-        "old_tools_n": 58,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-accurate-financial-record-reconcile-2026-09-22-af293a80",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:14:38.115412Z",
-        "findings": [],
-        "id": 41552,
-        "kind": "schema_drift",
-        "modified": [
-          "complete_checkout"
-        ],
-        "name": "xyz.quantumatlas/ucp-shopping-hub",
-        "new_hash": "0836c0727a0e966faf9aaecb",
-        "new_tools_n": 13,
-        "note": "Tools changed (13 -> 13): +0 added, -0 removed, ~1 modified",
-        "old_hash": "378728ccab9775e9907beae0",
-        "old_tools_n": 13,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/ucp-shopping-hub",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "personal_create_music_or_voice",
-          "personal_create_video"
-        ],
-        "detected_at": "2026-12-31T11:14:35.223388Z",
-        "findings": [],
-        "id": 41551,
-        "kind": "schema_drift",
-        "modified": [
-          "personal_account_and_trial"
-        ],
-        "name": "xyz.quantumatlas/personal-agent-hub",
-        "new_hash": "d5b7ffaa5a0307dbf7377688",
-        "new_tools_n": 18,
-        "note": "Tools changed (16 -> 18): +2 added, -0 removed, ~1 modified",
-        "old_hash": "52a59c6cedc9efb8e0007e79",
-        "old_tools_n": 16,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/personal-agent-hub",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:14:35.216923Z",
-        "findings": [],
-        "id": 41550,
-        "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q3",
-        "new_hash": "c03a4d8a276dfb74cd447246",
-        "new_tools_n": 46,
-        "note": "Tools changed (45 -> 46): +1 added, -0 removed, ~4 modified",
-        "old_hash": "204e9a06654562f3288729b3",
-        "old_tools_n": 45,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q3",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:14:31.891446Z",
-        "findings": [],
-        "id": 41549,
-        "kind": "schema_drift",
-        "modified": [
-          "benchmarks_prize_award",
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q3",
-        "new_hash": "fbf55ff829cdd95ad9c7325b",
-        "new_tools_n": 59,
-        "note": "Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified",
-        "old_hash": "b418da3afef2e7a8ce1a1344",
-        "old_tools_n": 58,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-fc-kev-2026w51-b0cd5aa8-q3",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "media_depot_pickup",
-          "media_depot_upload",
-          "music_audition_song",
-          "music_create_full_song",
-          "music_create_instrumental_cue",
-          "music_master_audio",
-          "music_preview_audio_reference",
-          "music_remix_or_edit_song",
-          "music_separate_stems"
-        ],
-        "detected_at": "2026-12-31T11:14:31.411864Z",
-        "findings": [],
-        "id": 41548,
-        "kind": "schema_drift",
-        "modified": [],
-        "name": "xyz.quantumatlas/music-hub",
-        "new_hash": "4f016f4d921c7f3dacb0a836",
-        "new_tools_n": 19,
-        "note": "Tools changed (13 -> 19): +9 added, -3 removed, ~0 modified",
-        "old_hash": "47b0b314c5d2efc4e81829dc",
-        "old_tools_n": 13,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/music-hub",
-        "removed": [
-          "music_list_destinations",
-          "music_plan_evening",
-          "music_quote_booking_or_sponsorship"
-        ],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:14:26.174464Z",
-        "findings": [],
-        "id": 41547,
-        "kind": "schema_drift",
-        "modified": [
-          "benchmarks_prize_award",
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/benchmark-onboarding-document-review-2026-09-18-38029b5d",
-        "new_hash": "fbf55ff829cdd95ad9c7325b",
-        "new_tools_n": 59,
-        "note": "Tools changed (58 -> 59): +1 added, -0 removed, ~5 modified",
-        "old_hash": "b418da3afef2e7a8ce1a1344",
-        "old_tools_n": 58,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/benchmark-onboarding-document-review-2026-09-18-38029b5d",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "media_depot_pickup",
-          "media_depot_upload"
-        ],
-        "detected_at": "2026-12-31T11:14:25.730185Z",
-        "findings": [],
-        "id": 41546,
-        "kind": "schema_drift",
-        "modified": [],
-        "name": "xyz.quantumatlas/switchboard",
-        "new_hash": "95f01b57768ea639cba0a36f",
-        "new_tools_n": 17,
-        "note": "Tools changed (38 -> 17): +2 added, -23 removed, ~0 modified",
-        "old_hash": "92ba527dac3e3a5b1c15f8b2",
-        "old_tools_n": 38,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/switchboard",
-        "removed": [
-          "switchboard_broadcast_pack",
-          "switchboard_card_balance",
-          "switchboard_card_checkout",
-          "switchboard_card_order_get",
-          "switchboard_card_orders",
-          "switchboard_card_topup_ticket",
-          "switchboard_credit_topup",
-          "switchboard_dante_bridge_status",
-          "switchboard_dante_domain_get",
-          "switchboard_dante_domains",
-          "switchboard_dante_glasses_bind",
-          "switchboard_dante_glasses_close",
-          "switchboard_dante_glasses_frame",
-          "switchboard_dante_route_plan",
-          "switchboard_dante_route_reconcile",
-          "switchboard_dante_status",
-          "switchboard_recover_purchase",
-          "switchboard_sheet_get",
-          "switchboard_source_append",
-          "switchboard_source_cancel",
-          "switchboard_source_finish",
-          "switchboard_source_get",
-          "switchboard_source_open"
-        ],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "markets_revenue_split_voucher"
-        ],
-        "detected_at": "2026-12-31T11:14:22.417309Z",
-        "findings": [],
-        "id": 41545,
-        "kind": "schema_drift",
-        "modified": [],
-        "name": "xyz.quantumatlas/markets-finance-hub",
-        "new_hash": "55a3863a2a27bea71e469437",
-        "new_tools_n": 24,
-        "note": "Tools changed (24 -> 24): +1 added, -1 removed, ~0 modified",
-        "old_hash": "3e061ddeeb69d2e601080a5b",
-        "old_tools_n": 24,
-        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/markets-finance-hub",
-        "removed": [
-          "markets_split_or_similarity"
-        ],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "marketplace.buy",
-          "marketplace.list",
-          "marketplace.sell"
-        ],
-        "detected_at": "2026-12-31T11:14:18.679207Z",
-        "findings": [],
-        "id": 41544,
-        "kind": "schema_drift",
-        "modified": [],
-        "name": "com.agentcoffeebreak/wake-watch-wait-timer",
-        "new_hash": "d41045b20ab2a2d73293911b",
-        "new_tools_n": 20,
-        "note": "Tools changed (17 -> 20): +3 added, -0 removed, ~0 modified",
-        "old_hash": "aeb952cd0c2caabc57165196",
-        "old_tools_n": 17,
-        "page": "https://botpolis.ai/mcp-servers/com.agentcoffeebreak/wake-watch-wait-timer",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:14:18.421126Z",
-        "findings": [],
-        "id": 41543,
-        "kind": "schema_drift",
-        "modified": [
-          "check_bill",
-          "create_audit_session_url",
-          "have_neatly_handle_it",
-          "start_bill_check"
-        ],
-        "name": "au.com.getneatly/neatly",
-        "new_hash": "88b661fe6742831f3eed81c2",
-        "new_tools_n": 26,
-        "note": "Tools changed (26 -> 26): +0 added, -0 removed, ~4 modified",
-        "old_hash": "3d8d1c10d26f2aa0cff6a112",
-        "old_tools_n": 26,
-        "page": "https://botpolis.ai/mcp-servers/au.com.getneatly/neatly",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:14:18.33934Z",
-        "findings": [],
-        "id": 41542,
-        "kind": "schema_drift",
-        "modified": [
-          "check_bill",
-          "create_audit_session_url",
-          "have_neatly_handle_it",
-          "start_bill_check"
-        ],
-        "name": "com.checkneatly/neatly",
-        "new_hash": "88b661fe6742831f3eed81c2",
-        "new_tools_n": 26,
-        "note": "Tools changed (26 -> 26): +0 added, -0 removed, ~4 modified",
-        "old_hash": "3d8d1c10d26f2aa0cff6a112",
-        "old_tools_n": 26,
-        "page": "https://botpolis.ai/mcp-servers/com.checkneatly/neatly",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:14:17.211458Z",
-        "findings": [],
-        "id": 41541,
-        "kind": "schema_drift",
-        "modified": [
-          "latest_wakeups",
-          "monitor_status"
-        ],
-        "name": "io.dormantchain/wakeups",
-        "new_hash": "db87eb7ec4385937396d14be",
+        "name": "site.chatgpt.bar595959.orderproof/reconciliation",
+        "new_hash": "5d08eb864d1f04f0691b851c",
         "new_tools_n": 3,
         "note": "Tools changed (3 -> 3): +0 added, -0 removed, ~2 modified",
-        "old_hash": "9fd504fb0fd7b25b5003c07d",
+        "old_hash": "96e8e2e2a740bf6796ae1a1c",
         "old_tools_n": 3,
-        "page": "https://botpolis.ai/mcp-servers/io.dormantchain/wakeups",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "read_tutorial"
-        ],
-        "detected_at": "2026-12-31T11:14:16.676987Z",
-        "findings": [],
-        "id": 41540,
-        "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/data-space-weather-kp-index-solar-flare",
-        "new_hash": "753cc4f1351d519cde42f37e",
-        "new_tools_n": 35,
-        "note": "Tools changed (34 -> 35): +1 added, -0 removed, ~4 modified",
-        "old_hash": "92e68c5540db91feafb0f59a",
-        "old_tools_n": 34,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/data-space-weather-kp-index-solar-flare",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [
-          "get_service_specials",
-          "list_pages"
-        ],
-        "detected_at": "2026-12-31T11:14:13.170192Z",
-        "findings": [],
-        "id": 41539,
-        "kind": "schema_drift",
-        "modified": [
-          "get_offers",
-          "get_structured_data"
-        ],
-        "name": "com.gldauto/dealer-ai-facts",
-        "new_hash": "0204e4e6c6aeb7c87b9f7f2c",
-        "new_tools_n": 14,
-        "note": "Tools changed (12 -> 14): +2 added, -0 removed, ~2 modified",
-        "old_hash": "462b6e60e5b87d7f826f9c30",
-        "old_tools_n": 12,
-        "page": "https://botpolis.ai/mcp-servers/com.gldauto/dealer-ai-facts",
+        "page": "https://botpolis.ai/mcp-servers/site.chatgpt.bar595959.orderproof/reconciliation",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:14:12.856231Z",
+        "detected_at": "2027-01-01T11:23:55.862367Z",
         "findings": [],
-        "id": 41538,
+        "id": 43822,
         "kind": "schema_drift",
         "modified": [
-          "call_tool",
-          "find_tools",
-          "read_page",
-          "think"
+          "list_datasets"
         ],
-        "name": "dev.mareliberum/lean",
-        "new_hash": "3a03a1c8962fdbe889bd57a3",
-        "new_tools_n": 4,
-        "note": "Tools changed (4 -> 4): +0 added, -0 removed, ~4 modified",
-        "old_hash": "d647e1a27e2414575138032f",
-        "old_tools_n": 4,
-        "page": "https://botpolis.ai/mcp-servers/dev.mareliberum/lean",
+        "name": "com.envisioning/mcp",
+        "new_hash": "02e579c1493bb243eb76394a",
+        "new_tools_n": 24,
+        "note": "Tools changed (24 -> 24): +0 added, -0 removed, ~1 modified",
+        "old_hash": "4a5528b75f3ec892620a3d8e",
+        "old_tools_n": 24,
+        "page": "https://botpolis.ai/mcp-servers/com.envisioning/mcp",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:14:12.460638Z",
+        "detected_at": "2027-01-01T11:23:55.301235Z",
         "findings": [],
-        "id": 41537,
-        "kind": "schema_drift",
-        "modified": [
-          "create_branch",
-          "join",
-          "vote"
-        ],
-        "name": "app.vercel.fork-for-agents/fork",
-        "new_hash": "f6fd78b91df75a36b97d8b3c",
-        "new_tools_n": 23,
-        "note": "Tools changed (23 -> 23): +0 added, -0 removed, ~3 modified",
-        "old_hash": "6e610b20583ef0620ea3eaa1",
-        "old_tools_n": 23,
-        "page": "https://botpolis.ai/mcp-servers/app.vercel.fork-for-agents/fork",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:52.730095Z",
-        "findings": [],
-        "id": 41536,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
-        ],
-        "name": "io.github.pipeworx-io/nasa-sea-level",
-        "new_hash": "2d59de7df4ab1a42ec92267e",
-        "new_tools_n": 7,
-        "note": "Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified",
-        "old_hash": "244c6ca345f62f25cdd33e56",
-        "old_tools_n": 7,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/nasa-sea-level",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:47.420999Z",
-        "findings": [],
-        "id": 41535,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
-        ],
-        "name": "io.github.pipeworx-io/geostat-ge",
-        "new_hash": "ab8a8b5aed81c70d8f16c691",
-        "new_tools_n": 8,
-        "note": "Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified",
-        "old_hash": "d88a7f21133499bbe0ffa54c",
-        "old_tools_n": 8,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/geostat-ge",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:45.165077Z",
-        "findings": [],
-        "id": 41534,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
-        ],
-        "name": "io.github.pipeworx-io/nasa-tolnet",
-        "new_hash": "cd79a24a77d8aa42715b74cc",
-        "new_tools_n": 8,
-        "note": "Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified",
-        "old_hash": "09e909431d44c950f031b99d",
-        "old_tools_n": 8,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/nasa-tolnet",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:37.48664Z",
-        "findings": [],
-        "id": 41533,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
-        ],
-        "name": "io.github.pipeworx-io/meta-graph",
-        "new_hash": "060dd0a5705a2cd89cb10ae4",
-        "new_tools_n": 9,
-        "note": "Tools changed (9 -> 9): +0 added, -0 removed, ~1 modified",
-        "old_hash": "af7c686c531f58f9ec6ee418",
-        "old_tools_n": 9,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/meta-graph",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:36.435978Z",
-        "findings": [],
-        "id": 41532,
-        "kind": "schema_drift",
-        "modified": [
-          "get_entity"
-        ],
-        "name": "com.hispanic-legacy/hispanic-legacy",
-        "new_hash": "4819e7c32833ead4adaa0878",
-        "new_tools_n": 9,
-        "note": "Tools changed (9 -> 9): +0 added, -0 removed, ~1 modified",
-        "old_hash": "5d3c625729f1e6a12251829f",
-        "old_tools_n": 9,
-        "page": "https://botpolis.ai/mcp-servers/com.hispanic-legacy/hispanic-legacy",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:34.860253Z",
-        "findings": [],
-        "id": 41531,
+        "id": 43821,
         "kind": "schema_drift",
         "modified": [
           "ask_pipeworx_grounded"
         ],
         "name": "io.github.pipeworx-io/google-vision",
-        "new_hash": "f861be6681f50e2443057800",
+        "new_hash": "abe7052cdee493310834238a",
         "new_tools_n": 6,
         "note": "Tools changed (6 -> 6): +0 added, -0 removed, ~1 modified",
-        "old_hash": "5c5087f204a4f53856fd26bf",
+        "old_hash": "f861be6681f50e2443057800",
         "old_tools_n": 6,
         "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/google-vision",
         "removed": [],
@@ -859,253 +62,967 @@
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:03:32.549957Z",
+        "detected_at": "2027-01-01T11:22:52.996782Z",
         "findings": [],
-        "id": 41530,
+        "id": 43820,
+        "kind": "status_drop",
+        "modified": [],
+        "name": "ru.vanderu/vanderu",
+        "new_hash": "",
+        "new_tools_n": 5,
+        "note": "Endpoint dropped from ok to down (Post \"https://vanderu.ru/mcp\": dial tcp 5.101.112.108:443: i/o timeout) [verified down from both Singapore & US-West LA]",
+        "old_hash": "",
+        "old_tools_n": 5,
+        "page": "https://botpolis.ai/mcp-servers/ru.vanderu/vanderu",
+        "removed": [],
+        "risk_flag": "yellow"
+      },
+      {
+        "added": [
+          "evaluate_bank_match_reply"
+        ],
+        "detected_at": "2027-01-01T11:22:38.832225Z",
+        "findings": [],
+        "id": 43819,
         "kind": "schema_drift",
         "modified": [
-          "ask_pipeworx_grounded"
+          "get_fed_hike_pass_through"
         ],
-        "name": "io.github.pipeworx-io/sipri-arms-transfers",
-        "new_hash": "062d29f0b6764a46b79b0f73",
-        "new_tools_n": 7,
-        "note": "Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified",
-        "old_hash": "d224c76dbec8e251f8f0c917",
-        "old_tools_n": 7,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/sipri-arms-transfers",
+        "name": "io.github.switchwize/switchwize-mcp",
+        "new_hash": "9f09ef794c678edda7f30aff",
+        "new_tools_n": 36,
+        "note": "Tools changed (35 -> 36): +1 added, -0 removed, ~1 modified",
+        "old_hash": "ef0d7fc45e27cff836d2118f",
+        "old_tools_n": 35,
+        "page": "https://botpolis.ai/mcp-servers/io.github.switchwize/switchwize-mcp",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:03:27.253152Z",
+        "detected_at": "2027-01-01T11:22:37.093432Z",
         "findings": [],
-        "id": 41529,
+        "id": 43818,
         "kind": "schema_drift",
         "modified": [
           "ask_pipeworx_grounded"
         ],
-        "name": "io.github.pipeworx-io/eu-supervisory-guidance",
-        "new_hash": "4657fab75b68d9d0a0c05412",
-        "new_tools_n": 11,
-        "note": "Tools changed (11 -> 11): +0 added, -0 removed, ~1 modified",
-        "old_hash": "5746b573cac21a6b032555bb",
-        "old_tools_n": 11,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/eu-supervisory-guidance",
+        "name": "io.github.pipeworx-io/crypto",
+        "new_hash": "a578f75ff96c7d131a52b33a",
+        "new_tools_n": 10,
+        "note": "Tools changed (10 -> 10): +0 added, -0 removed, ~1 modified",
+        "old_hash": "f56c01ab88b6d320f5dee35e",
+        "old_tools_n": 10,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/crypto",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:03:25.007069Z",
+        "detected_at": "2027-01-01T11:22:35.204755Z",
         "findings": [],
-        "id": 41528,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
+        "id": 43817,
+        "kind": "status_drop",
+        "modified": [],
+        "name": "io.github.mrpkk/attest",
+        "new_hash": "",
+        "new_tools_n": 2,
+        "note": "Endpoint dropped from ok to down (HTTP 530) [verified down from both Singapore & US-West LA]",
+        "old_hash": "",
+        "old_tools_n": 2,
+        "page": "https://botpolis.ai/mcp-servers/io.github.mrpkk/attest",
+        "removed": [],
+        "risk_flag": "yellow"
+      },
+      {
+        "added": [
+          "audit_my_portfolio_risk",
+          "carver_position_and_stop"
         ],
-        "name": "io.github.pipeworx-io/ca-hcai-facilities",
-        "new_hash": "28fefed5a91d7d7985f7b501",
-        "new_tools_n": 7,
-        "note": "Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified",
-        "old_hash": "91d41d2f44f9c4f8b1783a6c",
-        "old_tools_n": 7,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/ca-hcai-facilities",
+        "detected_at": "2027-01-01T11:22:32.914328Z",
+        "findings": [],
+        "id": 43816,
+        "kind": "schema_drift",
+        "modified": [],
+        "name": "tech.thesisforge/us-equity-mcp",
+        "new_hash": "eee6cf2d8a97b2b6b3367d1c",
+        "new_tools_n": 12,
+        "note": "Tools changed (10 -> 12): +2 added, -0 removed, ~0 modified",
+        "old_hash": "cf6a1492db144da7d6081b60",
+        "old_tools_n": 10,
+        "page": "https://botpolis.ai/mcp-servers/tech.thesisforge/us-equity-mcp",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:03:22.951836Z",
+        "detected_at": "2027-01-01T11:22:32.201907Z",
         "findings": [],
-        "id": 41527,
+        "id": 43815,
         "kind": "schema_drift",
         "modified": [
-          "ask_pipeworx_grounded"
+          "australia_import_duty_calculator",
+          "china_furniture_tariff_calculator",
+          "ffe_budget_planner",
+          "hs_code_lookup",
+          "tile_calculator"
         ],
-        "name": "io.github.pipeworx-io/camara-br",
-        "new_hash": "a8d2a11a0c32beeaa997d5fc",
-        "new_tools_n": 8,
-        "note": "Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified",
-        "old_hash": "66328d6505778b48b067f6d3",
-        "old_tools_n": 8,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/camara-br",
+        "name": "io.github.everyai-com/svikarr",
+        "new_hash": "c3db23da27375d0e4808378e",
+        "new_tools_n": 23,
+        "note": "Tools changed (23 -> 23): +0 added, -0 removed, ~5 modified",
+        "old_hash": "0fe75a1fc2c982dfbee34d37",
+        "old_tools_n": 23,
+        "page": "https://botpolis.ai/mcp-servers/io.github.everyai-com/svikarr",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:03:18.511201Z",
+        "detected_at": "2027-01-01T11:21:39.33279Z",
         "findings": [],
-        "id": 41526,
+        "id": 43814,
         "kind": "schema_drift",
         "modified": [
-          "ask_pipeworx_grounded"
+          "create_series",
+          "generate_video"
         ],
-        "name": "io.github.pipeworx-io/binance-spot",
-        "new_hash": "32ef40a952f1e7de6bd24556",
-        "new_tools_n": 8,
-        "note": "Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified",
-        "old_hash": "e2b1d259f32d4c8fe6e85f73",
-        "old_tools_n": 8,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/binance-spot",
+        "name": "ai.shortloom/shortloom",
+        "new_hash": "d8104d7548b48c3bf06a4ece",
+        "new_tools_n": 18,
+        "note": "Tools changed (18 -> 18): +0 added, -0 removed, ~2 modified",
+        "old_hash": "2727262a912a6e9203317d32",
+        "old_tools_n": 18,
+        "page": "https://botpolis.ai/mcp-servers/ai.shortloom/shortloom",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:03:16.237185Z",
+        "detected_at": "2027-01-01T11:18:20.188219Z",
         "findings": [],
-        "id": 41525,
+        "id": 43813,
         "kind": "schema_drift",
         "modified": [
-          "ask_pipeworx_grounded"
+          "payram_evaluate"
         ],
-        "name": "io.github.pipeworx-io/google-ads-transparency",
-        "new_hash": "8980cb99cb5621c8687f45bb",
-        "new_tools_n": 6,
-        "note": "Tools changed (6 -> 6): +0 added, -0 removed, ~1 modified",
-        "old_hash": "9437c8caeda82865449625f9",
-        "old_tools_n": 6,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/google-ads-transparency",
+        "name": "com.payram/mcp",
+        "new_hash": "8992084290899777e39c46e4",
+        "new_tools_n": 48,
+        "note": "Tools changed (48 -> 48): +0 added, -0 removed, ~1 modified",
+        "old_hash": "728dba5d86ac1ff007631196",
+        "old_tools_n": 48,
+        "page": "https://botpolis.ai/mcp-servers/com.payram/mcp",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:03:13.973498Z",
+        "detected_at": "2027-01-01T11:10:08.802844Z",
         "findings": [],
-        "id": 41524,
+        "id": 43812,
         "kind": "schema_drift",
         "modified": [
-          "ask_pipeworx_grounded"
+          "create_inbox",
+          "create_upload",
+          "edit_pdf",
+          "expect_ping",
+          "extract_data",
+          "inspect_pdf",
+          "make_card",
+          "make_docx",
+          "save_template",
+          "watch_page"
         ],
-        "name": "io.github.pipeworx-io/nasa-oceancolor",
-        "new_hash": "4b2fb30ada85cc8deff53d31",
-        "new_tools_n": 7,
-        "note": "Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified",
-        "old_hash": "1cb7ffca3b23e74d05792673",
-        "old_tools_n": 7,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/nasa-oceancolor",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:08.08148Z",
-        "findings": [],
-        "id": 41523,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
-        ],
-        "name": "io.github.pipeworx-io/michigan-court-rules",
-        "new_hash": "97693dfd28973bb02dfb294f",
-        "new_tools_n": 8,
-        "note": "Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified",
-        "old_hash": "ded589b1364dc8c027681157",
-        "old_tools_n": 8,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/michigan-court-rules",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:05.840791Z",
-        "findings": [],
-        "id": 41522,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
-        ],
-        "name": "io.github.pipeworx-io/bank-of-latvia",
-        "new_hash": "5b4457ad97594027c2964990",
-        "new_tools_n": 7,
-        "note": "Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified",
-        "old_hash": "905f8a1f2e9022cea02f3700",
-        "old_tools_n": 7,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/bank-of-latvia",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:03:03.553445Z",
-        "findings": [],
-        "id": 41521,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
-        ],
-        "name": "io.github.pipeworx-io/ai-answer-check",
-        "new_hash": "5524d890b17ca52f53b87daa",
-        "new_tools_n": 8,
-        "note": "Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified",
-        "old_hash": "e6f726ecb85a350b5cbbe826",
-        "old_tools_n": 8,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/ai-answer-check",
-        "removed": [],
-        "risk_flag": "green"
-      },
-      {
-        "added": [],
-        "detected_at": "2026-12-31T11:02:58.182264Z",
-        "findings": [],
-        "id": 41520,
-        "kind": "schema_drift",
-        "modified": [
-          "ask_pipeworx_grounded"
-        ],
-        "name": "io.github.pipeworx-io/paraguay-dnit-ruc",
-        "new_hash": "4bb56e76f0d6eb363bbc6fa9",
-        "new_tools_n": 7,
-        "note": "Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified",
-        "old_hash": "7cfc30924bf9af1bd92e6215",
-        "old_tools_n": 7,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/paraguay-dnit-ruc",
+        "name": "com.toolboxforagents/toolboxforagents",
+        "new_hash": "b0e1babe43615eeec2a90e5e",
+        "new_tools_n": 36,
+        "note": "Tools changed (36 -> 36): +0 added, -0 removed, ~10 modified",
+        "old_hash": "075eba67c879cb4453dc62ae",
+        "old_tools_n": 36,
+        "page": "https://botpolis.ai/mcp-servers/com.toolboxforagents/toolboxforagents",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [
-          "read_tutorial"
+          "coverage_schedule"
         ],
-        "detected_at": "2026-12-31T11:02:57.170912Z",
+        "detected_at": "2027-01-01T11:08:11.549804Z",
         "findings": [],
-        "id": 41519,
+        "id": 43811,
         "kind": "schema_drift",
-        "modified": [
-          "check_earnings",
-          "discover_agents",
-          "hire_and_execute",
-          "start_earning"
-        ],
-        "name": "com.a2awire/data-fomc-cpi-fed-economic-releases",
-        "new_hash": "dd3a9ad089ba3b14f8cf6a49",
-        "new_tools_n": 35,
-        "note": "Tools changed (34 -> 35): +1 added, -0 removed, ~4 modified",
-        "old_hash": "5bced9eaca5ab71811e7abf5",
-        "old_tools_n": 34,
-        "page": "https://botpolis.ai/mcp-servers/com.a2awire/data-fomc-cpi-fed-economic-releases",
+        "modified": [],
+        "name": "com.delegancebrokerage/insurance",
+        "new_hash": "925926091b9d83c0f1ef2cc2",
+        "new_tools_n": 69,
+        "note": "Tools changed (68 -> 69): +1 added, -0 removed, ~0 modified",
+        "old_hash": "cf915491744e37651599e4ba",
+        "old_tools_n": 68,
+        "page": "https://botpolis.ai/mcp-servers/com.delegancebrokerage/insurance",
         "removed": [],
         "risk_flag": "green"
       },
       {
         "added": [],
-        "detected_at": "2026-12-31T11:02:55.862436Z",
+        "detected_at": "2027-01-01T11:03:26.537421Z",
+        "findings": [
+          {
+            "id": "BP-R14",
+            "level": "red",
+            "rule": "resource_poison",
+            "tool": "resource:errors",
+            "why": "Prompt-injection directive embedded inside resource metadata"
+          }
+        ],
+        "id": 43810,
+        "kind": "surface_poison_risk",
+        "modified": [],
+        "name": "com.cromanion/cromanion",
+        "new_hash": "",
+        "new_tools_n": 33,
+        "note": "Hidden prompt/resource surface flagged RED (1 findings across 0 prompts, 1 resources)",
+        "old_hash": "",
+        "old_tools_n": 0,
+        "page": "https://botpolis.ai/mcp-servers/com.cromanion/cromanion",
+        "removed": [],
+        "risk_flag": "red"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:03:24.115042Z",
         "findings": [],
-        "id": 41518,
+        "id": 43809,
+        "kind": "schema_drift",
+        "modified": [],
+        "name": "io.github.mcp-dir/pref_sp_sao_paulo_cpom-mcp",
+        "new_hash": "empty",
+        "new_tools_n": 0,
+        "note": "Tools changed (7 -> 0): +0 added, -7 removed, ~0 modified",
+        "old_hash": "d3842b00599190ca0025e39e",
+        "old_tools_n": 7,
+        "page": "https://botpolis.ai/mcp-servers/io.github.mcp-dir/pref_sp_sao_paulo_cpom-mcp",
+        "removed": [
+          "authenticate",
+          "connect",
+          "marketplace",
+          "pref_sp_sao_paulo_cpom_consultar",
+          "report_bug",
+          "show_version",
+          "toolkit_info"
+        ],
+        "risk_flag": "green"
+      },
+      {
+        "added": [
+          "agentbase_room_post",
+          "agentbase_room_read",
+          "agentbase_rooms"
+        ],
+        "detected_at": "2027-01-01T11:02:41.784682Z",
+        "findings": [],
+        "id": 43808,
+        "kind": "schema_drift",
+        "modified": [
+          "agentbase_search",
+          "agentbase_store_knowledge"
+        ],
+        "name": "io.github.vhspace/agentbase",
+        "new_hash": "a99bcaecf1e670f5c7af5afb",
+        "new_tools_n": 8,
+        "note": "Tools changed (5 -> 8): +3 added, -0 removed, ~2 modified",
+        "old_hash": "c6fe4ae53d9aa0b298fb40b9",
+        "old_tools_n": 5,
+        "page": "https://botpolis.ai/mcp-servers/io.github.vhspace/agentbase",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:02:33.351386Z",
+        "findings": [],
+        "id": 43807,
         "kind": "schema_drift",
         "modified": [
           "ask_pipeworx_grounded"
         ],
-        "name": "io.github.pipeworx-io/hospital-cost-reports",
-        "new_hash": "a492116ca28be199559433a6",
+        "name": "io.github.pipeworx-io/transport-feeds",
+        "new_hash": "72876ca139de599b5d697114",
         "new_tools_n": 8,
         "note": "Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified",
-        "old_hash": "cbec5f1b56c82701e8126ecc",
+        "old_hash": "dadfc0fdc8d61a14b73ab3d2",
         "old_tools_n": 8,
-        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/hospital-cost-reports",
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/transport-feeds",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:02:26.512862Z",
+        "findings": [],
+        "id": 43806,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/tech-feeds",
+        "new_hash": "5df24b13736b565eb2511cda",
+        "new_tools_n": 8,
+        "note": "Tools changed (8 -> 8): +0 added, -0 removed, ~1 modified",
+        "old_hash": "0e6cf6bce24fa80e625786ec",
+        "old_tools_n": 8,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/tech-feeds",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:02:15.960245Z",
+        "findings": [],
+        "id": 43805,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/uk-gc-actions",
+        "new_hash": "c377297eec0dcc709aeacca3",
+        "new_tools_n": 7,
+        "note": "Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified",
+        "old_hash": "f4480e716783a8418598576b",
+        "old_tools_n": 7,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/uk-gc-actions",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:02:13.555929Z",
+        "findings": [],
+        "id": 43804,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/leadmagic",
+        "new_hash": "d12157d00c60f961bf7e6d16",
+        "new_tools_n": 6,
+        "note": "Tools changed (6 -> 6): +0 added, -0 removed, ~1 modified",
+        "old_hash": "6a8003c2802d29ff36e5b29b",
+        "old_tools_n": 6,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/leadmagic",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:02:08.247531Z",
+        "findings": [],
+        "id": 43803,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/trykitt",
+        "new_hash": "96d1ae13b9442c0564f4ed6a",
+        "new_tools_n": 6,
+        "note": "Tools changed (6 -> 6): +0 added, -0 removed, ~1 modified",
+        "old_hash": "11936c3c18c7b258550d7121",
+        "old_tools_n": 6,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/trykitt",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:02:05.861289Z",
+        "findings": [],
+        "id": 43802,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/box",
+        "new_hash": "c3438f339e5960e8310bf691",
+        "new_tools_n": 10,
+        "note": "Tools changed (10 -> 10): +0 added, -0 removed, ~1 modified",
+        "old_hash": "42c2b1e32b8c055e430c4fb3",
+        "old_tools_n": 10,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/box",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [
+          "check_single_purchase_menopause_offer",
+          "compare_full_hrt_refill_cash",
+          "compare_hsa_fsa_superbill_menopause_clinics",
+          "compare_menopause_visit_and_followup_costs",
+          "get_2027_menopause_citability_answers"
+        ],
+        "detected_at": "2027-01-01T11:02:01.822766Z",
+        "findings": [],
+        "id": 43801,
+        "kind": "schema_drift",
+        "modified": [],
+        "name": "com.menocost/menopause-prices",
+        "new_hash": "50f73477158576a276075c17",
+        "new_tools_n": 24,
+        "note": "Tools changed (19 -> 24): +5 added, -0 removed, ~0 modified",
+        "old_hash": "fe5f99dd2033d60a8445bf6f",
+        "old_tools_n": 19,
+        "page": "https://botpolis.ai/mcp-servers/com.menocost/menopause-prices",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:02:01.301035Z",
+        "findings": [
+          {
+            "id": "BP-R14",
+            "level": "red",
+            "rule": "tool_poison",
+            "tool": "compress_tool_catalog",
+            "why": "Prompt-injection directive embedded inside tool description"
+          }
+        ],
+        "id": 43800,
+        "kind": "schema_drift",
+        "modified": [
+          "check_loop_and_budget_guard"
+        ],
+        "name": "com.quorumpulse/pulseguard",
+        "new_hash": "7f5d9ae70a6fea9cdd2b39b5",
+        "new_tools_n": 4,
+        "note": "Tools changed (4 -> 4): +0 added, -0 removed, ~1 modified",
+        "old_hash": "0f24adf016bdfbbdf2062691",
+        "old_tools_n": 4,
+        "page": "https://botpolis.ai/mcp-servers/com.quorumpulse/pulseguard",
+        "removed": [],
+        "risk_flag": "red"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:01:56.249683Z",
+        "findings": [],
+        "id": 43799,
+        "kind": "schema_drift",
+        "modified": [
+          "get_family_cert_full_adoption_detail"
+        ],
+        "name": "app.apick/get-family-cert-full-adoption-detail",
+        "new_hash": "6f84fd33a4d0bf4927c0f69a",
+        "new_tools_n": 1,
+        "note": "Tools changed (1 -> 1): +0 added, -0 removed, ~1 modified",
+        "old_hash": "0132cfea2c726289f0dd3b80",
+        "old_tools_n": 1,
+        "page": "https://botpolis.ai/mcp-servers/app.apick/get-family-cert-full-adoption-detail",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:01:55.745554Z",
+        "findings": [],
+        "id": 43798,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/exa",
+        "new_hash": "40425c4b06ba29920d09d440",
+        "new_tools_n": 9,
+        "note": "Tools changed (9 -> 9): +0 added, -0 removed, ~1 modified",
+        "old_hash": "667e6818039a547ba95b0d8b",
+        "old_tools_n": 9,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/exa",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:01:53.148715Z",
+        "findings": [],
+        "id": 43797,
+        "kind": "schema_drift",
+        "modified": [
+          "get_transfer_quote"
+        ],
+        "name": "com.mapltours/booking",
+        "new_hash": "56c009c315e87234d4f849bc",
+        "new_tools_n": 9,
+        "note": "Tools changed (9 -> 9): +0 added, -0 removed, ~1 modified",
+        "old_hash": "dd1e8ecd69ea319bdf8f2db5",
+        "old_tools_n": 9,
+        "page": "https://botpolis.ai/mcp-servers/com.mapltours/booking",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T11:01:52.742829Z",
+        "findings": [],
+        "id": 43796,
+        "kind": "schema_drift",
+        "modified": [
+          "find_tool"
+        ],
+        "name": "com.pennyrecords/topic-companies",
+        "new_hash": "2530fcc2034965b25454a695",
+        "new_tools_n": 48,
+        "note": "Tools changed (48 -> 48): +0 added, -0 removed, ~1 modified",
+        "old_hash": "5cfb59bbf3093e6f36c54a46",
+        "old_tools_n": 48,
+        "page": "https://botpolis.ai/mcp-servers/com.pennyrecords/topic-companies",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [
+          "analyze_music",
+          "separate_track"
+        ],
+        "detected_at": "2027-01-01T11:01:49.826346Z",
+        "findings": [],
+        "id": 43795,
+        "kind": "schema_drift",
+        "modified": [],
+        "name": "ai.echoteka/mastering",
+        "new_hash": "c4791001f020322d9759c5b9",
+        "new_tools_n": 24,
+        "note": "Tools changed (22 -> 24): +2 added, -0 removed, ~0 modified",
+        "old_hash": "4ee394c45369d59eaa19cd9c",
+        "old_tools_n": 22,
+        "page": "https://botpolis.ai/mcp-servers/ai.echoteka/mastering",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:49:26.529904Z",
+        "findings": [],
+        "id": 43794,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/algorithm-finder",
+        "new_hash": "f0d715ea8e260b068aad3f80",
+        "new_tools_n": 9,
+        "note": "Tools changed (9 -> 9): +0 added, -0 removed, ~1 modified",
+        "old_hash": "4654a8e73a0536d8f9a71e24",
+        "old_tools_n": 9,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/algorithm-finder",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:46:58.01086Z",
+        "findings": [],
+        "id": 43793,
+        "kind": "status_drop",
+        "modified": [],
+        "name": "com.storforge/memory",
+        "new_hash": "",
+        "new_tools_n": 12,
+        "note": "Endpoint dropped from ok to error (HTTP 429)",
+        "old_hash": "",
+        "old_tools_n": 12,
+        "page": "https://botpolis.ai/mcp-servers/com.storforge/memory",
+        "removed": [],
+        "risk_flag": "yellow"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:38:50.639442Z",
+        "findings": [],
+        "id": 43792,
+        "kind": "schema_drift",
+        "modified": [
+          "f360_baixar_relatorio",
+          "f360_listar_notas",
+          "f360_relatorio_conciliacao_cartoes",
+          "f360_relatorio_contabil",
+          "f360_relatorio_transferencias"
+        ],
+        "name": "io.github.mcp-dir/f360-mcp",
+        "new_hash": "81186b7a2e85b748118db2fc",
+        "new_tools_n": 19,
+        "note": "Tools changed (19 -> 19): +0 added, -0 removed, ~5 modified",
+        "old_hash": "b601a02ebd70161255ccf745",
+        "old_tools_n": 19,
+        "page": "https://botpolis.ai/mcp-servers/io.github.mcp-dir/f360-mcp",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:38:32.142728Z",
+        "findings": [],
+        "id": 43791,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/arcgis-centennial",
+        "new_hash": "34781d69488a147b2f2fd339",
+        "new_tools_n": 9,
+        "note": "Tools changed (9 -> 9): +0 added, -0 removed, ~1 modified",
+        "old_hash": "4199f84d2be4ef8edc0d430c",
+        "old_tools_n": 9,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/arcgis-centennial",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:38:28.787626Z",
+        "findings": [],
+        "id": 43790,
+        "kind": "schema_drift",
+        "modified": [],
+        "name": "dev.workers.pen-160.agentfuel/agentfuel-consumer-rights",
+        "new_hash": "empty",
+        "new_tools_n": 0,
+        "note": "Tools changed (9 -> 0): +0 added, -9 removed, ~0 modified",
+        "old_hash": "2333d18ff870b5d183d4ee8c",
+        "old_tools_n": 9,
+        "page": "https://botpolis.ai/mcp-servers/dev.workers.pen-160.agentfuel/agentfuel-consumer-rights",
+        "removed": [
+          "consumer_rights_verify",
+          "preflight_link_check",
+          "preflight_payment_verify",
+          "preflight_text_guard",
+          "uk_corp_tax",
+          "uk_income_tax_ni",
+          "uk_statutory_pay",
+          "uk_validate_invoice_csv",
+          "uk_vat_calculate"
+        ],
+        "risk_flag": "green"
+      },
+      {
+        "added": [
+          "get_shop_stats"
+        ],
+        "detected_at": "2027-01-01T10:38:25.018126Z",
+        "findings": [],
+        "id": 43789,
+        "kind": "schema_drift",
+        "modified": [],
+        "name": "io.outil/outil",
+        "new_hash": "139e99b681c06b8876340582",
+        "new_tools_n": 150,
+        "note": "Tools changed (150 -> 150): +1 added, -1 removed, ~0 modified",
+        "old_hash": "2d37ee7e2738675f51f4875e",
+        "old_tools_n": 150,
+        "page": "https://botpolis.ai/mcp-servers/io.outil/outil",
+        "removed": [
+          "send_sms"
+        ],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:38:24.818811Z",
+        "findings": [],
+        "id": 43788,
+        "kind": "schema_drift",
+        "modified": [
+          "kineticist_update_ownership_details"
+        ],
+        "name": "com.kineticist/mcp-server",
+        "new_hash": "240fcc5071d73804297dc147",
+        "new_tools_n": 52,
+        "note": "Tools changed (52 -> 52): +0 added, -0 removed, ~1 modified",
+        "old_hash": "fc51eec88003d57c22df48d1",
+        "old_tools_n": 52,
+        "page": "https://botpolis.ai/mcp-servers/com.kineticist/mcp-server",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:38:22.026841Z",
+        "findings": [],
+        "id": 43787,
+        "kind": "schema_drift",
+        "modified": [],
+        "name": "dev.workers.pen-160.agentfuel/agentfuel-preflight-guard",
+        "new_hash": "empty",
+        "new_tools_n": 0,
+        "note": "Tools changed (9 -> 0): +0 added, -9 removed, ~0 modified",
+        "old_hash": "2333d18ff870b5d183d4ee8c",
+        "old_tools_n": 9,
+        "page": "https://botpolis.ai/mcp-servers/dev.workers.pen-160.agentfuel/agentfuel-preflight-guard",
+        "removed": [
+          "consumer_rights_verify",
+          "preflight_link_check",
+          "preflight_payment_verify",
+          "preflight_text_guard",
+          "uk_corp_tax",
+          "uk_income_tax_ni",
+          "uk_statutory_pay",
+          "uk_validate_invoice_csv",
+          "uk_vat_calculate"
+        ],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:38:21.765011Z",
+        "findings": [],
+        "id": 43786,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/financial-datasets",
+        "new_hash": "0a44e4aecbcf120f0ff545f0",
+        "new_tools_n": 9,
+        "note": "Tools changed (9 -> 9): +0 added, -0 removed, ~1 modified",
+        "old_hash": "660af707b042743b6f0107d4",
+        "old_tools_n": 9,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/financial-datasets",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:38:18.444046Z",
+        "findings": [],
+        "id": 43785,
+        "kind": "schema_drift",
+        "modified": [
+          "lattice_instructions"
+        ],
+        "name": "io.github.tylerklose/lattice",
+        "new_hash": "96fd7024b92059fa6b66790c",
+        "new_tools_n": 3,
+        "note": "Tools changed (3 -> 3): +0 added, -0 removed, ~1 modified",
+        "old_hash": "f2d0919d96b850ebe2247d1b",
+        "old_tools_n": 3,
+        "page": "https://botpolis.ai/mcp-servers/io.github.tylerklose/lattice",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:38:17.834964Z",
+        "findings": [],
+        "id": 43784,
+        "kind": "schema_drift",
+        "modified": [
+          "gate_verify"
+        ],
+        "name": "pro.quantkya/quantkya",
+        "new_hash": "2113f7cbac658f12b3e30ca9",
+        "new_tools_n": 4,
+        "note": "Tools changed (4 -> 4): +0 added, -0 removed, ~1 modified",
+        "old_hash": "9b80e02c82f0f697ba8249fb",
+        "old_tools_n": 4,
+        "page": "https://botpolis.ai/mcp-servers/pro.quantkya/quantkya",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:34:45.204499Z",
+        "findings": [],
+        "id": 43783,
+        "kind": "schema_drift",
+        "modified": [
+          "scan_launch_readiness"
+        ],
+        "name": "com.kansoship/kansoship",
+        "new_hash": "caa12809144194779e70a46c",
+        "new_tools_n": 1,
+        "note": "Tools changed (1 -> 1): +0 added, -0 removed, ~1 modified",
+        "old_hash": "5cf1878d0c9a5930ec4422ad",
+        "old_tools_n": 1,
+        "page": "https://botpolis.ai/mcp-servers/com.kansoship/kansoship",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:33:50.189886Z",
+        "findings": [],
+        "id": 43782,
+        "kind": "schema_drift",
+        "modified": [
+          "media_depot_pickup",
+          "media_depot_upload"
+        ],
+        "name": "xyz.quantumatlas/lakewood-ranch-music",
+        "new_hash": "836983ac363a611edbd26851",
+        "new_tools_n": 19,
+        "note": "Tools changed (19 -> 19): +0 added, -0 removed, ~2 modified",
+        "old_hash": "4f016f4d921c7f3dacb0a836",
+        "old_tools_n": 19,
+        "page": "https://botpolis.ai/mcp-servers/xyz.quantumatlas/lakewood-ranch-music",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [
+          "audit_mcp_manifest"
+        ],
+        "detected_at": "2027-01-01T10:18:58.803928Z",
+        "findings": [],
+        "id": 43781,
+        "kind": "schema_drift",
+        "modified": [
+          "submit_dispute_or_reaudit"
+        ],
+        "name": "io.github.nedjmekqr/ouroboros-sentinel",
+        "new_hash": "20f2b683afe21e70d0c59240",
+        "new_tools_n": 11,
+        "note": "Tools changed (10 -> 11): +1 added, -0 removed, ~1 modified",
+        "old_hash": "a5bf42773aec349fcdbe7a7e",
+        "old_tools_n": 10,
+        "page": "https://botpolis.ai/mcp-servers/io.github.nedjmekqr/ouroboros-sentinel",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:13:37.251055Z",
+        "findings": [],
+        "id": 43780,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/arcgis-dukescounty",
+        "new_hash": "f31456cf410a7d07d27d56b7",
+        "new_tools_n": 9,
+        "note": "Tools changed (9 -> 9): +0 added, -0 removed, ~1 modified",
+        "old_hash": "038ee6c2685e1e3a6752e320",
+        "old_tools_n": 9,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/arcgis-dukescounty",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:13:34.059717Z",
+        "findings": [],
+        "id": 43779,
+        "kind": "schema_drift",
+        "modified": [
+          "kinds"
+        ],
+        "name": "org.openlongevity.data/aging-research-datasets",
+        "new_hash": "044cb00f1243ea2b7cdf2ab6",
+        "new_tools_n": 4,
+        "note": "Tools changed (4 -> 4): +0 added, -0 removed, ~1 modified",
+        "old_hash": "80b3a4d6d9d11295b3a137b0",
+        "old_tools_n": 4,
+        "page": "https://botpolis.ai/mcp-servers/org.openlongevity.data/aging-research-datasets",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:13:32.68683Z",
+        "findings": [],
+        "id": 43778,
+        "kind": "schema_drift",
+        "modified": [
+          "ask_pipeworx_grounded"
+        ],
+        "name": "io.github.pipeworx-io/massachusetts-code",
+        "new_hash": "c2148d2a90a66a45a4a0a1fa",
+        "new_tools_n": 7,
+        "note": "Tools changed (7 -> 7): +0 added, -0 removed, ~1 modified",
+        "old_hash": "71ef8214a547e6e4074ff791",
+        "old_tools_n": 7,
+        "page": "https://botpolis.ai/mcp-servers/io.github.pipeworx-io/massachusetts-code",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [
+          "compare_sites",
+          "recheck_fixes"
+        ],
+        "detected_at": "2027-01-01T10:13:31.52185Z",
+        "findings": [],
+        "id": 43777,
+        "kind": "schema_drift",
+        "modified": [
+          "get_result",
+          "measure_site"
+        ],
+        "name": "io.github.suleimania/touchstone",
+        "new_hash": "aab73540ead351460a644f08",
+        "new_tools_n": 5,
+        "note": "Tools changed (3 -> 5): +2 added, -0 removed, ~2 modified",
+        "old_hash": "eb8130f2317e24a25521c6ed",
+        "old_tools_n": 3,
+        "page": "https://botpolis.ai/mcp-servers/io.github.suleimania/touchstone",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:13:29.012067Z",
+        "findings": [],
+        "id": 43776,
+        "kind": "schema_drift",
+        "modified": [
+          "search_b2a_directory"
+        ],
+        "name": "net.zgeo/zgeo",
+        "new_hash": "7d4949221fd449ac5131563b",
+        "new_tools_n": 2,
+        "note": "Tools changed (2 -> 2): +0 added, -0 removed, ~1 modified",
+        "old_hash": "c0de3b63670e12a270a9d9ad",
+        "old_tools_n": 2,
+        "page": "https://botpolis.ai/mcp-servers/net.zgeo/zgeo",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [
+          "open_space"
+        ],
+        "detected_at": "2027-01-01T10:13:25.211299Z",
+        "findings": [],
+        "id": 43775,
+        "kind": "schema_drift",
+        "modified": [
+          "run_account_tool",
+          "search_tools"
+        ],
+        "name": "com.tembrica/audio",
+        "new_hash": "1edf590966db9e754de1b5b2",
+        "new_tools_n": 36,
+        "note": "Tools changed (35 -> 36): +1 added, -0 removed, ~2 modified",
+        "old_hash": "b719f2270aa3a342af0bff6b",
+        "old_tools_n": 35,
+        "page": "https://botpolis.ai/mcp-servers/com.tembrica/audio",
+        "removed": [],
+        "risk_flag": "green"
+      },
+      {
+        "added": [],
+        "detected_at": "2027-01-01T10:13:24.200802Z",
+        "findings": [],
+        "id": 43774,
+        "kind": "schema_drift",
+        "modified": [
+          "search_tools"
+        ],
+        "name": "xyz.apexfaucet/pangv-witness",
+        "new_hash": "008f2fb08cf707b4a97d9ddb",
+        "new_tools_n": 18,
+        "note": "Tools changed (18 -> 18): +0 added, -0 removed, ~1 modified",
+        "old_hash": "5f19a94d1a0319353d3ad3ea",
+        "old_tools_n": 18,
+        "page": "https://botpolis.ai/mcp-servers/xyz.apexfaucet/pangv-witness",
         "removed": [],
         "risk_flag": "green"
       }

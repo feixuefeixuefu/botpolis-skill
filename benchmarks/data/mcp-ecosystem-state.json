@@ -1,29 +1,29 @@
 {
   "data": {
-    "At": "2026-12-31T11:11:52.240883102Z",
-    "Auth": 28517,
-    "Config": 597,
-    "Down": 5405,
-    "Entities": 110545,
-    "Error": 1027,
-    "GHRepo": 64767,
-    "IOGithub": 53819,
-    "LatMed": 774,
-    "Local": 30003,
-    "Never": 0,
-    "Ok": 46174,
-    "OwnDomain": 45860,
-    "Probed7": 81731,
-    "Remote": 81687,
-    "RepoArch": 223,
-    "RepoGone": 4135,
-    "RepoN": 36757,
-    "RepoStale": 1790,
-    "ScanN": 360,
-    "ScanRed": 40,
+    "At": "2027-01-01T11:23:45.503509154Z",
+    "Auth": 28786,
+    "Config": 596,
+    "Down": 5379,
+    "Entities": 111523,
+    "Error": 936,
+    "GHRepo": 65180,
+    "IOGithub": 54181,
+    "LatMed": 771,
+    "Local": 30232,
+    "Never": 10,
+    "Ok": 46717,
+    "OwnDomain": 46349,
+    "Probed7": 82414,
+    "Remote": 82424,
+    "RepoArch": 240,
+    "RepoGone": 4394,
+    "RepoN": 39333,
+    "RepoStale": 1961,
+    "ScanN": 366,
+    "ScanRed": 41,
     "ScanYellow": 15,
-    "Tools20": 7588,
-    "ToolsAny": 47606,
+    "Tools20": 7635,
+    "ToolsAny": 48097,
     "ToolsMax": 150,
     "ToolsMed": 7,
     "TopPub": [
@@ -40,7 +40,7 @@
         "NS": "io.github.pipeworx-io"
       },
       {
-        "N": 2082,
+        "N": 2087,
         "NS": "io.usefulapi"
       },
       {
@@ -68,10 +68,10 @@
         "NS": "io.github.Evozim"
       }
     ],
-    "Total": 111690,
+    "Total": 112656,
     "Weeks": [
       {
-        "N": 3270,
+        "N": 2535,
         "W": "2026-11-02"
       },
       {
@@ -91,7 +91,7 @@
         "W": "2026-11-30"
       },
       {
-        "N": 7548,
+        "N": 7547,
         "W": "2026-12-07"
       },
       {
@@ -99,15 +99,15 @@
         "W": "2026-12-14"
       },
       {
-        "N": 8651,
+        "N": 8649,
         "W": "2026-12-21"
       },
       {
-        "N": 4894,
+        "N": 5817,
         "W": "2026-12-28"
       }
     ],
-    "WithRepo": 64893
+    "WithRepo": 65306
   },
   "license": "CC BY 4.0 — cite Botpolis Check with a link",
   "method": "https://botpolis.ai/check/method",

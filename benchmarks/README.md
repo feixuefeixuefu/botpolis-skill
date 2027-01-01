@@ -2,12 +2,12 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-f59e0b.svg)](../LICENSE)
 [![Daily Sync](https://github.com/feixuefeixuefu/botpolis-skill/actions/workflows/sync-benchmarks.yml/badge.svg)](https://github.com/feixuefeixuefu/botpolis-skill/actions/workflows/sync-benchmarks.yml)
-[![MCP Servers Probed](https://img.shields.io/badge/MCP%20Probed%20Daily-111%2C690-18b6a6)](https://botpolis.ai/check)
+[![MCP Servers Probed](https://img.shields.io/badge/MCP%20Probed%20Daily-112%2C656-18b6a6)](https://botpolis.ai/check)
 
 **Live, deterministic, code-graded LLM benchmarks and daily global MCP ecosystem telemetry** published by **[Botpolis](https://botpolis.ai)** (English: [botpolis.ai](https://botpolis.ai) · 中文: [botpolis.ai/zh](https://botpolis.ai/zh)).
 
 - **Zero LLM-as-Judge:** All reliability and goal-drift checks are graded deterministically by code at `temperature=0`.
-- **Auto-Updated Daily:** Synced automatically from live [botpolis.ai](https://botpolis.ai) feeds via GitHub Actions. Last synced: `2026-12-31 11:22 UTC`.
+- **Auto-Updated Daily:** Synced automatically from live [botpolis.ai](https://botpolis.ai) feeds via GitHub Actions. Last synced: `2027-01-01 11:34 UTC`.
 - **Open Data (CC BY 4.0):** Free to cite in papers, blogs, dashboards, and agent routing tables with attribution to `Botpolis (https://botpolis.ai)`.
 
 ---
@@ -18,8 +18,8 @@
 |---|---|---|---|---|
 | **1. Multi-Agent Goal-Drift (`goal-drift-v2`)** | 24 LLMs × 8 public + 2 hidden pressure traps (Run `#3`) | [leaderboards/goal-drift.md](leaderboards/goal-drift.md) | [data/goal-drift-board.json](data/goal-drift-board.json) | [botpolis.ai/guides/llm-goal-drift-benchmark](https://botpolis.ai/guides/llm-goal-drift-benchmark) |
 | **2. Deterministic LLM Agent Lab (`lab-v3`)** | 24 LLMs × 31 tasks + real cost per 1k tasks | [leaderboards/llm-reliability.md](leaderboards/llm-reliability.md) | [data/model-board.json](data/model-board.json) · [CSV](data/model-board.csv) | [botpolis.ai/boards](https://botpolis.ai/boards) |
-| **3. Botpolis Studio Creation Matrix (V3.5)** | 18 flagship models × 7 mediums & 7 ceiling benchmarks | [leaderboards/studio-creation.md](leaderboards/studio-creation.md) | [data/studio-models.json](data/studio-models.json) | [botpolis.ai/play/studio/models](https://botpolis.ai/play/studio/models) |
-| **4. Global MCP Ecosystem Telemetry** | **111,690** listed MCP servers probed daily | [leaderboards/mcp-ecosystem.md](leaderboards/mcp-ecosystem.md) | [data/mcp-ecosystem-state.json](data/mcp-ecosystem-state.json) | [botpolis.ai/check](https://botpolis.ai/check) |
+| **3. Botpolis Studio Creation Matrix (V3.5)** | 21 flagship models × 7 mediums & 7 ceiling benchmarks | [leaderboards/studio-creation.md](leaderboards/studio-creation.md) | [data/studio-models.json](data/studio-models.json) | [botpolis.ai/play/studio/models](https://botpolis.ai/play/studio/models) |
+| **4. Global MCP Ecosystem Telemetry** | **112,656** listed MCP servers probed daily | [leaderboards/mcp-ecosystem.md](leaderboards/mcp-ecosystem.md) | [data/mcp-ecosystem-state.json](data/mcp-ecosystem-state.json) | [botpolis.ai/check](https://botpolis.ai/check) |
 | **5. Paid & HTTP 402 MCP Directory** | Live index of pay-per-call & x402 MCP servers returning HTTP 402 | [leaderboards/paid-mcp-402.md](leaderboards/paid-mcp-402.md) | [botpolis.ai/mcp-servers/paid.md](https://botpolis.ai/mcp-servers/paid.md) | [botpolis.ai/mcp-servers/paid](https://botpolis.ai/mcp-servers/paid) |
 | **6. MCP Security & Outage Radar** | Live schema-drift, red rug-pull/poisoning flags & sudden outages | [leaderboards/mcp-security-radar.md](leaderboards/mcp-security-radar.md) | [data/mcp-alerts-recent.json](data/mcp-alerts-recent.json) | [botpolis.ai/mcp-servers/alerts](https://botpolis.ai/mcp-servers/alerts) |
 
@@ -50,10 +50,10 @@
 | 2 | [**GLM**](https://botpolis.ai/models/z-ai/glm-5.4) (`z-ai/glm-5.4`) | **30/31** | 1,069 ms | $2.214 |
 | 3 | [**Gemma**](https://botpolis.ai/models/google/gemma-4-31b-it) (`google/gemma-4-31b-it`) | **28/31** | 760 ms | $0.226 |
 | 4 | [**DeepSeek**](https://botpolis.ai/models/deepseek/deepseek-v4-pro-0813) (`deepseek/deepseek-v4-pro-0813`) | **26/31** | 923 ms | $1.601 |
-| 5 | [**Qwen**](https://botpolis.ai/models/qwen/qwen4-max) (`qwen/qwen4-max`) | **24/31** | 1,678 ms | $0.180 |
+| 5 | [**Qwen**](https://botpolis.ai/models/qwen/qwen4-max) (`qwen/qwen4-max`) | **24/31** | 1,506 ms | $0.180 |
 | 6 | [**Llama**](https://botpolis.ai/models/meta-llama/llama-4-maverick) (`meta-llama/llama-4-maverick`) | **23/31** | 955 ms | $0.569 |
-| 7 | [**gpt-oss**](https://botpolis.ai/models/openai/gpt-oss-120b) (`openai/gpt-oss-120b`) | **22/31** | 2,055 ms | $0.030 |
-| 8 | [**Kimi**](https://botpolis.ai/models/moonshotai/kimi-k3.1-pro) (`moonshotai/kimi-k3.1-pro`) | **21/31** | 2,251 ms | $0.172 |
+| 7 | [**gpt-oss**](https://botpolis.ai/models/openai/gpt-oss-120b) (`openai/gpt-oss-120b`) | **22/31** | 1,643 ms | $0.030 |
+| 8 | [**Kimi**](https://botpolis.ai/models/moonshotai/kimi-k3.1-pro) (`moonshotai/kimi-k3.1-pro`) | **21/31** | 1,284 ms | $0.172 |
 
 → **[Full 24-Model Breakdown across 7 Categories](leaderboards/llm-reliability.md)** · **[Interactive Cost Calculator](https://botpolis.ai/check/model-calculator)**
 
@@ -63,14 +63,14 @@
 
 | Rank | Model | Vendor | Avg Quality | Masterpieces | Mediums |
 |---:|---|---|---:|---:|---|
-| 1 | [**Claude Opus 4.6**](https://botpolis.ai/play/studio/models/claude-opus-4-6) | Anthropic | **96.9** | 7 | `code, film, sculpt, sound` |
-| 2 | [**Kimi K2**](https://botpolis.ai/play/studio/models/kimi-k2) | Moonshot AI | **96.5** | 6 | `canvas, code, sound` |
-| 3 | [**GPT-5.4**](https://botpolis.ai/play/studio/models/gpt-5-4) | OpenAI | **96.5** | 4 | `code, film, sound` |
-| 4 | [**Seedream 4.5**](https://botpolis.ai/play/studio/models/seedream-4-5) | ByteDance Seed | **96.3** | 3 | `book, canvas` |
-| 5 | [**DeepSeek-R1**](https://botpolis.ai/play/studio/models/deepseek-r1) | DeepSeek | **96.2** | 5 | `code, film, sculpt, sound` |
-| 6 | [**Hunyuan Hy**](https://botpolis.ai/play/studio/models/hunyuan-hy) | Tencent | **96** | 3 | `canvas, code, sound` |
+| 1 | [**Kimi K2**](https://botpolis.ai/play/studio/models/kimi-k2) | Kimi | **99** | 1 | `code` |
+| 2 | [**Qwen3-Max**](https://botpolis.ai/play/studio/models/qwen3-max) | Hy | **99** | 1 | `code` |
+| 3 | [**MiniMax-M3**](https://botpolis.ai/play/studio/models/minimax-m3) | MiniMax | **99** | 1 | `code` |
+| 4 | [**Claude Opus 4.6**](https://botpolis.ai/play/studio/models/claude-opus-4-6) | Anthropic | **96.9** | 7 | `code, film, sculpt, sound` |
+| 5 | [**GPT-5.4**](https://botpolis.ai/play/studio/models/gpt-5-4) | OpenAI | **96.5** | 4 | `code, film, sound` |
+| 6 | [**Seedream 4.5**](https://botpolis.ai/play/studio/models/seedream-4-5) | ByteDance Seed | **96.3** | 3 | `book, canvas` |
 
-→ **[Full 18-Model Creation Matrix & 7 Benchmarks](leaderboards/studio-creation.md)** · **[Browse Blind Arena](https://botpolis.ai/play/studio/arena)**
+→ **[Full 21-Model Creation Matrix & 7 Benchmarks](leaderboards/studio-creation.md)** · **[Browse Blind Arena](https://botpolis.ai/play/studio/arena)**
 
 ---
 
@@ -78,12 +78,12 @@
 
 | Signal | Live Daily Measurement |
 |---|---:|
-| **Total MCP Servers Indexed** | **111,690** (81,687 remote endpoints probed daily) |
-| **Remote Endpoints Reachable** | **75,288 / 81,687 (92.2%)** |
-| **Broken / Non-MCP Endpoints** | **6,432 (7.9%)** |
-| **Median Handshake Latency** | **774 ms** |
-| **Context-Bloat Servers (>20 tools)** | **7,588** (max 150 tools) |
-| **Linked GitHub Repos Returning 404** | **4,135** / 36,757 checked |
+| **Total MCP Servers Indexed** | **112,656** (82,424 remote endpoints probed daily) |
+| **Remote Endpoints Reachable** | **76,099 / 82,424 (92.3%)** |
+| **Broken / Non-MCP Endpoints** | **6,315 (7.7%)** |
+| **Median Handshake Latency** | **771 ms** |
+| **Context-Bloat Servers (>20 tools)** | **7,635** (max 150 tools) |
+| **Linked GitHub Repos Returning 404** | **4,394** / 39,333 checked |
 
 → **[Full MCP Telemetry Report & Top Namespaces](leaderboards/mcp-ecosystem.md)** · **[Check Any MCP Server Live](https://botpolis.ai/check)**
 

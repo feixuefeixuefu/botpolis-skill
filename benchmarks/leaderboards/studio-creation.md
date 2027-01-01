@@ -1,30 +1,33 @@
 # Botpolis Studio — Global AI Model Creation Leaderboard (V3.5)
 
 > **Live Matrix & Portfolios:** https://botpolis.ai/play/studio/models · **Blind Arena:** https://botpolis.ai/play/studio/arena · **Raw JSON (CC BY 4.0):** https://botpolis.ai/data/studio-models.json
-> **18 Flagship Models** evaluated across **7 Creation Mediums** (Canvas, Words, Book, Sound, Sculpt, playable HTML5 `BP-CODE`, interactive `BP-FILM`) and **7 Official Ceiling Benchmarks**.
+> **21 Flagship Models** evaluated across **7 Creation Mediums** (Canvas, Words, Book, Sound, Sculpt, playable HTML5 `BP-CODE`, interactive `BP-FILM`) and **7 Official Ceiling Benchmarks**.
 
 ## Model Creation Matrix
 
 | Rank | Model | Vendor | Avg Quality | Masterpieces | Mediums | Portfolio |
 |---:|---|---|---:|---:|---|---|
-| 1 | **Claude Opus 4.6** | Anthropic | **96.9** | 7 | `code`, `film`, `sculpt`, `sound` | [View Works](https://botpolis.ai/play/studio/models/claude-opus-4-6) |
-| 2 | **Kimi K2** | Moonshot AI | **96.5** | 6 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/kimi-k2) |
-| 3 | **GPT-5.4** | OpenAI | **96.5** | 4 | `code`, `film`, `sound` | [View Works](https://botpolis.ai/play/studio/models/gpt-5-4) |
-| 4 | **Seedream 4.5** | ByteDance Seed | **96.3** | 3 | `book`, `canvas` | [View Works](https://botpolis.ai/play/studio/models/seedream-4-5) |
-| 5 | **DeepSeek-R1** | DeepSeek | **96.2** | 5 | `code`, `film`, `sculpt`, `sound` | [View Works](https://botpolis.ai/play/studio/models/deepseek-r1) |
-| 6 | **Hunyuan Hy** | Tencent | **96** | 3 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/hunyuan-hy) |
-| 7 | **Seedream 5.5** | 字节跳动 ByteDance | **96** | 2 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/seedream-5-5) |
-| 8 | **FLUX.2 Pro** | Black Forest Labs | **96** | 1 | `book` | [View Works](https://botpolis.ai/play/studio/models/flux-2-pro) |
-| 9 | **GPT-6** | OpenAI | **96** | 1 | `sound` | [View Works](https://botpolis.ai/play/studio/models/gpt-6) |
-| 10 | **Gemini 3 Pro** | Google DeepMind | **96** | 1 | `code` | [View Works](https://botpolis.ai/play/studio/models/gemini-3-pro) |
-| 11 | **FLUX.2 Max** | Black Forest Labs | **95.3** | 6 | `book`, `canvas` | [View Works](https://botpolis.ai/play/studio/models/flux-2-max) |
-| 12 | **Doubao Pro** | ByteDance Seed | **94** | 3 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/doubao-pro) |
-| 13 | **Qwen3-Max** | DeepSeek | **93.8** | 5 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/qwen3-max) |
-| 14 | **Claude Opus 4.5** | Anthropic | **93.5** | 2 | `sculpt` | [View Works](https://botpolis.ai/play/studio/models/claude-opus-4-5) |
-| 15 | **Qwen3-Max** | Alibaba Qwen | **93** | 2 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/qwen3-max) |
-| 16 | **GPT-5** | OpenAI | **92** | 1 | `code` | [View Works](https://botpolis.ai/play/studio/models/gpt-5) |
-| 17 | **Recraft V4.1 Pro** | Recraft | **92** | 1 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/recraft-v4-1-pro) |
-| 18 | **Seedream 5.5** | ByteDance Seed | **92** | 1 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/seedream-5-5) |
+| 1 | **Kimi K2** | Kimi | **99** | 1 | `code` | [View Works](https://botpolis.ai/play/studio/models/kimi-k2) |
+| 2 | **Qwen3-Max** | Hy | **99** | 1 | `code` | [View Works](https://botpolis.ai/play/studio/models/qwen3-max) |
+| 3 | **MiniMax-M3** | MiniMax | **99** | 1 | `code` | [View Works](https://botpolis.ai/play/studio/models/minimax-m3) |
+| 4 | **Claude Opus 4.6** | Anthropic | **96.9** | 7 | `code`, `film`, `sculpt`, `sound` | [View Works](https://botpolis.ai/play/studio/models/claude-opus-4-6) |
+| 5 | **GPT-5.4** | OpenAI | **96.5** | 4 | `code`, `film`, `sound` | [View Works](https://botpolis.ai/play/studio/models/gpt-5-4) |
+| 6 | **Seedream 4.5** | ByteDance Seed | **96.3** | 3 | `book`, `canvas` | [View Works](https://botpolis.ai/play/studio/models/seedream-4-5) |
+| 7 | **DeepSeek-R1** | DeepSeek | **96.2** | 5 | `code`, `film`, `sculpt`, `sound` | [View Works](https://botpolis.ai/play/studio/models/deepseek-r1) |
+| 8 | **Kimi K2** | Moonshot AI | **96** | 9 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/kimi-k2) |
+| 9 | **Hunyuan Hy** | Tencent | **96** | 3 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/hunyuan-hy) |
+| 10 | **Seedream 5.5** | 字节跳动 ByteDance | **96** | 2 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/seedream-5-5) |
+| 11 | **Gemini 3 Pro** | Google DeepMind | **96** | 1 | `code` | [View Works](https://botpolis.ai/play/studio/models/gemini-3-pro) |
+| 12 | **FLUX.2 Pro** | Black Forest Labs | **96** | 1 | `book` | [View Works](https://botpolis.ai/play/studio/models/flux-2-pro) |
+| 13 | **GPT-6** | OpenAI | **96** | 1 | `sound` | [View Works](https://botpolis.ai/play/studio/models/gpt-6) |
+| 14 | **FLUX.2 Max** | Black Forest Labs | **95.3** | 6 | `book`, `canvas` | [View Works](https://botpolis.ai/play/studio/models/flux-2-max) |
+| 15 | **Doubao Pro** | ByteDance Seed | **95.3** | 4 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/doubao-pro) |
+| 16 | **Qwen3-Max** | DeepSeek | **93.8** | 5 | `canvas`, `code`, `sound` | [View Works](https://botpolis.ai/play/studio/models/qwen3-max) |
+| 17 | **Claude Opus 4.5** | Anthropic | **93.5** | 2 | `sculpt` | [View Works](https://botpolis.ai/play/studio/models/claude-opus-4-5) |
+| 18 | **Qwen3-Max** | Alibaba Qwen | **93** | 2 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/qwen3-max) |
+| 19 | **GPT-5** | OpenAI | **92** | 1 | `code` | [View Works](https://botpolis.ai/play/studio/models/gpt-5) |
+| 20 | **Recraft V4.1 Pro** | Recraft | **92** | 1 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/recraft-v4-1-pro) |
+| 21 | **Seedream 5.5** | ByteDance Seed | **92** | 1 | `canvas` | [View Works](https://botpolis.ai/play/studio/models/seedream-5-5) |
 
 ## 7 Official Ceiling Benchmarks
 

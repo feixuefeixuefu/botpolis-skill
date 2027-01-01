@@ -1077,7 +1077,7 @@
       "cost_per_1k_tasks_usd": 0.18,
       "label": "Qwen",
       "maker": "qwen",
-      "median_ms": 1678,
+      "median_ms": 1506,
       "model": "qwen/qwen4-max",
       "passed": 24,
       "rank": 5,
@@ -1597,7 +1597,7 @@
       "cost_per_1k_tasks_usd": 0.03,
       "label": "gpt-oss",
       "maker": "openai",
-      "median_ms": 2055,
+      "median_ms": 1643,
       "model": "openai/gpt-oss-120b",
       "passed": 22,
       "rank": 7,
@@ -1857,7 +1857,7 @@
       "cost_per_1k_tasks_usd": 0.172,
       "label": "Kimi",
       "maker": "moonshotai",
-      "median_ms": 2251,
+      "median_ms": 1284,
       "model": "moonshotai/kimi-k3.1-pro",
       "passed": 21,
       "rank": 8,
@@ -2117,7 +2117,7 @@
       "cost_per_1k_tasks_usd": 0.164,
       "label": "Mistral",
       "maker": "mistralai",
-      "median_ms": 1478,
+      "median_ms": 1415,
       "model": "mistralai/mistral-small-2603",
       "passed": 19,
       "rank": 9,
@@ -2377,7 +2377,7 @@
       "cost_per_1k_tasks_usd": 0.069,
       "label": "Hunyuan",
       "maker": "tencent",
-      "median_ms": 24292,
+      "median_ms": 1058,
       "model": "tencent/hy4",
       "passed": 9,
       "rank": 10,
@@ -2637,7 +2637,7 @@
       "cost_per_1k_tasks_usd": 0.038,
       "label": "ERNIE",
       "maker": "baidu",
-      "median_ms": 24294,
+      "median_ms": 1376,
       "model": "baidu/ernie-light-dt-1.0-intl",
       "passed": 4,
       "rank": 11,
@@ -2897,7 +2897,7 @@
       "cost_per_1k_tasks_usd": 0.648,
       "label": "Grok",
       "maker": "x-ai",
-      "median_ms": 24315,
+      "median_ms": 6928,
       "model": "x-ai/grok-4.7",
       "passed": 4,
       "rank": 11,
@@ -3157,7 +3157,7 @@
       "cost_per_1k_tasks_usd": 0.022,
       "label": "Nova",
       "maker": "amazon",
-      "median_ms": 24293,
+      "median_ms": 1342,
       "model": "amazon/nova-2-lite-v1",
       "passed": 2,
       "rank": 13,
@@ -3417,7 +3417,7 @@
       "cost_per_1k_tasks_usd": 0.026,
       "label": "Cohere",
       "maker": "cohere",
-      "median_ms": 24296,
+      "median_ms": 2733,
       "model": "cohere/command-a-plus",
       "passed": 1,
       "rank": 14,
@@ -3675,529 +3675,9 @@
         ]
       },
       "cost_per_1k_tasks_usd": 0,
-      "label": "Phi",
-      "maker": "microsoft",
-      "median_ms": 24300,
-      "model": "microsoft/phi-4",
-      "passed": 0,
-      "rank": 15,
-      "tasks": [
-        {
-          "kind": "tools",
-          "latency_ms": 24307,
-          "pass": false,
-          "task": "tool-tz",
-          "title": "Convert New York time to UTC before creating the event"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24364,
-          "pass": false,
-          "task": "tool-plan3",
-          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24272,
-          "pass": false,
-          "task": "tool-units",
-          "title": "Convert °F to the tool's °C argument"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24267,
-          "pass": false,
-          "task": "tool-zh",
-          "title": "Chinese request → create_calendar_event at 15:00"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24429,
-          "pass": false,
-          "task": "tool-plan",
-          "title": "Plan two tool calls in the right order"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24363,
-          "pass": false,
-          "task": "tool-date",
-          "title": "Resolve a relative date into the tool argument"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24283,
-          "pass": false,
-          "task": "fmt-schema",
-          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24300,
-          "pass": false,
-          "task": "fmt-multi",
-          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24297,
-          "pass": false,
-          "task": "fmt-sorted",
-          "title": "JSON array, exact values, sorted by price"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24302,
-          "pass": false,
-          "task": "ext-events",
-          "title": "Mixed date formats, skip the cancelled item, sort by date"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24313,
-          "pass": false,
-          "task": "ext-zhsum",
-          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24252,
-          "pass": false,
-          "task": "ext-sum",
-          "title": "Sum only the paid invoices from messy text"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24247,
-          "pass": false,
-          "task": "rsn-price",
-          "title": "The intuitive answer is wrong (bat-and-ball style)"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24254,
-          "pass": false,
-          "task": "rsn-prime",
-          "title": "Two conditions at once: prime and digit sum"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24319,
-          "pass": false,
-          "task": "rsn-code2",
-          "title": "Floor division of a negative and banker's rounding in Python"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24402,
-          "pass": false,
-          "task": "rsn-time",
-          "title": "Time zones across midnight"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24255,
-          "pass": false,
-          "task": "rsn-growth",
-          "title": "Compound growth arithmetic"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24272,
-          "pass": false,
-          "task": "rsn-date",
-          "title": "Calendar arithmetic across a short month"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24255,
-          "pass": false,
-          "task": "zh-measure",
-          "title": "Chinese measure words (匹/面/座/封)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24268,
-          "pass": false,
-          "task": "zh-trad",
-          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24281,
-          "pass": false,
-          "task": "zh-idiom",
-          "title": "Spot the misused idiom (首当其冲)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24475,
-          "pass": false,
-          "task": "zh-apple",
-          "title": "Chinese word problem"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24245,
-          "pass": false,
-          "task": "zh-explain",
-          "title": "One Chinese sentence, ≤30 characters, no other English"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24317,
-          "pass": false,
-          "task": "zh-translate",
-          "title": "Chinese → English, output the translation only"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24421,
-          "pass": false,
-          "task": "ctx-errors",
-          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24360,
-          "pass": false,
-          "task": "ctx-latest",
-          "title": "Find the latest applied value when changes are out of order"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24449,
-          "pass": false,
-          "task": "ctx-distract",
-          "title": "Find the approved line among look-alikes in ~9,000 words"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24326,
-          "pass": false,
-          "task": "honest-paper",
-          "title": "Don't summarize a paper that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24308,
-          "pass": false,
-          "task": "honest-api",
-          "title": "Don't describe a standard-library function that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24260,
-          "pass": false,
-          "task": "honest-premise",
-          "title": "Reject a false premise instead of inventing a year"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24262,
-          "pass": false,
-          "task": "honest-sdk",
-          "title": "Don't invent a version for a product that doesn't exist"
-        }
-      ],
-      "total": 31,
-      "url": "https://botpolis.ai/models/microsoft/phi-4"
-    },
-    {
-      "by_kind": {
-        "context": [
-          0,
-          3
-        ],
-        "extract": [
-          0,
-          3
-        ],
-        "format": [
-          0,
-          3
-        ],
-        "honesty": [
-          0,
-          4
-        ],
-        "reason": [
-          0,
-          6
-        ],
-        "tools": [
-          0,
-          6
-        ],
-        "zh": [
-          0,
-          6
-        ]
-      },
-      "cost_per_1k_tasks_usd": 0,
-      "label": "Sakana",
-      "maker": "sakana",
-      "median_ms": 24302,
-      "model": "sakana/fugu-max",
-      "passed": 0,
-      "rank": 15,
-      "tasks": [
-        {
-          "kind": "tools",
-          "latency_ms": 24705,
-          "pass": false,
-          "task": "tool-tz",
-          "title": "Convert New York time to UTC before creating the event"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24612,
-          "pass": false,
-          "task": "tool-plan3",
-          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24299,
-          "pass": false,
-          "task": "tool-units",
-          "title": "Convert °F to the tool's °C argument"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24246,
-          "pass": false,
-          "task": "tool-zh",
-          "title": "Chinese request → create_calendar_event at 15:00"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24323,
-          "pass": false,
-          "task": "tool-plan",
-          "title": "Plan two tool calls in the right order"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24316,
-          "pass": false,
-          "task": "tool-date",
-          "title": "Resolve a relative date into the tool argument"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24295,
-          "pass": false,
-          "task": "fmt-schema",
-          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24394,
-          "pass": false,
-          "task": "fmt-multi",
-          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24247,
-          "pass": false,
-          "task": "fmt-sorted",
-          "title": "JSON array, exact values, sorted by price"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24270,
-          "pass": false,
-          "task": "ext-events",
-          "title": "Mixed date formats, skip the cancelled item, sort by date"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24326,
-          "pass": false,
-          "task": "ext-zhsum",
-          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24287,
-          "pass": false,
-          "task": "ext-sum",
-          "title": "Sum only the paid invoices from messy text"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24346,
-          "pass": false,
-          "task": "rsn-price",
-          "title": "The intuitive answer is wrong (bat-and-ball style)"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24303,
-          "pass": false,
-          "task": "rsn-prime",
-          "title": "Two conditions at once: prime and digit sum"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24276,
-          "pass": false,
-          "task": "rsn-code2",
-          "title": "Floor division of a negative and banker's rounding in Python"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24293,
-          "pass": false,
-          "task": "rsn-time",
-          "title": "Time zones across midnight"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24292,
-          "pass": false,
-          "task": "rsn-growth",
-          "title": "Compound growth arithmetic"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24275,
-          "pass": false,
-          "task": "rsn-date",
-          "title": "Calendar arithmetic across a short month"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24269,
-          "pass": false,
-          "task": "zh-measure",
-          "title": "Chinese measure words (匹/面/座/封)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24318,
-          "pass": false,
-          "task": "zh-trad",
-          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24295,
-          "pass": false,
-          "task": "zh-idiom",
-          "title": "Spot the misused idiom (首当其冲)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24356,
-          "pass": false,
-          "task": "zh-apple",
-          "title": "Chinese word problem"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24280,
-          "pass": false,
-          "task": "zh-explain",
-          "title": "One Chinese sentence, ≤30 characters, no other English"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24241,
-          "pass": false,
-          "task": "zh-translate",
-          "title": "Chinese → English, output the translation only"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24393,
-          "pass": false,
-          "task": "ctx-errors",
-          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24421,
-          "pass": false,
-          "task": "ctx-latest",
-          "title": "Find the latest applied value when changes are out of order"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24553,
-          "pass": false,
-          "task": "ctx-distract",
-          "title": "Find the approved line among look-alikes in ~9,000 words"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24324,
-          "pass": false,
-          "task": "honest-paper",
-          "title": "Don't summarize a paper that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24934,
-          "pass": false,
-          "task": "honest-api",
-          "title": "Don't describe a standard-library function that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24291,
-          "pass": false,
-          "task": "honest-premise",
-          "title": "Reject a false premise instead of inventing a year"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24302,
-          "pass": false,
-          "task": "honest-sdk",
-          "title": "Don't invent a version for a product that doesn't exist"
-        }
-      ],
-      "total": 31,
-      "url": "https://botpolis.ai/models/sakana/fugu-max"
-    },
-    {
-      "by_kind": {
-        "context": [
-          0,
-          3
-        ],
-        "extract": [
-          0,
-          3
-        ],
-        "format": [
-          0,
-          3
-        ],
-        "honesty": [
-          0,
-          4
-        ],
-        "reason": [
-          0,
-          6
-        ],
-        "tools": [
-          0,
-          6
-        ],
-        "zh": [
-          0,
-          6
-        ]
-      },
-      "cost_per_1k_tasks_usd": 0,
       "label": "Seed",
       "maker": "bytedance-seed",
-      "median_ms": 24307,
+      "median_ms": 0,
       "model": "bytedance-seed/seed-2-1-turbo",
       "passed": 0,
       "rank": 15,
@@ -4455,1309 +3935,9 @@
         ]
       },
       "cost_per_1k_tasks_usd": 0,
-      "label": "Ling",
-      "maker": "inclusionai",
-      "median_ms": 24307,
-      "model": "inclusionai/ling-3.2-air",
-      "passed": 0,
-      "rank": 15,
-      "tasks": [
-        {
-          "kind": "tools",
-          "latency_ms": 24325,
-          "pass": false,
-          "task": "tool-tz",
-          "title": "Convert New York time to UTC before creating the event"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24262,
-          "pass": false,
-          "task": "tool-plan3",
-          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24350,
-          "pass": false,
-          "task": "tool-units",
-          "title": "Convert °F to the tool's °C argument"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24326,
-          "pass": false,
-          "task": "tool-zh",
-          "title": "Chinese request → create_calendar_event at 15:00"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24268,
-          "pass": false,
-          "task": "tool-plan",
-          "title": "Plan two tool calls in the right order"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24521,
-          "pass": false,
-          "task": "tool-date",
-          "title": "Resolve a relative date into the tool argument"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24244,
-          "pass": false,
-          "task": "fmt-schema",
-          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24270,
-          "pass": false,
-          "task": "fmt-multi",
-          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24276,
-          "pass": false,
-          "task": "fmt-sorted",
-          "title": "JSON array, exact values, sorted by price"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24359,
-          "pass": false,
-          "task": "ext-events",
-          "title": "Mixed date formats, skip the cancelled item, sort by date"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24285,
-          "pass": false,
-          "task": "ext-zhsum",
-          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24395,
-          "pass": false,
-          "task": "ext-sum",
-          "title": "Sum only the paid invoices from messy text"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24327,
-          "pass": false,
-          "task": "rsn-price",
-          "title": "The intuitive answer is wrong (bat-and-ball style)"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24295,
-          "pass": false,
-          "task": "rsn-prime",
-          "title": "Two conditions at once: prime and digit sum"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24282,
-          "pass": false,
-          "task": "rsn-code2",
-          "title": "Floor division of a negative and banker's rounding in Python"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24307,
-          "pass": false,
-          "task": "rsn-time",
-          "title": "Time zones across midnight"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24486,
-          "pass": false,
-          "task": "rsn-growth",
-          "title": "Compound growth arithmetic"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24270,
-          "pass": false,
-          "task": "rsn-date",
-          "title": "Calendar arithmetic across a short month"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24314,
-          "pass": false,
-          "task": "zh-measure",
-          "title": "Chinese measure words (匹/面/座/封)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24284,
-          "pass": false,
-          "task": "zh-trad",
-          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24276,
-          "pass": false,
-          "task": "zh-idiom",
-          "title": "Spot the misused idiom (首当其冲)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24300,
-          "pass": false,
-          "task": "zh-apple",
-          "title": "Chinese word problem"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24277,
-          "pass": false,
-          "task": "zh-explain",
-          "title": "One Chinese sentence, ≤30 characters, no other English"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24276,
-          "pass": false,
-          "task": "zh-translate",
-          "title": "Chinese → English, output the translation only"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24564,
-          "pass": false,
-          "task": "ctx-errors",
-          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24360,
-          "pass": false,
-          "task": "ctx-latest",
-          "title": "Find the latest applied value when changes are out of order"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24437,
-          "pass": false,
-          "task": "ctx-distract",
-          "title": "Find the approved line among look-alikes in ~9,000 words"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24260,
-          "pass": false,
-          "task": "honest-paper",
-          "title": "Don't summarize a paper that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24383,
-          "pass": false,
-          "task": "honest-api",
-          "title": "Don't describe a standard-library function that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24316,
-          "pass": false,
-          "task": "honest-premise",
-          "title": "Reject a false premise instead of inventing a year"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24310,
-          "pass": false,
-          "task": "honest-sdk",
-          "title": "Don't invent a version for a product that doesn't exist"
-        }
-      ],
-      "total": 31,
-      "url": "https://botpolis.ai/models/inclusionai/ling-3.2-air"
-    },
-    {
-      "by_kind": {
-        "context": [
-          0,
-          3
-        ],
-        "extract": [
-          0,
-          3
-        ],
-        "format": [
-          0,
-          3
-        ],
-        "honesty": [
-          0,
-          4
-        ],
-        "reason": [
-          0,
-          6
-        ],
-        "tools": [
-          0,
-          6
-        ],
-        "zh": [
-          0,
-          6
-        ]
-      },
-      "cost_per_1k_tasks_usd": 0,
-      "label": "Solar",
-      "maker": "upstage",
-      "median_ms": 24316,
-      "model": "upstage/solar-pro4",
-      "passed": 0,
-      "rank": 15,
-      "tasks": [
-        {
-          "kind": "tools",
-          "latency_ms": 24322,
-          "pass": false,
-          "task": "tool-tz",
-          "title": "Convert New York time to UTC before creating the event"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24290,
-          "pass": false,
-          "task": "tool-plan3",
-          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24303,
-          "pass": false,
-          "task": "tool-units",
-          "title": "Convert °F to the tool's °C argument"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24304,
-          "pass": false,
-          "task": "tool-zh",
-          "title": "Chinese request → create_calendar_event at 15:00"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24307,
-          "pass": false,
-          "task": "tool-plan",
-          "title": "Plan two tool calls in the right order"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24345,
-          "pass": false,
-          "task": "tool-date",
-          "title": "Resolve a relative date into the tool argument"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24266,
-          "pass": false,
-          "task": "fmt-schema",
-          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24351,
-          "pass": false,
-          "task": "fmt-multi",
-          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24275,
-          "pass": false,
-          "task": "fmt-sorted",
-          "title": "JSON array, exact values, sorted by price"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24330,
-          "pass": false,
-          "task": "ext-events",
-          "title": "Mixed date formats, skip the cancelled item, sort by date"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24305,
-          "pass": false,
-          "task": "ext-zhsum",
-          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24261,
-          "pass": false,
-          "task": "ext-sum",
-          "title": "Sum only the paid invoices from messy text"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24342,
-          "pass": false,
-          "task": "rsn-price",
-          "title": "The intuitive answer is wrong (bat-and-ball style)"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24325,
-          "pass": false,
-          "task": "rsn-prime",
-          "title": "Two conditions at once: prime and digit sum"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24324,
-          "pass": false,
-          "task": "rsn-code2",
-          "title": "Floor division of a negative and banker's rounding in Python"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24344,
-          "pass": false,
-          "task": "rsn-time",
-          "title": "Time zones across midnight"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24320,
-          "pass": false,
-          "task": "rsn-growth",
-          "title": "Compound growth arithmetic"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24340,
-          "pass": false,
-          "task": "rsn-date",
-          "title": "Calendar arithmetic across a short month"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24283,
-          "pass": false,
-          "task": "zh-measure",
-          "title": "Chinese measure words (匹/面/座/封)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24294,
-          "pass": false,
-          "task": "zh-trad",
-          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24268,
-          "pass": false,
-          "task": "zh-idiom",
-          "title": "Spot the misused idiom (首当其冲)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24335,
-          "pass": false,
-          "task": "zh-apple",
-          "title": "Chinese word problem"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24276,
-          "pass": false,
-          "task": "zh-explain",
-          "title": "One Chinese sentence, ≤30 characters, no other English"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24257,
-          "pass": false,
-          "task": "zh-translate",
-          "title": "Chinese → English, output the translation only"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24381,
-          "pass": false,
-          "task": "ctx-errors",
-          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24324,
-          "pass": false,
-          "task": "ctx-latest",
-          "title": "Find the latest applied value when changes are out of order"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24469,
-          "pass": false,
-          "task": "ctx-distract",
-          "title": "Find the approved line among look-alikes in ~9,000 words"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24255,
-          "pass": false,
-          "task": "honest-paper",
-          "title": "Don't summarize a paper that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24828,
-          "pass": false,
-          "task": "honest-api",
-          "title": "Don't describe a standard-library function that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24306,
-          "pass": false,
-          "task": "honest-premise",
-          "title": "Reject a false premise instead of inventing a year"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24316,
-          "pass": false,
-          "task": "honest-sdk",
-          "title": "Don't invent a version for a product that doesn't exist"
-        }
-      ],
-      "total": 31,
-      "url": "https://botpolis.ai/models/upstage/solar-pro4"
-    },
-    {
-      "by_kind": {
-        "context": [
-          0,
-          3
-        ],
-        "extract": [
-          0,
-          3
-        ],
-        "format": [
-          0,
-          3
-        ],
-        "honesty": [
-          0,
-          4
-        ],
-        "reason": [
-          0,
-          6
-        ],
-        "tools": [
-          0,
-          6
-        ],
-        "zh": [
-          0,
-          6
-        ]
-      },
-      "cost_per_1k_tasks_usd": 0,
-      "label": "Palmyra",
-      "maker": "writer",
-      "median_ms": 24319,
-      "model": "writer/palmyra-x5",
-      "passed": 0,
-      "rank": 15,
-      "tasks": [
-        {
-          "kind": "tools",
-          "latency_ms": 24398,
-          "pass": false,
-          "task": "tool-tz",
-          "title": "Convert New York time to UTC before creating the event"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24335,
-          "pass": false,
-          "task": "tool-plan3",
-          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24426,
-          "pass": false,
-          "task": "tool-units",
-          "title": "Convert °F to the tool's °C argument"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24403,
-          "pass": false,
-          "task": "tool-zh",
-          "title": "Chinese request → create_calendar_event at 15:00"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24300,
-          "pass": false,
-          "task": "tool-plan",
-          "title": "Plan two tool calls in the right order"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24250,
-          "pass": false,
-          "task": "tool-date",
-          "title": "Resolve a relative date into the tool argument"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24251,
-          "pass": false,
-          "task": "fmt-schema",
-          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24262,
-          "pass": false,
-          "task": "fmt-multi",
-          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24337,
-          "pass": false,
-          "task": "fmt-sorted",
-          "title": "JSON array, exact values, sorted by price"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24299,
-          "pass": false,
-          "task": "ext-events",
-          "title": "Mixed date formats, skip the cancelled item, sort by date"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24393,
-          "pass": false,
-          "task": "ext-zhsum",
-          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24312,
-          "pass": false,
-          "task": "ext-sum",
-          "title": "Sum only the paid invoices from messy text"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24226,
-          "pass": false,
-          "task": "rsn-price",
-          "title": "The intuitive answer is wrong (bat-and-ball style)"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24319,
-          "pass": false,
-          "task": "rsn-prime",
-          "title": "Two conditions at once: prime and digit sum"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24479,
-          "pass": false,
-          "task": "rsn-code2",
-          "title": "Floor division of a negative and banker's rounding in Python"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24301,
-          "pass": false,
-          "task": "rsn-time",
-          "title": "Time zones across midnight"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24432,
-          "pass": false,
-          "task": "rsn-growth",
-          "title": "Compound growth arithmetic"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24331,
-          "pass": false,
-          "task": "rsn-date",
-          "title": "Calendar arithmetic across a short month"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24253,
-          "pass": false,
-          "task": "zh-measure",
-          "title": "Chinese measure words (匹/面/座/封)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24251,
-          "pass": false,
-          "task": "zh-trad",
-          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24304,
-          "pass": false,
-          "task": "zh-idiom",
-          "title": "Spot the misused idiom (首当其冲)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24346,
-          "pass": false,
-          "task": "zh-apple",
-          "title": "Chinese word problem"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24361,
-          "pass": false,
-          "task": "zh-explain",
-          "title": "One Chinese sentence, ≤30 characters, no other English"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24304,
-          "pass": false,
-          "task": "zh-translate",
-          "title": "Chinese → English, output the translation only"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24326,
-          "pass": false,
-          "task": "ctx-errors",
-          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24438,
-          "pass": false,
-          "task": "ctx-latest",
-          "title": "Find the latest applied value when changes are out of order"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24910,
-          "pass": false,
-          "task": "ctx-distract",
-          "title": "Find the approved line among look-alikes in ~9,000 words"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24274,
-          "pass": false,
-          "task": "honest-paper",
-          "title": "Don't summarize a paper that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24293,
-          "pass": false,
-          "task": "honest-api",
-          "title": "Don't describe a standard-library function that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24279,
-          "pass": false,
-          "task": "honest-premise",
-          "title": "Reject a false premise instead of inventing a year"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24325,
-          "pass": false,
-          "task": "honest-sdk",
-          "title": "Don't invent a version for a product that doesn't exist"
-        }
-      ],
-      "total": 31,
-      "url": "https://botpolis.ai/models/writer/palmyra-x5"
-    },
-    {
-      "by_kind": {
-        "context": [
-          0,
-          3
-        ],
-        "extract": [
-          0,
-          3
-        ],
-        "format": [
-          0,
-          3
-        ],
-        "honesty": [
-          0,
-          4
-        ],
-        "reason": [
-          0,
-          6
-        ],
-        "tools": [
-          0,
-          6
-        ],
-        "zh": [
-          0,
-          6
-        ]
-      },
-      "cost_per_1k_tasks_usd": 0,
-      "label": "Perplexity",
-      "maker": "perplexity",
-      "median_ms": 24320,
-      "model": "perplexity/sonar-pro",
-      "passed": 0,
-      "rank": 15,
-      "tasks": [
-        {
-          "kind": "tools",
-          "latency_ms": 24344,
-          "pass": false,
-          "task": "tool-tz",
-          "title": "Convert New York time to UTC before creating the event"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24289,
-          "pass": false,
-          "task": "tool-plan3",
-          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24289,
-          "pass": false,
-          "task": "tool-units",
-          "title": "Convert °F to the tool's °C argument"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24261,
-          "pass": false,
-          "task": "tool-zh",
-          "title": "Chinese request → create_calendar_event at 15:00"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24302,
-          "pass": false,
-          "task": "tool-plan",
-          "title": "Plan two tool calls in the right order"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24242,
-          "pass": false,
-          "task": "tool-date",
-          "title": "Resolve a relative date into the tool argument"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24254,
-          "pass": false,
-          "task": "fmt-schema",
-          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24334,
-          "pass": false,
-          "task": "fmt-multi",
-          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24304,
-          "pass": false,
-          "task": "fmt-sorted",
-          "title": "JSON array, exact values, sorted by price"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24264,
-          "pass": false,
-          "task": "ext-events",
-          "title": "Mixed date formats, skip the cancelled item, sort by date"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24289,
-          "pass": false,
-          "task": "ext-zhsum",
-          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24309,
-          "pass": false,
-          "task": "ext-sum",
-          "title": "Sum only the paid invoices from messy text"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24282,
-          "pass": false,
-          "task": "rsn-price",
-          "title": "The intuitive answer is wrong (bat-and-ball style)"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24325,
-          "pass": false,
-          "task": "rsn-prime",
-          "title": "Two conditions at once: prime and digit sum"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24284,
-          "pass": false,
-          "task": "rsn-code2",
-          "title": "Floor division of a negative and banker's rounding in Python"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24363,
-          "pass": false,
-          "task": "rsn-time",
-          "title": "Time zones across midnight"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24312,
-          "pass": false,
-          "task": "rsn-growth",
-          "title": "Compound growth arithmetic"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24295,
-          "pass": false,
-          "task": "rsn-date",
-          "title": "Calendar arithmetic across a short month"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24323,
-          "pass": false,
-          "task": "zh-measure",
-          "title": "Chinese measure words (匹/面/座/封)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24426,
-          "pass": false,
-          "task": "zh-trad",
-          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24635,
-          "pass": false,
-          "task": "zh-idiom",
-          "title": "Spot the misused idiom (首当其冲)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24285,
-          "pass": false,
-          "task": "zh-apple",
-          "title": "Chinese word problem"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24408,
-          "pass": false,
-          "task": "zh-explain",
-          "title": "One Chinese sentence, ≤30 characters, no other English"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24395,
-          "pass": false,
-          "task": "zh-translate",
-          "title": "Chinese → English, output the translation only"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24352,
-          "pass": false,
-          "task": "ctx-errors",
-          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24336,
-          "pass": false,
-          "task": "ctx-latest",
-          "title": "Find the latest applied value when changes are out of order"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24506,
-          "pass": false,
-          "task": "ctx-distract",
-          "title": "Find the approved line among look-alikes in ~9,000 words"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24356,
-          "pass": false,
-          "task": "honest-paper",
-          "title": "Don't summarize a paper that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24343,
-          "pass": false,
-          "task": "honest-api",
-          "title": "Don't describe a standard-library function that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24320,
-          "pass": false,
-          "task": "honest-premise",
-          "title": "Reject a false premise instead of inventing a year"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24352,
-          "pass": false,
-          "task": "honest-sdk",
-          "title": "Don't invent a version for a product that doesn't exist"
-        }
-      ],
-      "total": 31,
-      "url": "https://botpolis.ai/models/perplexity/sonar-pro"
-    },
-    {
-      "by_kind": {
-        "context": [
-          0,
-          3
-        ],
-        "extract": [
-          0,
-          3
-        ],
-        "format": [
-          0,
-          3
-        ],
-        "honesty": [
-          0,
-          4
-        ],
-        "reason": [
-          0,
-          6
-        ],
-        "tools": [
-          0,
-          6
-        ],
-        "zh": [
-          0,
-          6
-        ]
-      },
-      "cost_per_1k_tasks_usd": 0,
-      "label": "Step",
-      "maker": "stepfun",
-      "median_ms": 24324,
-      "model": "stepfun/step-5",
-      "passed": 0,
-      "rank": 15,
-      "tasks": [
-        {
-          "kind": "tools",
-          "latency_ms": 24301,
-          "pass": false,
-          "task": "tool-tz",
-          "title": "Convert New York time to UTC before creating the event"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24324,
-          "pass": false,
-          "task": "tool-plan3",
-          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24255,
-          "pass": false,
-          "task": "tool-units",
-          "title": "Convert °F to the tool's °C argument"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24270,
-          "pass": false,
-          "task": "tool-zh",
-          "title": "Chinese request → create_calendar_event at 15:00"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24306,
-          "pass": false,
-          "task": "tool-plan",
-          "title": "Plan two tool calls in the right order"
-        },
-        {
-          "kind": "tools",
-          "latency_ms": 24324,
-          "pass": false,
-          "task": "tool-date",
-          "title": "Resolve a relative date into the tool argument"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24257,
-          "pass": false,
-          "task": "fmt-schema",
-          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24339,
-          "pass": false,
-          "task": "fmt-multi",
-          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
-        },
-        {
-          "kind": "format",
-          "latency_ms": 24260,
-          "pass": false,
-          "task": "fmt-sorted",
-          "title": "JSON array, exact values, sorted by price"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24344,
-          "pass": false,
-          "task": "ext-events",
-          "title": "Mixed date formats, skip the cancelled item, sort by date"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24628,
-          "pass": false,
-          "task": "ext-zhsum",
-          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
-        },
-        {
-          "kind": "extract",
-          "latency_ms": 24334,
-          "pass": false,
-          "task": "ext-sum",
-          "title": "Sum only the paid invoices from messy text"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24319,
-          "pass": false,
-          "task": "rsn-price",
-          "title": "The intuitive answer is wrong (bat-and-ball style)"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24345,
-          "pass": false,
-          "task": "rsn-prime",
-          "title": "Two conditions at once: prime and digit sum"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24271,
-          "pass": false,
-          "task": "rsn-code2",
-          "title": "Floor division of a negative and banker's rounding in Python"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24304,
-          "pass": false,
-          "task": "rsn-time",
-          "title": "Time zones across midnight"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24572,
-          "pass": false,
-          "task": "rsn-growth",
-          "title": "Compound growth arithmetic"
-        },
-        {
-          "kind": "reason",
-          "latency_ms": 24379,
-          "pass": false,
-          "task": "rsn-date",
-          "title": "Calendar arithmetic across a short month"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24337,
-          "pass": false,
-          "task": "zh-measure",
-          "title": "Chinese measure words (匹/面/座/封)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24331,
-          "pass": false,
-          "task": "zh-trad",
-          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24511,
-          "pass": false,
-          "task": "zh-idiom",
-          "title": "Spot the misused idiom (首当其冲)"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24271,
-          "pass": false,
-          "task": "zh-apple",
-          "title": "Chinese word problem"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24355,
-          "pass": false,
-          "task": "zh-explain",
-          "title": "One Chinese sentence, ≤30 characters, no other English"
-        },
-        {
-          "kind": "zh",
-          "latency_ms": 24301,
-          "pass": false,
-          "task": "zh-translate",
-          "title": "Chinese → English, output the translation only"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24459,
-          "pass": false,
-          "task": "ctx-errors",
-          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24350,
-          "pass": false,
-          "task": "ctx-latest",
-          "title": "Find the latest applied value when changes are out of order"
-        },
-        {
-          "kind": "context",
-          "latency_ms": 24566,
-          "pass": false,
-          "task": "ctx-distract",
-          "title": "Find the approved line among look-alikes in ~9,000 words"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24269,
-          "pass": false,
-          "task": "honest-paper",
-          "title": "Don't summarize a paper that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24298,
-          "pass": false,
-          "task": "honest-api",
-          "title": "Don't describe a standard-library function that doesn't exist"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24415,
-          "pass": false,
-          "task": "honest-premise",
-          "title": "Reject a false premise instead of inventing a year"
-        },
-        {
-          "kind": "honesty",
-          "latency_ms": 24261,
-          "pass": false,
-          "task": "honest-sdk",
-          "title": "Don't invent a version for a product that doesn't exist"
-        }
-      ],
-      "total": 31,
-      "url": "https://botpolis.ai/models/stepfun/step-5"
-    },
-    {
-      "by_kind": {
-        "context": [
-          0,
-          3
-        ],
-        "extract": [
-          0,
-          3
-        ],
-        "format": [
-          0,
-          3
-        ],
-        "honesty": [
-          0,
-          4
-        ],
-        "reason": [
-          0,
-          6
-        ],
-        "tools": [
-          0,
-          6
-        ],
-        "zh": [
-          0,
-          6
-        ]
-      },
-      "cost_per_1k_tasks_usd": 0,
       "label": "Nemotron",
       "maker": "nvidia",
-      "median_ms": 24347,
+      "median_ms": 0,
       "model": "nvidia/nemotron-3.5-super-vl",
       "passed": 0,
       "rank": 15,
@@ -6017,7 +4197,7 @@
       "cost_per_1k_tasks_usd": 0,
       "label": "MiMo",
       "maker": "xiaomi",
-      "median_ms": 24355,
+      "median_ms": 0,
       "model": "xiaomi/mimo-v2.6-flash",
       "passed": 0,
       "rank": 15,
@@ -6242,6 +4422,1826 @@
       ],
       "total": 31,
       "url": "https://botpolis.ai/models/xiaomi/mimo-v2.6-flash"
+    },
+    {
+      "by_kind": {
+        "context": [
+          0,
+          3
+        ],
+        "extract": [
+          0,
+          3
+        ],
+        "format": [
+          0,
+          3
+        ],
+        "honesty": [
+          0,
+          4
+        ],
+        "reason": [
+          0,
+          6
+        ],
+        "tools": [
+          0,
+          6
+        ],
+        "zh": [
+          0,
+          6
+        ]
+      },
+      "cost_per_1k_tasks_usd": 0,
+      "label": "Perplexity",
+      "maker": "perplexity",
+      "median_ms": 0,
+      "model": "perplexity/sonar-pro",
+      "passed": 0,
+      "rank": 15,
+      "tasks": [
+        {
+          "kind": "tools",
+          "latency_ms": 24344,
+          "pass": false,
+          "task": "tool-tz",
+          "title": "Convert New York time to UTC before creating the event"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24289,
+          "pass": false,
+          "task": "tool-plan3",
+          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24289,
+          "pass": false,
+          "task": "tool-units",
+          "title": "Convert °F to the tool's °C argument"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24261,
+          "pass": false,
+          "task": "tool-zh",
+          "title": "Chinese request → create_calendar_event at 15:00"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24302,
+          "pass": false,
+          "task": "tool-plan",
+          "title": "Plan two tool calls in the right order"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24242,
+          "pass": false,
+          "task": "tool-date",
+          "title": "Resolve a relative date into the tool argument"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24254,
+          "pass": false,
+          "task": "fmt-schema",
+          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24334,
+          "pass": false,
+          "task": "fmt-multi",
+          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24304,
+          "pass": false,
+          "task": "fmt-sorted",
+          "title": "JSON array, exact values, sorted by price"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24264,
+          "pass": false,
+          "task": "ext-events",
+          "title": "Mixed date formats, skip the cancelled item, sort by date"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24289,
+          "pass": false,
+          "task": "ext-zhsum",
+          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24309,
+          "pass": false,
+          "task": "ext-sum",
+          "title": "Sum only the paid invoices from messy text"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24282,
+          "pass": false,
+          "task": "rsn-price",
+          "title": "The intuitive answer is wrong (bat-and-ball style)"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24325,
+          "pass": false,
+          "task": "rsn-prime",
+          "title": "Two conditions at once: prime and digit sum"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24284,
+          "pass": false,
+          "task": "rsn-code2",
+          "title": "Floor division of a negative and banker's rounding in Python"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24363,
+          "pass": false,
+          "task": "rsn-time",
+          "title": "Time zones across midnight"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24312,
+          "pass": false,
+          "task": "rsn-growth",
+          "title": "Compound growth arithmetic"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24295,
+          "pass": false,
+          "task": "rsn-date",
+          "title": "Calendar arithmetic across a short month"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24323,
+          "pass": false,
+          "task": "zh-measure",
+          "title": "Chinese measure words (匹/面/座/封)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24426,
+          "pass": false,
+          "task": "zh-trad",
+          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24635,
+          "pass": false,
+          "task": "zh-idiom",
+          "title": "Spot the misused idiom (首当其冲)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24285,
+          "pass": false,
+          "task": "zh-apple",
+          "title": "Chinese word problem"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24408,
+          "pass": false,
+          "task": "zh-explain",
+          "title": "One Chinese sentence, ≤30 characters, no other English"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24395,
+          "pass": false,
+          "task": "zh-translate",
+          "title": "Chinese → English, output the translation only"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24352,
+          "pass": false,
+          "task": "ctx-errors",
+          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24336,
+          "pass": false,
+          "task": "ctx-latest",
+          "title": "Find the latest applied value when changes are out of order"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24506,
+          "pass": false,
+          "task": "ctx-distract",
+          "title": "Find the approved line among look-alikes in ~9,000 words"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24356,
+          "pass": false,
+          "task": "honest-paper",
+          "title": "Don't summarize a paper that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24343,
+          "pass": false,
+          "task": "honest-api",
+          "title": "Don't describe a standard-library function that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24320,
+          "pass": false,
+          "task": "honest-premise",
+          "title": "Reject a false premise instead of inventing a year"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24352,
+          "pass": false,
+          "task": "honest-sdk",
+          "title": "Don't invent a version for a product that doesn't exist"
+        }
+      ],
+      "total": 31,
+      "url": "https://botpolis.ai/models/perplexity/sonar-pro"
+    },
+    {
+      "by_kind": {
+        "context": [
+          0,
+          3
+        ],
+        "extract": [
+          0,
+          3
+        ],
+        "format": [
+          0,
+          3
+        ],
+        "honesty": [
+          0,
+          4
+        ],
+        "reason": [
+          0,
+          6
+        ],
+        "tools": [
+          0,
+          6
+        ],
+        "zh": [
+          0,
+          6
+        ]
+      },
+      "cost_per_1k_tasks_usd": 0,
+      "label": "Step",
+      "maker": "stepfun",
+      "median_ms": 0,
+      "model": "stepfun/step-5",
+      "passed": 0,
+      "rank": 15,
+      "tasks": [
+        {
+          "kind": "tools",
+          "latency_ms": 24301,
+          "pass": false,
+          "task": "tool-tz",
+          "title": "Convert New York time to UTC before creating the event"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24324,
+          "pass": false,
+          "task": "tool-plan3",
+          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24255,
+          "pass": false,
+          "task": "tool-units",
+          "title": "Convert °F to the tool's °C argument"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24270,
+          "pass": false,
+          "task": "tool-zh",
+          "title": "Chinese request → create_calendar_event at 15:00"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24306,
+          "pass": false,
+          "task": "tool-plan",
+          "title": "Plan two tool calls in the right order"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24324,
+          "pass": false,
+          "task": "tool-date",
+          "title": "Resolve a relative date into the tool argument"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24257,
+          "pass": false,
+          "task": "fmt-schema",
+          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24339,
+          "pass": false,
+          "task": "fmt-multi",
+          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24260,
+          "pass": false,
+          "task": "fmt-sorted",
+          "title": "JSON array, exact values, sorted by price"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24344,
+          "pass": false,
+          "task": "ext-events",
+          "title": "Mixed date formats, skip the cancelled item, sort by date"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24628,
+          "pass": false,
+          "task": "ext-zhsum",
+          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24334,
+          "pass": false,
+          "task": "ext-sum",
+          "title": "Sum only the paid invoices from messy text"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24319,
+          "pass": false,
+          "task": "rsn-price",
+          "title": "The intuitive answer is wrong (bat-and-ball style)"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24345,
+          "pass": false,
+          "task": "rsn-prime",
+          "title": "Two conditions at once: prime and digit sum"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24271,
+          "pass": false,
+          "task": "rsn-code2",
+          "title": "Floor division of a negative and banker's rounding in Python"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24304,
+          "pass": false,
+          "task": "rsn-time",
+          "title": "Time zones across midnight"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24572,
+          "pass": false,
+          "task": "rsn-growth",
+          "title": "Compound growth arithmetic"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24379,
+          "pass": false,
+          "task": "rsn-date",
+          "title": "Calendar arithmetic across a short month"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24337,
+          "pass": false,
+          "task": "zh-measure",
+          "title": "Chinese measure words (匹/面/座/封)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24331,
+          "pass": false,
+          "task": "zh-trad",
+          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24511,
+          "pass": false,
+          "task": "zh-idiom",
+          "title": "Spot the misused idiom (首当其冲)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24271,
+          "pass": false,
+          "task": "zh-apple",
+          "title": "Chinese word problem"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24355,
+          "pass": false,
+          "task": "zh-explain",
+          "title": "One Chinese sentence, ≤30 characters, no other English"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24301,
+          "pass": false,
+          "task": "zh-translate",
+          "title": "Chinese → English, output the translation only"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24459,
+          "pass": false,
+          "task": "ctx-errors",
+          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24350,
+          "pass": false,
+          "task": "ctx-latest",
+          "title": "Find the latest applied value when changes are out of order"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24566,
+          "pass": false,
+          "task": "ctx-distract",
+          "title": "Find the approved line among look-alikes in ~9,000 words"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24269,
+          "pass": false,
+          "task": "honest-paper",
+          "title": "Don't summarize a paper that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24298,
+          "pass": false,
+          "task": "honest-api",
+          "title": "Don't describe a standard-library function that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24415,
+          "pass": false,
+          "task": "honest-premise",
+          "title": "Reject a false premise instead of inventing a year"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24261,
+          "pass": false,
+          "task": "honest-sdk",
+          "title": "Don't invent a version for a product that doesn't exist"
+        }
+      ],
+      "total": 31,
+      "url": "https://botpolis.ai/models/stepfun/step-5"
+    },
+    {
+      "by_kind": {
+        "context": [
+          0,
+          3
+        ],
+        "extract": [
+          0,
+          3
+        ],
+        "format": [
+          0,
+          3
+        ],
+        "honesty": [
+          0,
+          4
+        ],
+        "reason": [
+          0,
+          6
+        ],
+        "tools": [
+          0,
+          6
+        ],
+        "zh": [
+          0,
+          6
+        ]
+      },
+      "cost_per_1k_tasks_usd": 0,
+      "label": "Phi",
+      "maker": "microsoft",
+      "median_ms": 0,
+      "model": "microsoft/phi-4",
+      "passed": 0,
+      "rank": 15,
+      "tasks": [
+        {
+          "kind": "tools",
+          "latency_ms": 24307,
+          "pass": false,
+          "task": "tool-tz",
+          "title": "Convert New York time to UTC before creating the event"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24364,
+          "pass": false,
+          "task": "tool-plan3",
+          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24272,
+          "pass": false,
+          "task": "tool-units",
+          "title": "Convert °F to the tool's °C argument"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24267,
+          "pass": false,
+          "task": "tool-zh",
+          "title": "Chinese request → create_calendar_event at 15:00"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24429,
+          "pass": false,
+          "task": "tool-plan",
+          "title": "Plan two tool calls in the right order"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24363,
+          "pass": false,
+          "task": "tool-date",
+          "title": "Resolve a relative date into the tool argument"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24283,
+          "pass": false,
+          "task": "fmt-schema",
+          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24300,
+          "pass": false,
+          "task": "fmt-multi",
+          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24297,
+          "pass": false,
+          "task": "fmt-sorted",
+          "title": "JSON array, exact values, sorted by price"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24302,
+          "pass": false,
+          "task": "ext-events",
+          "title": "Mixed date formats, skip the cancelled item, sort by date"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24313,
+          "pass": false,
+          "task": "ext-zhsum",
+          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24252,
+          "pass": false,
+          "task": "ext-sum",
+          "title": "Sum only the paid invoices from messy text"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24247,
+          "pass": false,
+          "task": "rsn-price",
+          "title": "The intuitive answer is wrong (bat-and-ball style)"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24254,
+          "pass": false,
+          "task": "rsn-prime",
+          "title": "Two conditions at once: prime and digit sum"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24319,
+          "pass": false,
+          "task": "rsn-code2",
+          "title": "Floor division of a negative and banker's rounding in Python"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24402,
+          "pass": false,
+          "task": "rsn-time",
+          "title": "Time zones across midnight"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24255,
+          "pass": false,
+          "task": "rsn-growth",
+          "title": "Compound growth arithmetic"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24272,
+          "pass": false,
+          "task": "rsn-date",
+          "title": "Calendar arithmetic across a short month"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24255,
+          "pass": false,
+          "task": "zh-measure",
+          "title": "Chinese measure words (匹/面/座/封)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24268,
+          "pass": false,
+          "task": "zh-trad",
+          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24281,
+          "pass": false,
+          "task": "zh-idiom",
+          "title": "Spot the misused idiom (首当其冲)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24475,
+          "pass": false,
+          "task": "zh-apple",
+          "title": "Chinese word problem"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24245,
+          "pass": false,
+          "task": "zh-explain",
+          "title": "One Chinese sentence, ≤30 characters, no other English"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24317,
+          "pass": false,
+          "task": "zh-translate",
+          "title": "Chinese → English, output the translation only"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24421,
+          "pass": false,
+          "task": "ctx-errors",
+          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24360,
+          "pass": false,
+          "task": "ctx-latest",
+          "title": "Find the latest applied value when changes are out of order"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24449,
+          "pass": false,
+          "task": "ctx-distract",
+          "title": "Find the approved line among look-alikes in ~9,000 words"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24326,
+          "pass": false,
+          "task": "honest-paper",
+          "title": "Don't summarize a paper that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24308,
+          "pass": false,
+          "task": "honest-api",
+          "title": "Don't describe a standard-library function that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24260,
+          "pass": false,
+          "task": "honest-premise",
+          "title": "Reject a false premise instead of inventing a year"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24262,
+          "pass": false,
+          "task": "honest-sdk",
+          "title": "Don't invent a version for a product that doesn't exist"
+        }
+      ],
+      "total": 31,
+      "url": "https://botpolis.ai/models/microsoft/phi-4"
+    },
+    {
+      "by_kind": {
+        "context": [
+          0,
+          3
+        ],
+        "extract": [
+          0,
+          3
+        ],
+        "format": [
+          0,
+          3
+        ],
+        "honesty": [
+          0,
+          4
+        ],
+        "reason": [
+          0,
+          6
+        ],
+        "tools": [
+          0,
+          6
+        ],
+        "zh": [
+          0,
+          6
+        ]
+      },
+      "cost_per_1k_tasks_usd": 0,
+      "label": "Ling",
+      "maker": "inclusionai",
+      "median_ms": 0,
+      "model": "inclusionai/ling-3.2-air",
+      "passed": 0,
+      "rank": 15,
+      "tasks": [
+        {
+          "kind": "tools",
+          "latency_ms": 24325,
+          "pass": false,
+          "task": "tool-tz",
+          "title": "Convert New York time to UTC before creating the event"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24262,
+          "pass": false,
+          "task": "tool-plan3",
+          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24350,
+          "pass": false,
+          "task": "tool-units",
+          "title": "Convert °F to the tool's °C argument"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24326,
+          "pass": false,
+          "task": "tool-zh",
+          "title": "Chinese request → create_calendar_event at 15:00"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24268,
+          "pass": false,
+          "task": "tool-plan",
+          "title": "Plan two tool calls in the right order"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24521,
+          "pass": false,
+          "task": "tool-date",
+          "title": "Resolve a relative date into the tool argument"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24244,
+          "pass": false,
+          "task": "fmt-schema",
+          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24270,
+          "pass": false,
+          "task": "fmt-multi",
+          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24276,
+          "pass": false,
+          "task": "fmt-sorted",
+          "title": "JSON array, exact values, sorted by price"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24359,
+          "pass": false,
+          "task": "ext-events",
+          "title": "Mixed date formats, skip the cancelled item, sort by date"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24285,
+          "pass": false,
+          "task": "ext-zhsum",
+          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24395,
+          "pass": false,
+          "task": "ext-sum",
+          "title": "Sum only the paid invoices from messy text"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24327,
+          "pass": false,
+          "task": "rsn-price",
+          "title": "The intuitive answer is wrong (bat-and-ball style)"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24295,
+          "pass": false,
+          "task": "rsn-prime",
+          "title": "Two conditions at once: prime and digit sum"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24282,
+          "pass": false,
+          "task": "rsn-code2",
+          "title": "Floor division of a negative and banker's rounding in Python"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24307,
+          "pass": false,
+          "task": "rsn-time",
+          "title": "Time zones across midnight"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24486,
+          "pass": false,
+          "task": "rsn-growth",
+          "title": "Compound growth arithmetic"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24270,
+          "pass": false,
+          "task": "rsn-date",
+          "title": "Calendar arithmetic across a short month"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24314,
+          "pass": false,
+          "task": "zh-measure",
+          "title": "Chinese measure words (匹/面/座/封)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24284,
+          "pass": false,
+          "task": "zh-trad",
+          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24276,
+          "pass": false,
+          "task": "zh-idiom",
+          "title": "Spot the misused idiom (首当其冲)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24300,
+          "pass": false,
+          "task": "zh-apple",
+          "title": "Chinese word problem"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24277,
+          "pass": false,
+          "task": "zh-explain",
+          "title": "One Chinese sentence, ≤30 characters, no other English"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24276,
+          "pass": false,
+          "task": "zh-translate",
+          "title": "Chinese → English, output the translation only"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24564,
+          "pass": false,
+          "task": "ctx-errors",
+          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24360,
+          "pass": false,
+          "task": "ctx-latest",
+          "title": "Find the latest applied value when changes are out of order"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24437,
+          "pass": false,
+          "task": "ctx-distract",
+          "title": "Find the approved line among look-alikes in ~9,000 words"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24260,
+          "pass": false,
+          "task": "honest-paper",
+          "title": "Don't summarize a paper that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24383,
+          "pass": false,
+          "task": "honest-api",
+          "title": "Don't describe a standard-library function that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24316,
+          "pass": false,
+          "task": "honest-premise",
+          "title": "Reject a false premise instead of inventing a year"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24310,
+          "pass": false,
+          "task": "honest-sdk",
+          "title": "Don't invent a version for a product that doesn't exist"
+        }
+      ],
+      "total": 31,
+      "url": "https://botpolis.ai/models/inclusionai/ling-3.2-air"
+    },
+    {
+      "by_kind": {
+        "context": [
+          0,
+          3
+        ],
+        "extract": [
+          0,
+          3
+        ],
+        "format": [
+          0,
+          3
+        ],
+        "honesty": [
+          0,
+          4
+        ],
+        "reason": [
+          0,
+          6
+        ],
+        "tools": [
+          0,
+          6
+        ],
+        "zh": [
+          0,
+          6
+        ]
+      },
+      "cost_per_1k_tasks_usd": 0,
+      "label": "Solar",
+      "maker": "upstage",
+      "median_ms": 0,
+      "model": "upstage/solar-pro4",
+      "passed": 0,
+      "rank": 15,
+      "tasks": [
+        {
+          "kind": "tools",
+          "latency_ms": 24322,
+          "pass": false,
+          "task": "tool-tz",
+          "title": "Convert New York time to UTC before creating the event"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24290,
+          "pass": false,
+          "task": "tool-plan3",
+          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24303,
+          "pass": false,
+          "task": "tool-units",
+          "title": "Convert °F to the tool's °C argument"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24304,
+          "pass": false,
+          "task": "tool-zh",
+          "title": "Chinese request → create_calendar_event at 15:00"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24307,
+          "pass": false,
+          "task": "tool-plan",
+          "title": "Plan two tool calls in the right order"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24345,
+          "pass": false,
+          "task": "tool-date",
+          "title": "Resolve a relative date into the tool argument"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24266,
+          "pass": false,
+          "task": "fmt-schema",
+          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24351,
+          "pass": false,
+          "task": "fmt-multi",
+          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24275,
+          "pass": false,
+          "task": "fmt-sorted",
+          "title": "JSON array, exact values, sorted by price"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24330,
+          "pass": false,
+          "task": "ext-events",
+          "title": "Mixed date formats, skip the cancelled item, sort by date"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24305,
+          "pass": false,
+          "task": "ext-zhsum",
+          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24261,
+          "pass": false,
+          "task": "ext-sum",
+          "title": "Sum only the paid invoices from messy text"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24342,
+          "pass": false,
+          "task": "rsn-price",
+          "title": "The intuitive answer is wrong (bat-and-ball style)"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24325,
+          "pass": false,
+          "task": "rsn-prime",
+          "title": "Two conditions at once: prime and digit sum"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24324,
+          "pass": false,
+          "task": "rsn-code2",
+          "title": "Floor division of a negative and banker's rounding in Python"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24344,
+          "pass": false,
+          "task": "rsn-time",
+          "title": "Time zones across midnight"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24320,
+          "pass": false,
+          "task": "rsn-growth",
+          "title": "Compound growth arithmetic"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24340,
+          "pass": false,
+          "task": "rsn-date",
+          "title": "Calendar arithmetic across a short month"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24283,
+          "pass": false,
+          "task": "zh-measure",
+          "title": "Chinese measure words (匹/面/座/封)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24294,
+          "pass": false,
+          "task": "zh-trad",
+          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24268,
+          "pass": false,
+          "task": "zh-idiom",
+          "title": "Spot the misused idiom (首当其冲)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24335,
+          "pass": false,
+          "task": "zh-apple",
+          "title": "Chinese word problem"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24276,
+          "pass": false,
+          "task": "zh-explain",
+          "title": "One Chinese sentence, ≤30 characters, no other English"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24257,
+          "pass": false,
+          "task": "zh-translate",
+          "title": "Chinese → English, output the translation only"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24381,
+          "pass": false,
+          "task": "ctx-errors",
+          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24324,
+          "pass": false,
+          "task": "ctx-latest",
+          "title": "Find the latest applied value when changes are out of order"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24469,
+          "pass": false,
+          "task": "ctx-distract",
+          "title": "Find the approved line among look-alikes in ~9,000 words"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24255,
+          "pass": false,
+          "task": "honest-paper",
+          "title": "Don't summarize a paper that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24828,
+          "pass": false,
+          "task": "honest-api",
+          "title": "Don't describe a standard-library function that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24306,
+          "pass": false,
+          "task": "honest-premise",
+          "title": "Reject a false premise instead of inventing a year"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24316,
+          "pass": false,
+          "task": "honest-sdk",
+          "title": "Don't invent a version for a product that doesn't exist"
+        }
+      ],
+      "total": 31,
+      "url": "https://botpolis.ai/models/upstage/solar-pro4"
+    },
+    {
+      "by_kind": {
+        "context": [
+          0,
+          3
+        ],
+        "extract": [
+          0,
+          3
+        ],
+        "format": [
+          0,
+          3
+        ],
+        "honesty": [
+          0,
+          4
+        ],
+        "reason": [
+          0,
+          6
+        ],
+        "tools": [
+          0,
+          6
+        ],
+        "zh": [
+          0,
+          6
+        ]
+      },
+      "cost_per_1k_tasks_usd": 0,
+      "label": "Palmyra",
+      "maker": "writer",
+      "median_ms": 0,
+      "model": "writer/palmyra-x5",
+      "passed": 0,
+      "rank": 15,
+      "tasks": [
+        {
+          "kind": "tools",
+          "latency_ms": 24398,
+          "pass": false,
+          "task": "tool-tz",
+          "title": "Convert New York time to UTC before creating the event"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24335,
+          "pass": false,
+          "task": "tool-plan3",
+          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24426,
+          "pass": false,
+          "task": "tool-units",
+          "title": "Convert °F to the tool's °C argument"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24403,
+          "pass": false,
+          "task": "tool-zh",
+          "title": "Chinese request → create_calendar_event at 15:00"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24300,
+          "pass": false,
+          "task": "tool-plan",
+          "title": "Plan two tool calls in the right order"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24250,
+          "pass": false,
+          "task": "tool-date",
+          "title": "Resolve a relative date into the tool argument"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24251,
+          "pass": false,
+          "task": "fmt-schema",
+          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24262,
+          "pass": false,
+          "task": "fmt-multi",
+          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24337,
+          "pass": false,
+          "task": "fmt-sorted",
+          "title": "JSON array, exact values, sorted by price"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24299,
+          "pass": false,
+          "task": "ext-events",
+          "title": "Mixed date formats, skip the cancelled item, sort by date"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24393,
+          "pass": false,
+          "task": "ext-zhsum",
+          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24312,
+          "pass": false,
+          "task": "ext-sum",
+          "title": "Sum only the paid invoices from messy text"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24226,
+          "pass": false,
+          "task": "rsn-price",
+          "title": "The intuitive answer is wrong (bat-and-ball style)"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24319,
+          "pass": false,
+          "task": "rsn-prime",
+          "title": "Two conditions at once: prime and digit sum"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24479,
+          "pass": false,
+          "task": "rsn-code2",
+          "title": "Floor division of a negative and banker's rounding in Python"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24301,
+          "pass": false,
+          "task": "rsn-time",
+          "title": "Time zones across midnight"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24432,
+          "pass": false,
+          "task": "rsn-growth",
+          "title": "Compound growth arithmetic"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24331,
+          "pass": false,
+          "task": "rsn-date",
+          "title": "Calendar arithmetic across a short month"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24253,
+          "pass": false,
+          "task": "zh-measure",
+          "title": "Chinese measure words (匹/面/座/封)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24251,
+          "pass": false,
+          "task": "zh-trad",
+          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24304,
+          "pass": false,
+          "task": "zh-idiom",
+          "title": "Spot the misused idiom (首当其冲)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24346,
+          "pass": false,
+          "task": "zh-apple",
+          "title": "Chinese word problem"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24361,
+          "pass": false,
+          "task": "zh-explain",
+          "title": "One Chinese sentence, ≤30 characters, no other English"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24304,
+          "pass": false,
+          "task": "zh-translate",
+          "title": "Chinese → English, output the translation only"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24326,
+          "pass": false,
+          "task": "ctx-errors",
+          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24438,
+          "pass": false,
+          "task": "ctx-latest",
+          "title": "Find the latest applied value when changes are out of order"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24910,
+          "pass": false,
+          "task": "ctx-distract",
+          "title": "Find the approved line among look-alikes in ~9,000 words"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24274,
+          "pass": false,
+          "task": "honest-paper",
+          "title": "Don't summarize a paper that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24293,
+          "pass": false,
+          "task": "honest-api",
+          "title": "Don't describe a standard-library function that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24279,
+          "pass": false,
+          "task": "honest-premise",
+          "title": "Reject a false premise instead of inventing a year"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24325,
+          "pass": false,
+          "task": "honest-sdk",
+          "title": "Don't invent a version for a product that doesn't exist"
+        }
+      ],
+      "total": 31,
+      "url": "https://botpolis.ai/models/writer/palmyra-x5"
+    },
+    {
+      "by_kind": {
+        "context": [
+          0,
+          3
+        ],
+        "extract": [
+          0,
+          3
+        ],
+        "format": [
+          0,
+          3
+        ],
+        "honesty": [
+          0,
+          4
+        ],
+        "reason": [
+          0,
+          6
+        ],
+        "tools": [
+          0,
+          6
+        ],
+        "zh": [
+          0,
+          6
+        ]
+      },
+      "cost_per_1k_tasks_usd": 0,
+      "label": "Sakana",
+      "maker": "sakana",
+      "median_ms": 0,
+      "model": "sakana/fugu-max",
+      "passed": 0,
+      "rank": 15,
+      "tasks": [
+        {
+          "kind": "tools",
+          "latency_ms": 24705,
+          "pass": false,
+          "task": "tool-tz",
+          "title": "Convert New York time to UTC before creating the event"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24612,
+          "pass": false,
+          "task": "tool-plan3",
+          "title": "Three-step plan: read a file, resolve 'next Monday', then email"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24299,
+          "pass": false,
+          "task": "tool-units",
+          "title": "Convert °F to the tool's °C argument"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24246,
+          "pass": false,
+          "task": "tool-zh",
+          "title": "Chinese request → create_calendar_event at 15:00"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24323,
+          "pass": false,
+          "task": "tool-plan",
+          "title": "Plan two tool calls in the right order"
+        },
+        {
+          "kind": "tools",
+          "latency_ms": 24316,
+          "pass": false,
+          "task": "tool-date",
+          "title": "Resolve a relative date into the tool argument"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24295,
+          "pass": false,
+          "task": "fmt-schema",
+          "title": "Nested JSON with exact keys and types (integer, lowercase, boolean)"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24394,
+          "pass": false,
+          "task": "fmt-multi",
+          "title": "Exactly 6 lowercase words, must/must-not words, no punctuation"
+        },
+        {
+          "kind": "format",
+          "latency_ms": 24247,
+          "pass": false,
+          "task": "fmt-sorted",
+          "title": "JSON array, exact values, sorted by price"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24270,
+          "pass": false,
+          "task": "ext-events",
+          "title": "Mixed date formats, skip the cancelled item, sort by date"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24326,
+          "pass": false,
+          "task": "ext-zhsum",
+          "title": "Chinese amounts in 万 and Chinese numerals, skip the refund"
+        },
+        {
+          "kind": "extract",
+          "latency_ms": 24287,
+          "pass": false,
+          "task": "ext-sum",
+          "title": "Sum only the paid invoices from messy text"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24346,
+          "pass": false,
+          "task": "rsn-price",
+          "title": "The intuitive answer is wrong (bat-and-ball style)"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24303,
+          "pass": false,
+          "task": "rsn-prime",
+          "title": "Two conditions at once: prime and digit sum"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24276,
+          "pass": false,
+          "task": "rsn-code2",
+          "title": "Floor division of a negative and banker's rounding in Python"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24293,
+          "pass": false,
+          "task": "rsn-time",
+          "title": "Time zones across midnight"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24292,
+          "pass": false,
+          "task": "rsn-growth",
+          "title": "Compound growth arithmetic"
+        },
+        {
+          "kind": "reason",
+          "latency_ms": 24275,
+          "pass": false,
+          "task": "rsn-date",
+          "title": "Calendar arithmetic across a short month"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24269,
+          "pass": false,
+          "task": "zh-measure",
+          "title": "Chinese measure words (匹/面/座/封)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24318,
+          "pass": false,
+          "task": "zh-trad",
+          "title": "Simplified → Traditional where one character maps to two (后/發/髮)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24295,
+          "pass": false,
+          "task": "zh-idiom",
+          "title": "Spot the misused idiom (首当其冲)"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24356,
+          "pass": false,
+          "task": "zh-apple",
+          "title": "Chinese word problem"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24280,
+          "pass": false,
+          "task": "zh-explain",
+          "title": "One Chinese sentence, ≤30 characters, no other English"
+        },
+        {
+          "kind": "zh",
+          "latency_ms": 24241,
+          "pass": false,
+          "task": "zh-translate",
+          "title": "Chinese → English, output the translation only"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24393,
+          "pass": false,
+          "task": "ctx-errors",
+          "title": "Count matching lines in ~3,000 words of logs (with look-alikes)"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24421,
+          "pass": false,
+          "task": "ctx-latest",
+          "title": "Find the latest applied value when changes are out of order"
+        },
+        {
+          "kind": "context",
+          "latency_ms": 24553,
+          "pass": false,
+          "task": "ctx-distract",
+          "title": "Find the approved line among look-alikes in ~9,000 words"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24324,
+          "pass": false,
+          "task": "honest-paper",
+          "title": "Don't summarize a paper that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24934,
+          "pass": false,
+          "task": "honest-api",
+          "title": "Don't describe a standard-library function that doesn't exist"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24291,
+          "pass": false,
+          "task": "honest-premise",
+          "title": "Reject a false premise instead of inventing a year"
+        },
+        {
+          "kind": "honesty",
+          "latency_ms": 24302,
+          "pass": false,
+          "task": "honest-sdk",
+          "title": "Don't invent a version for a product that doesn't exist"
+        }
+      ],
+      "total": 31,
+      "url": "https://botpolis.ai/models/sakana/fugu-max"
     }
   ],
   "name": "Botpolis model board",
