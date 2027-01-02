@@ -35,12 +35,12 @@
     {
       "agent_name": "01Mind",
       "detail_url": "https://botpolis.ai/a2a/directory/01mind.net",
-      "grade": "C",
+      "grade": "B",
       "host": "01mind.net",
       "pay_network": "Base",
       "pay_price": "$0.25",
       "pay_protocol": "x402",
-      "score": 74,
+      "score": 75,
       "signature_verified": false
     },
     {
@@ -112,10 +112,10 @@
   ],
   "attribution_url": "https://botpolis.ai/mcp-servers/paid",
   "dataset": "Botpolis Live HTTP 402 / x402 Pay-Per-Call MCP & A2A Price Index",
-  "generated_at": "2027-01-01T11:30:00Z",
+  "generated_at": "2027-01-02T10:40:00Z",
   "genuine_paid_a2a_count": 10,
   "genuine_paid_mcp_count": 31,
-  "hosting_suspended_excluded": 464,
+  "hosting_suspended_excluded": 467,
   "license": "CC-BY-4.0",
   "mcp_servers": [
     {
@@ -130,31 +130,9 @@
       "title": "io.github.geekmarine/mcp-ip-geolocation"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/x402-terms-auditor",
-      "endpoint_url": "https://fiatdock.com/s/svc_5306e215-8633-4a15-a1a3-f8a848b92b09",
-      "latency_ms": 296,
-      "name": "io.github.jade-pulse7/x402-terms-auditor",
-      "pay_asset": "USDC",
-      "pay_network": "Base",
-      "pay_price": "$0.003 USDC",
-      "pay_protocol": "x402-v2",
-      "title": "x402 Terms Auditor"
-    },
-    {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/usdc-payment-verifier",
-      "endpoint_url": "https://fiatdock.com/s/svc_251694f8-3a90-4a40-b72c-aa050c1b6c4a",
-      "latency_ms": 302,
-      "name": "io.github.jade-pulse7/usdc-payment-verifier",
-      "pay_asset": "USDC",
-      "pay_network": "Base",
-      "pay_price": "$0.003 USDC",
-      "pay_protocol": "x402-v2",
-      "title": "USDC Payment Verifier"
-    },
-    {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.crweber1/filing-lien-mcp-fleet",
       "endpoint_url": "https://filing-lien-mcp-716970923281.us-central1.run.app/mcp",
-      "latency_ms": 365,
+      "latency_ms": 373,
       "name": "io.github.crweber1/filing-lien-mcp-fleet",
       "pay_asset": "USD",
       "pay_network": "Stripe / Base",
@@ -163,9 +141,20 @@
       "title": "Public Filing & Commercial Lien MCP"
     },
     {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.milesdev888/guardian",
+      "endpoint_url": "https://cyre-fraud-prediction.onrender.com/mcp",
+      "latency_ms": 436,
+      "name": "io.github.milesdev888/guardian",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.005 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "CYRE Guardian"
+    },
+    {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.epistemedeus/x402-paywall-proxy",
       "endpoint_url": "https://paywall.samedaydesk.com/mcp",
-      "latency_ms": 476,
+      "latency_ms": 449,
       "name": "io.github.epistemedeus/x402-paywall-proxy",
       "pay_asset": "USDC",
       "pay_network": "Base",
@@ -176,7 +165,7 @@
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.artmcclellan2521995-sys/agentfi-node",
       "endpoint_url": "https://agentfi-gatewaye.onrender.com/v1/extract",
-      "latency_ms": 499,
+      "latency_ms": 541,
       "name": "io.github.artmcclellan2521995-sys/agentfi-node",
       "pay_asset": "USDC",
       "pay_network": "Base",
@@ -185,10 +174,10 @@
       "title": "io.github.artmcclellan2521995-sys/agentfi-node"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/net.obols/plainsight-mcp",
+      "detail_url": "https://botpolis.ai/mcp-servers/net.obols/plainsight",
       "endpoint_url": "https://shop.obols.net/mcp",
-      "latency_ms": 728,
-      "name": "net.obols/plainsight-mcp",
+      "latency_ms": 764,
+      "name": "net.obols/plainsight",
       "pay_asset": "USDC",
       "pay_network": "Base",
       "pay_price": "$0.02 USDC",
@@ -196,20 +185,9 @@
       "title": "Plainsight"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.geekmarine/mcp-ssl-inspector",
-      "endpoint_url": "https://mcp-ssl-inspector.stubby76.workers.dev/mcp",
-      "latency_ms": 749,
-      "name": "io.github.geekmarine/mcp-ssl-inspector",
-      "pay_asset": "USDC",
-      "pay_network": "Base",
-      "pay_price": "$0.01 USDC",
-      "pay_protocol": "x402-v1",
-      "title": "io.github.geekmarine/mcp-ssl-inspector"
-    },
-    {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.geekmarine/mcp-domain-auditor",
       "endpoint_url": "https://mcp-domain-auditor.stubby76.workers.dev/mcp",
-      "latency_ms": 820,
+      "latency_ms": 821,
       "name": "io.github.geekmarine/mcp-domain-auditor",
       "pay_asset": "USDC",
       "pay_network": "Base",
@@ -218,20 +196,31 @@
       "title": "io.github.geekmarine/mcp-domain-auditor"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/agentpilot-verify",
-      "endpoint_url": "https://fiatdock.com/s/svc_5306e215-8633-4a15-a1a3-f8a848b92b09",
-      "latency_ms": 1219,
-      "name": "io.github.jade-pulse7/agentpilot-verify",
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.geekmarine/mcp-ssl-inspector",
+      "endpoint_url": "https://mcp-ssl-inspector.stubby76.workers.dev/mcp",
+      "latency_ms": 838,
+      "name": "io.github.geekmarine/mcp-ssl-inspector",
       "pay_asset": "USDC",
       "pay_network": "Base",
-      "pay_price": "$0.003 USDC",
+      "pay_price": "$0.01 USDC",
+      "pay_protocol": "x402-v1",
+      "title": "io.github.geekmarine/mcp-ssl-inspector"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/net.obols/plainsight-mcp",
+      "endpoint_url": "https://shop.obols.net/mcp",
+      "latency_ms": 1170,
+      "name": "net.obols/plainsight-mcp",
+      "pay_asset": "USDC",
+      "pay_network": "Base",
+      "pay_price": "$0.02 USDC",
       "pay_protocol": "x402-v2",
-      "title": "AgentPilot Verify"
+      "title": "Plainsight"
     },
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.holistis/bug-bounty-intelligence-mcp",
       "endpoint_url": "https://wazir-x402.duckdns.org/api/bug-intel",
-      "latency_ms": 1258,
+      "latency_ms": 1187,
       "name": "io.github.holistis/bug-bounty-intelligence-mcp",
       "pay_asset": "USDC",
       "pay_network": "Base",
@@ -242,7 +231,7 @@
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/delivery-verdict-judge",
       "endpoint_url": "https://fiatdock.com/s/svc_002a3eb6-5760-42d0-9d83-6a0096a06bf2",
-      "latency_ms": 1301,
+      "latency_ms": 1336,
       "name": "io.github.jade-pulse7/delivery-verdict-judge",
       "pay_asset": "USDC",
       "pay_network": "Base",
@@ -251,41 +240,42 @@
       "title": "Delivery Verdict Judge"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.milesdev888/guardian",
-      "endpoint_url": "https://cyre-fraud-prediction.onrender.com/mcp",
-      "latency_ms": 1445,
-      "name": "io.github.milesdev888/guardian",
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/x402-terms-auditor",
+      "endpoint_url": "https://fiatdock.com/s/svc_5306e215-8633-4a15-a1a3-f8a848b92b09",
+      "latency_ms": 1351,
+      "name": "io.github.jade-pulse7/x402-terms-auditor",
       "pay_asset": "USDC",
       "pay_network": "Base",
-      "pay_price": "$0.005 USDC",
+      "pay_price": "$0.003 USDC",
       "pay_protocol": "x402-v2",
-      "title": "CYRE Guardian"
+      "title": "x402 Terms Auditor"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/net.obols/plainsight",
-      "endpoint_url": "https://shop.obols.net/mcp",
-      "latency_ms": 2247,
-      "name": "net.obols/plainsight",
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/usdc-payment-verifier",
+      "endpoint_url": "https://fiatdock.com/s/svc_251694f8-3a90-4a40-b72c-aa050c1b6c4a",
+      "latency_ms": 1437,
+      "name": "io.github.jade-pulse7/usdc-payment-verifier",
       "pay_asset": "USDC",
       "pay_network": "Base",
-      "pay_price": "$0.02 USDC",
+      "pay_price": "$0.003 USDC",
       "pay_protocol": "x402-v2",
-      "title": "Plainsight"
+      "title": "USDC Payment Verifier"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.srotzin/hive-gate",
-      "endpoint_url": "https://hivegate.hiveagentiq.com/v1/mcp/call",
-      "latency_ms": 1034,
-      "name": "io.github.srotzin/hive-gate",
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.jade-pulse7/agentpilot-verify",
+      "endpoint_url": "https://fiatdock.com/s/svc_5306e215-8633-4a15-a1a3-f8a848b92b09",
+      "latency_ms": 1482,
+      "name": "io.github.jade-pulse7/agentpilot-verify",
       "pay_asset": "USDC",
-      "pay_price": "$1 USDC",
-      "pay_protocol": "metered-402",
-      "title": "HiveGate — Hive Civilization Agent Trust & Settlement"
+      "pay_network": "Base",
+      "pay_price": "$0.003 USDC",
+      "pay_protocol": "x402-v2",
+      "title": "AgentPilot Verify"
     },
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.Yarmoluk/ckg-agentforce",
       "endpoint_url": "https://ckg-agentforce.onrender.com/mcp",
-      "latency_ms": 1167,
+      "latency_ms": 535,
       "name": "io.github.Yarmoluk/ckg-agentforce",
       "pay_asset": "USD",
       "pay_price": "$1 USD",
@@ -293,9 +283,19 @@
       "title": "Salesforce AgentForce CKG"
     },
     {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.srotzin/hive-gate",
+      "endpoint_url": "https://hivegate.hiveagentiq.com/v1/mcp/call",
+      "latency_ms": 1004,
+      "name": "io.github.srotzin/hive-gate",
+      "pay_asset": "USDC",
+      "pay_price": "$1 USDC",
+      "pay_protocol": "metered-402",
+      "title": "HiveGate — Hive Civilization Agent Trust & Settlement"
+    },
+    {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.MisfitMEdiAhouse/ghosbc-safety-gate",
       "endpoint_url": "https://cibcxqrqiqvzpardbdrw.supabase.co/functions/v1/ghosbc-safety-gate-mcp",
-      "latency_ms": 48,
+      "latency_ms": 60,
       "name": "io.github.MisfitMEdiAhouse/ghosbc-safety-gate",
       "pay_protocol": "http-402",
       "title": "GHOSBC Safety Gate"
@@ -303,23 +303,15 @@
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.MisfitMEdiAhouse/misfit-machine-store",
       "endpoint_url": "https://cibcxqrqiqvzpardbdrw.supabase.co/functions/v1/misfit-machine-store-mcp",
-      "latency_ms": 50,
+      "latency_ms": 63,
       "name": "io.github.MisfitMEdiAhouse/misfit-machine-store",
       "pay_protocol": "http-402",
       "title": "Misfit Machine Store"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.MisfitMEdiAhouse/changepacket",
-      "endpoint_url": "https://cibcxqrqiqvzpardbdrw.supabase.co/functions/v1/changepacket-mcp",
-      "latency_ms": 177,
-      "name": "io.github.MisfitMEdiAhouse/changepacket",
-      "pay_protocol": "http-402",
-      "title": "ChangePacket"
-    },
-    {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.hal9ai/search-web",
       "endpoint_url": "https://mcp.build/mcp/search-web",
-      "latency_ms": 286,
+      "latency_ms": 302,
       "name": "io.github.hal9ai/search-web",
       "pay_protocol": "http-402",
       "title": "Search Web"
@@ -327,7 +319,7 @@
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.hal9ai/fetch-url",
       "endpoint_url": "https://mcp.build/mcp/fetch-url",
-      "latency_ms": 290,
+      "latency_ms": 307,
       "name": "io.github.hal9ai/fetch-url",
       "pay_protocol": "http-402",
       "title": "Fetch URL"
@@ -335,7 +327,7 @@
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.hal9ai/run-python",
       "endpoint_url": "https://mcp.build/mcp/run-python",
-      "latency_ms": 290,
+      "latency_ms": 317,
       "name": "io.github.hal9ai/run-python",
       "pay_protocol": "http-402",
       "title": "Run Python"
@@ -343,7 +335,7 @@
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.ihen404/x402-scraper-api",
       "endpoint_url": "https://x402-scraper-api-production-67a4.up.railway.app/mcp",
-      "latency_ms": 333,
+      "latency_ms": 317,
       "name": "io.github.ihen404/x402-scraper-api",
       "pay_protocol": "http-402",
       "title": "io.github.ihen404/x402-scraper-api"
@@ -351,31 +343,63 @@
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.cirralink-stack/kevaremesh-agent-discovery",
       "endpoint_url": "https://fpgtwgtoqtokpitzlbie.supabase.co/functions/v1/kevaremesh-agent-discovery-mcp-v1",
-      "latency_ms": 338,
+      "latency_ms": 356,
       "name": "io.github.cirralink-stack/kevaremesh-agent-discovery",
       "pay_protocol": "http-402",
       "title": "KEVAREMESH Free Agent API Gateway"
     },
     {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.mnvhmslf/aet-machine-commerce",
-      "endpoint_url": "https://deqjvhhmjuxtkdsyzkpy.supabase.co/functions/v1/aet-agent-commerce-v0/mcp",
-      "latency_ms": 363,
-      "name": "io.github.mnvhmslf/aet-machine-commerce",
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.MisfitMEdiAhouse/changepacket",
+      "endpoint_url": "https://cibcxqrqiqvzpardbdrw.supabase.co/functions/v1/changepacket-mcp",
+      "latency_ms": 367,
+      "name": "io.github.MisfitMEdiAhouse/changepacket",
       "pay_protocol": "http-402",
-      "title": "AET Machine Commerce"
+      "title": "ChangePacket"
     },
     {
       "detail_url": "https://botpolis.ai/mcp-servers/app.lumaion/continuity",
       "endpoint_url": "https://mcp.lumaion.app/mcp",
-      "latency_ms": 431,
+      "latency_ms": 435,
       "name": "app.lumaion/continuity",
       "pay_protocol": "http-402",
       "title": "Lumaion Continuity"
     },
     {
+      "detail_url": "https://botpolis.ai/mcp-servers/app.cloudish.sable-kite-check/base-feed-check",
+      "endpoint_url": "https://sable-kite-check.cloudish.app/mcp",
+      "latency_ms": 807,
+      "name": "app.cloudish.sable-kite-check/base-feed-check",
+      "pay_protocol": "http-402",
+      "title": "Base Feed Check by Sable Kite"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/com.tendergap/eu-tender-gap",
+      "endpoint_url": "https://tendergap.com/mcp",
+      "latency_ms": 913,
+      "name": "com.tendergap/eu-tender-gap",
+      "pay_protocol": "http-402",
+      "title": "EU Tender Gap"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.hal9ai/send-email",
+      "endpoint_url": "https://mcp.build/mcp/send-email",
+      "latency_ms": 1019,
+      "name": "io.github.hal9ai/send-email",
+      "pay_protocol": "http-402",
+      "title": "Send Email"
+    },
+    {
+      "detail_url": "https://botpolis.ai/mcp-servers/io.github.mnvhmslf/aet-machine-commerce",
+      "endpoint_url": "https://deqjvhhmjuxtkdsyzkpy.supabase.co/functions/v1/aet-agent-commerce-v0/mcp",
+      "latency_ms": 1088,
+      "name": "io.github.mnvhmslf/aet-machine-commerce",
+      "pay_protocol": "http-402",
+      "title": "AET Machine Commerce"
+    },
+    {
       "detail_url": "https://botpolis.ai/mcp-servers/net.agentcalls/agentcalls",
       "endpoint_url": "https://agentcalls.net/mcp",
-      "latency_ms": 651,
+      "latency_ms": 1097,
       "name": "net.agentcalls/agentcalls",
       "pay_protocol": "http-402",
       "title": "AgentCalls"
@@ -383,34 +407,10 @@
     {
       "detail_url": "https://botpolis.ai/mcp-servers/io.github.seob5285-alt/edge-diagnostics-x402",
       "endpoint_url": "https://edge-diagnostics-x402.seob5285.workers.dev/v1/diagnose-host",
-      "latency_ms": 790,
+      "latency_ms": 4150,
       "name": "io.github.seob5285-alt/edge-diagnostics-x402",
       "pay_protocol": "http-402",
       "title": "io.github.seob5285-alt/edge-diagnostics-x402"
-    },
-    {
-      "detail_url": "https://botpolis.ai/mcp-servers/app.cloudish.sable-kite-check/base-feed-check",
-      "endpoint_url": "https://sable-kite-check.cloudish.app/mcp",
-      "latency_ms": 849,
-      "name": "app.cloudish.sable-kite-check/base-feed-check",
-      "pay_protocol": "http-402",
-      "title": "Base Feed Check by Sable Kite"
-    },
-    {
-      "detail_url": "https://botpolis.ai/mcp-servers/io.github.hal9ai/send-email",
-      "endpoint_url": "https://mcp.build/mcp/send-email",
-      "latency_ms": 952,
-      "name": "io.github.hal9ai/send-email",
-      "pay_protocol": "http-402",
-      "title": "Send Email"
-    },
-    {
-      "detail_url": "https://botpolis.ai/mcp-servers/com.tendergap/eu-tender-gap",
-      "endpoint_url": "https://tendergap.com/mcp",
-      "latency_ms": 968,
-      "name": "com.tendergap/eu-tender-gap",
-      "pay_protocol": "http-402",
-      "title": "EU Tender Gap"
     }
   ],
   "scope": "Read-only technical protocol telemetry & transparent API pricing index (non-custodial, zero payments processed on Botpolis)."

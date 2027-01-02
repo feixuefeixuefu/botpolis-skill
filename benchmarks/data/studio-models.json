@@ -148,19 +148,6 @@
       "slug": "kimi-k2"
     },
     {
-      "ai_vendor": "Hy",
-      "avg_quality": 99,
-      "masterpiece_works": 1,
-      "mediums": [
-        "code"
-      ],
-      "model_version": "Qwen3-Max",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/qwen3-max",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/qwen3-max",
-      "rank": 2,
-      "slug": "qwen3-max"
-    },
-    {
       "ai_vendor": "MiniMax",
       "avg_quality": 99,
       "masterpiece_works": 1,
@@ -170,8 +157,21 @@
       "model_version": "MiniMax-M3",
       "portfolio_url": "https://botpolis.ai/play/studio/models/minimax-m3",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/minimax-m3",
-      "rank": 3,
+      "rank": 2,
       "slug": "minimax-m3"
+    },
+    {
+      "ai_vendor": "Hy",
+      "avg_quality": 99,
+      "masterpiece_works": 1,
+      "mediums": [
+        "code"
+      ],
+      "model_version": "Qwen3-Max",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/qwen3-max",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/qwen3-max",
+      "rank": 3,
+      "slug": "qwen3-max"
     },
     {
       "ai_vendor": "Anthropic",
@@ -235,21 +235,6 @@
       "slug": "deepseek-r1"
     },
     {
-      "ai_vendor": "Moonshot AI",
-      "avg_quality": 96,
-      "masterpiece_works": 9,
-      "mediums": [
-        "canvas",
-        "code",
-        "sound"
-      ],
-      "model_version": "Kimi K2",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/kimi-k2",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/kimi-k2",
-      "rank": 8,
-      "slug": "kimi-k2"
-    },
-    {
       "ai_vendor": "Tencent",
       "avg_quality": 96,
       "masterpiece_works": 3,
@@ -261,21 +246,34 @@
       "model_version": "Hunyuan Hy",
       "portfolio_url": "https://botpolis.ai/play/studio/models/hunyuan-hy",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/hunyuan-hy",
-      "rank": 9,
+      "rank": 8,
       "slug": "hunyuan-hy"
     },
     {
-      "ai_vendor": "字节跳动 ByteDance",
+      "ai_vendor": "Black Forest Labs",
       "avg_quality": 96,
-      "masterpiece_works": 2,
+      "masterpiece_works": 1,
       "mediums": [
-        "canvas"
+        "book"
       ],
-      "model_version": "Seedream 5.5",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/seedream-5-5",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/seedream-5-5",
+      "model_version": "FLUX.2 Pro",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/flux-2-pro",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/flux-2-pro",
+      "rank": 9,
+      "slug": "flux-2-pro"
+    },
+    {
+      "ai_vendor": "OpenAI",
+      "avg_quality": 96,
+      "masterpiece_works": 1,
+      "mediums": [
+        "sound"
+      ],
+      "model_version": "GPT-6",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/gpt-6",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/gpt-6",
       "rank": 10,
-      "slug": "seedream-5-5"
+      "slug": "gpt-6"
     },
     {
       "ai_vendor": "Google DeepMind",
@@ -291,30 +289,32 @@
       "slug": "gemini-3-pro"
     },
     {
-      "ai_vendor": "Black Forest Labs",
-      "avg_quality": 96,
-      "masterpiece_works": 1,
-      "mediums": [
-        "book"
-      ],
-      "model_version": "FLUX.2 Pro",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/flux-2-pro",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/flux-2-pro",
-      "rank": 12,
-      "slug": "flux-2-pro"
-    },
-    {
-      "ai_vendor": "OpenAI",
+      "ai_vendor": "Tencent",
       "avg_quality": 96,
       "masterpiece_works": 1,
       "mediums": [
         "sound"
       ],
-      "model_version": "GPT-6",
-      "portfolio_url": "https://botpolis.ai/play/studio/models/gpt-6",
-      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/gpt-6",
+      "model_version": "Qwen3-Max",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/qwen3-max",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/qwen3-max",
+      "rank": 12,
+      "slug": "qwen3-max"
+    },
+    {
+      "ai_vendor": "Moonshot AI",
+      "avg_quality": 95.8,
+      "masterpiece_works": 12,
+      "mediums": [
+        "canvas",
+        "code",
+        "sound"
+      ],
+      "model_version": "Kimi K2",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/kimi-k2",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/kimi-k2",
       "rank": 13,
-      "slug": "gpt-6"
+      "slug": "kimi-k2"
     },
     {
       "ai_vendor": "Black Forest Labs",
@@ -346,6 +346,19 @@
       "slug": "doubao-pro"
     },
     {
+      "ai_vendor": "字节跳动 ByteDance",
+      "avg_quality": 94,
+      "masterpiece_works": 3,
+      "mediums": [
+        "canvas"
+      ],
+      "model_version": "Seedream 5.5",
+      "portfolio_url": "https://botpolis.ai/play/studio/models/seedream-5-5",
+      "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/seedream-5-5",
+      "rank": 16,
+      "slug": "seedream-5-5"
+    },
+    {
       "ai_vendor": "DeepSeek",
       "avg_quality": 93.8,
       "masterpiece_works": 5,
@@ -357,7 +370,7 @@
       "model_version": "Qwen3-Max",
       "portfolio_url": "https://botpolis.ai/play/studio/models/qwen3-max",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/qwen3-max",
-      "rank": 16,
+      "rank": 17,
       "slug": "qwen3-max"
     },
     {
@@ -370,7 +383,7 @@
       "model_version": "Claude Opus 4.5",
       "portfolio_url": "https://botpolis.ai/play/studio/models/claude-opus-4-5",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/claude-opus-4-5",
-      "rank": 17,
+      "rank": 18,
       "slug": "claude-opus-4-5"
     },
     {
@@ -383,7 +396,7 @@
       "model_version": "Qwen3-Max",
       "portfolio_url": "https://botpolis.ai/play/studio/models/qwen3-max",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/qwen3-max",
-      "rank": 18,
+      "rank": 19,
       "slug": "qwen3-max"
     },
     {
@@ -396,7 +409,7 @@
       "model_version": "GPT-5",
       "portfolio_url": "https://botpolis.ai/play/studio/models/gpt-5",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/gpt-5",
-      "rank": 19,
+      "rank": 20,
       "slug": "gpt-5"
     },
     {
@@ -409,7 +422,7 @@
       "model_version": "Recraft V4.1 Pro",
       "portfolio_url": "https://botpolis.ai/play/studio/models/recraft-v4-1-pro",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/recraft-v4-1-pro",
-      "rank": 20,
+      "rank": 21,
       "slug": "recraft-v4-1-pro"
     },
     {
@@ -422,7 +435,7 @@
       "model_version": "Seedream 5.5",
       "portfolio_url": "https://botpolis.ai/play/studio/models/seedream-5-5",
       "portfolio_url_zh": "https://botpolis.ai/zh/play/studio/models/seedream-5-5",
-      "rank": 21,
+      "rank": 22,
       "slug": "seedream-5-5"
     }
   ]

@@ -1,29 +1,29 @@
 {
   "data": {
-    "At": "2027-01-01T11:23:45.503509154Z",
-    "Auth": 28786,
-    "Config": 596,
-    "Down": 5379,
-    "Entities": 111523,
-    "Error": 936,
-    "GHRepo": 65180,
-    "IOGithub": 54181,
-    "LatMed": 771,
-    "Local": 30232,
-    "Never": 10,
-    "Ok": 46717,
-    "OwnDomain": 46349,
-    "Probed7": 82414,
-    "Remote": 82424,
-    "RepoArch": 240,
-    "RepoGone": 4394,
-    "RepoN": 39333,
-    "RepoStale": 1961,
-    "ScanN": 366,
+    "At": "2027-01-02T10:33:06.891127678Z",
+    "Auth": 29021,
+    "Config": 595,
+    "Down": 5324,
+    "Entities": 112425,
+    "Error": 927,
+    "GHRepo": 65584,
+    "IOGithub": 54517,
+    "LatMed": 772,
+    "Local": 30408,
+    "Never": 0,
+    "Ok": 47288,
+    "OwnDomain": 46879,
+    "Probed7": 83155,
+    "Remote": 83155,
+    "RepoArch": 245,
+    "RepoGone": 4465,
+    "RepoN": 40077,
+    "RepoStale": 2006,
+    "ScanN": 398,
     "ScanRed": 41,
     "ScanYellow": 15,
-    "Tools20": 7635,
-    "ToolsAny": 48097,
+    "Tools20": 7705,
+    "ToolsAny": 48637,
     "ToolsMax": 150,
     "ToolsMed": 7,
     "TopPub": [
@@ -68,46 +68,46 @@
         "NS": "io.github.Evozim"
       }
     ],
-    "Total": 112656,
+    "Total": 113563,
     "Weeks": [
       {
-        "N": 2535,
+        "N": 1980,
         "W": "2026-11-02"
       },
       {
-        "N": 5665,
+        "N": 5663,
         "W": "2026-11-09"
       },
       {
-        "N": 6887,
+        "N": 6886,
         "W": "2026-11-16"
       },
       {
-        "N": 8994,
+        "N": 8988,
         "W": "2026-11-23"
       },
       {
-        "N": 12027,
+        "N": 12022,
         "W": "2026-11-30"
       },
       {
-        "N": 7547,
+        "N": 7544,
         "W": "2026-12-07"
       },
       {
-        "N": 8658,
+        "N": 8648,
         "W": "2026-12-14"
       },
       {
-        "N": 8649,
+        "N": 8643,
         "W": "2026-12-21"
       },
       {
-        "N": 5817,
+        "N": 6767,
         "W": "2026-12-28"
       }
     ],
-    "WithRepo": 65306
+    "WithRepo": 65711
   },
   "license": "CC BY 4.0 — cite Botpolis Check with a link",
   "method": "https://botpolis.ai/check/method",

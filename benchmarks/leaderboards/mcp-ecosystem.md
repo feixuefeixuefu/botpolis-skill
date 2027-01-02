@@ -1,7 +1,7 @@
 # Global MCP Server Ecosystem Daily Telemetry
 
 > **Live Explorer & Pre-Install Check:** https://botpolis.ai/check · **Methodology:** https://botpolis.ai/check/method · **Raw JSON (CC BY 4.0):** https://botpolis.ai/check/state?format=json
-> **Snapshot Timestamp:** `2027-01-01 11:23:45 UTC`
+> **Snapshot Timestamp:** `2027-01-02 10:33:06 UTC`
 
 Botpolis Check runs daily read-only `initialize` + `tools/list` probes against every remote endpoint listed in the Official MCP Registry (never invoking tools), tracking live availability, latency, context-window bloat, repository rot, and silent tool-description rug-pull drift.
 
@@ -9,15 +9,15 @@ Botpolis Check runs daily read-only `initialize` + `tools/list` probes against e
 
 | Metric | Live Measurement |
 |---|---:|
-| **Total Listed MCP Servers** | **112,656** (111,523 deduplicated) |
-| **Remote HTTP/SSE Endpoints Probed** | **82,424** (82,414 probed in last 7d) |
-| **Local / Stdio Packages** | 30,232 |
-| **Reachable Remote Endpoints (Open + Clean Auth/Config)** | **76,099 (92.3%)** — 46,717 open + 28,786 auth + 596 config |
-| **Broken Remote Endpoints (Down + Non-MCP Error)** | **6,315 (7.7%)** — 5,379 down + 936 error |
-| **Median Handshake Latency** | **771 ms** |
-| **Context Bloat (>20 tools exposed)** | **7,635 servers** (median 7 tools, max 150) |
-| **Linked GitHub Repo Rot** | **4,394 404 gone** · 240 archived · 1,961 stale (of 39,333 checked) |
-| **SKILL.md Static Security Scans** | 366 scanned · **41 red flags** · 15 warnings |
+| **Total Listed MCP Servers** | **113,563** (112,425 deduplicated) |
+| **Remote HTTP/SSE Endpoints Probed** | **83,155** (83,155 probed in last 7d) |
+| **Local / Stdio Packages** | 30,408 |
+| **Reachable Remote Endpoints (Open + Clean Auth/Config)** | **76,904 (92.5%)** — 47,288 open + 29,021 auth + 595 config |
+| **Broken Remote Endpoints (Down + Non-MCP Error)** | **6,251 (7.5%)** — 5,324 down + 927 error |
+| **Median Handshake Latency** | **772 ms** |
+| **Context Bloat (>20 tools exposed)** | **7,705 servers** (median 7 tools, max 150) |
+| **Linked GitHub Repo Rot** | **4,465 404 gone** · 245 archived · 2,006 stale (of 40,077 checked) |
+| **SKILL.md Static Security Scans** | 398 scanned · **41 red flags** · 15 warnings |
 
 ## Top Registry Namespaces by Volume
 

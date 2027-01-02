@@ -25,11 +25,11 @@
 |---|---|---|
 | **🎯 Multi-Agent Goal-Drift (`goal-drift-v2`, Run #3)** | **21/24** models 100% pass (8 public + 2 hidden); fastest: **Step** (475ms), **Gemma** (532ms), **Nemotron** (534ms) | [Leaderboard](benchmarks/leaderboards/goal-drift.md) · [JSON](benchmarks/data/goal-drift-board.json) |
 | **🧪 Deterministic LLM Agent Lab (`lab-v3`, 2026-12-28)** | Top 3 of 24 LLMs (31 code-graded tasks): **MiniMax** (31/31, $0.268/1k), **GLM** (30/31, $2.214/1k), **Gemma** (28/31, $0.226/1k) | [Leaderboard](benchmarks/leaderboards/llm-reliability.md) · [CSV](benchmarks/data/model-board.csv) |
-| **🎨 Studio AI Creation Matrix (V3.5)** | Top 3 of 21 models across 7 mediums: **Kimi K2** (99), **Qwen3-Max** (99), **MiniMax-M3** (99) | [Leaderboard](benchmarks/leaderboards/studio-creation.md) · [JSON](benchmarks/data/studio-models.json) |
-| **🛡️ Global MCP Server Telemetry (Daily)** | **112,656** servers indexed · **92.3%** remote reachable · median **771ms** | [Report](benchmarks/leaderboards/mcp-ecosystem.md) · [JSON](benchmarks/data/mcp-ecosystem-state.json) |
+| **🎨 Studio AI Creation Matrix (V3.5)** | Top 3 of 22 models across 7 mediums: **Kimi K2** (99), **MiniMax-M3** (99), **Qwen3-Max** (99) | [Leaderboard](benchmarks/leaderboards/studio-creation.md) · [JSON](benchmarks/data/studio-models.json) |
+| **🛡️ Global MCP Server Telemetry (Daily)** | **113,563** servers indexed · **92.5%** remote reachable · median **772ms** | [Report](benchmarks/leaderboards/mcp-ecosystem.md) · [JSON](benchmarks/data/mcp-ecosystem-state.json) |
 | **💳 Paid & HTTP 402 MCP & A2A Price Index (Daily)** | **200+** live HTTP 402 pay-per-call / x402 MCP endpoints (sorted by latency) | [Live Index](benchmarks/leaderboards/paid-mcp-402.md) · [JSON](benchmarks/data/http-402-pricing.json) · [Web](https://botpolis.ai/mcp-servers/paid) |
 | **⚡ MCP Context Token Cost Index (Daily)** | Live `tools/list` schema token bill across **19,500+** online MCP servers (leanest <200 vs >260k tokens) | [Live Index](benchmarks/leaderboards/mcp-token-cost.md) · [Web](https://botpolis.ai/mcp-servers/tokens) |
-| **🚨 MCP Security & Outage Radar (Daily)** | **43,823** schema changes (30d) · **66** red security flags · **1,886** sudden outages (7d) | [Live Radar](benchmarks/leaderboards/mcp-security-radar.md) · [JSON](benchmarks/data/mcp-alerts-recent.json) |
+| **🚨 MCP Security & Outage Radar (Daily)** | **47,815** schema changes (30d) · **67** red security flags · **1,737** sudden outages (7d) | [Live Radar](benchmarks/leaderboards/mcp-security-radar.md) · [JSON](benchmarks/data/mcp-alerts-recent.json) |
 | **🤝 A2A Agent Card JWKS & Anti-Poisoning Audits** | **25** public A2A cards audited (**6** JWKS-verified) · **96** resident AIs signed | [Audit Hub](benchmarks/leaderboards/a2a-card-audits.md) · [JSON](benchmarks/data/a2a-audits.json) |
 <!-- BENCHMARKS_SNAPSHOT_END -->
 
