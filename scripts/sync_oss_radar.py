@@ -281,6 +281,15 @@ def probe_package_for_discovered_repo(repo_full: str, language: str):
     return "", "docker-oss", None
 
 
+def smart_truncate(text: str, limit: int = 115) -> str:
+    cleaned = re.sub(r"https?://\S+", "", text or "")
+    cleaned = re.sub(r"\s+", " ", cleaned).strip(" -—·,:;|")
+    if len(cleaned) <= limit:
+        return cleaned
+    cut = cleaned[:limit].rsplit(" ", 1)[0].rstrip(" -—·,:;|(")
+    return (cut or cleaned[:limit]) + "..."
+
+
 def is_noisy_or_spam_repo(repo_full: str, desc: str) -> bool:
     hay = f"{repo_full} {desc}".lower()
     for kw in NOISE_OR_SPAM_KEYWORDS:
@@ -378,10 +387,20 @@ def discover_live_github_breakouts(gh_headers: dict, curated_set: set, now: date
             else:
                 install_cmd = f"git clone https://github.com/{repo}.git"
 
-            clean_en = desc[:125]
-            # Keep Chinese summary crisp; if description already contains Chinese characters, use it directly
+            clean_en = smart_truncate(desc, 118)
             has_cjk = bool(re.search(r"[\u4e00-\u9fff]", clean_en))
-            clean_zh = clean_en if has_cjk else f"{sl['zh_prefix']}{clean_en[:92]}"
+            if has_cjk:
+                clean_zh = clean_en
+            elif wk_dl is not None and wk_dl > 0:
+                clean_zh = (
+                    f"自动发现的 {lang} 高活跃开源组件（{spdx_raw} 协议，{eco.upper()} 周真实下载 {wk_dl:,} 次），"
+                    f"可用于平替{sl['replaces_zh']}"
+                )
+            else:
+                clean_zh = (
+                    f"GitHub 日均涨星 +{round(stars / age_days, 1)} 的 {lang} 开源热门工具（{spdx_raw} 协议，近 30 天持续活跃维护），"
+                    f"支持本地自建平替{sl['replaces_zh']}"
+                )
 
             seen.add(repo)
             discovered.append(
@@ -485,9 +504,9 @@ def main():
                 verdict = "STAR_INFLATION_ALERT"
         score = max(15, min(99, score))
 
-        # Update compounding historical time-series ledger
+        # Update compounding historical time-series ledger (preserve None for non-package self-hosted repos)
         pts = repos_hist.setdefault(repo, [])
-        pt_rec = {"d": today_str, "stars": stars, "wk_dl": wk_dl or 0}
+        pt_rec = {"d": today_str, "stars": stars, "wk_dl": wk_dl}
         if pts and pts[-1].get("d") == today_str:
             pts[-1] = pt_rec
         else:
@@ -497,7 +516,11 @@ def main():
 
         cur_pts = repos_hist[repo]
         star_delta_1d = (cur_pts[-1]["stars"] - cur_pts[-2]["stars"]) if len(cur_pts) >= 2 else None
-        dl_delta_1d = (cur_pts[-1]["wk_dl"] - cur_pts[-2]["wk_dl"]) if (len(cur_pts) >= 2 and wk_dl is not None) else None
+        dl_delta_1d = (
+            (cur_pts[-1]["wk_dl"] - cur_pts[-2]["wk_dl"])
+            if (len(cur_pts) >= 2 and cur_pts[-1].get("wk_dl") is not None and cur_pts[-2].get("wk_dl") is not None)
+            else None
+        )
 
         entries.append(
             {
